@@ -38,25 +38,6 @@
     "reference": "gu10-4w-led-lamp-220-240vac-installed-in-some-manrose-bathroom-fan-light-models"
   },
   {
-    "id": "608012aba5a065eb28da8e69e9c78d9fe27c3005",
-    "source": "NZ Product Safety",
-    "date": "9 Septembe",
-    "region": "New Zealand",
-    "notifying_country": "New Zealand",
-    "country_of_origin": "",
-    "product_category": "9 September 2020Honda Sxs700 (2017-20) Steering Universal Joint",
-    "product_desc": "9 September 2020Honda SXS700 (2017-20) Steering Universal Joint",
-    "risk_type": "Other",
-    "hazard_type": "Other",
-    "injury_type": "Not Specified",
-    "injury_description": "",
-    "severity": "Not Reported",
-    "injury_flag": false,
-    "injury_count": 0,
-    "corrective_action": "",
-    "reference": "honda-sxs700-2017-20-steering-universal-joint"
-  },
-  {
     "id": "74e1c2f673fc5a8597af8000215f9fc5047aa9bd",
     "source": "NZ Product Safety",
     "date": "9 Septembe",
@@ -74,6 +55,25 @@
     "injury_count": 0,
     "corrective_action": "",
     "reference": "honda-sxs1000-2016-20-steering-universal-joint"
+  },
+  {
+    "id": "608012aba5a065eb28da8e69e9c78d9fe27c3005",
+    "source": "NZ Product Safety",
+    "date": "9 Septembe",
+    "region": "New Zealand",
+    "notifying_country": "New Zealand",
+    "country_of_origin": "",
+    "product_category": "9 September 2020Honda Sxs700 (2017-20) Steering Universal Joint",
+    "product_desc": "9 September 2020Honda SXS700 (2017-20) Steering Universal Joint",
+    "risk_type": "Other",
+    "hazard_type": "Other",
+    "injury_type": "Not Specified",
+    "injury_description": "",
+    "severity": "Not Reported",
+    "injury_flag": false,
+    "injury_count": 0,
+    "corrective_action": "",
+    "reference": "honda-sxs700-2017-20-steering-universal-joint"
   },
   {
     "id": "a59287c0d274982e8b4ef063ae795d88732789d8",
