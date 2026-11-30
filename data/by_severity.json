@@ -1,14 +1,14 @@
 [
   {
     "severity": "Fatal",
-    "total": 735,
+    "total": 738,
     "total_injuries": 0,
     "by_region": {
       "Canada": 0,
       "EU / EEA": 0,
       "France": 0,
       "New Zealand": 1,
-      "USA": 729,
+      "USA": 732,
       "United Kingdom": 5
     },
     "by_category": {
@@ -435,7 +435,7 @@
       "Ophthalmology": 0,
       "Ophthalmology - General Hospital And Personal Use": 0,
       "Orthopaedics": 0,
-      "Other": 710,
+      "Other": 713,
       "Other -  Herbal Product For Smoking": 0,
       "Other - Back Patch, Recovery Tape": 0,
       "Other - Books": 0,
@@ -530,13 +530,13 @@
       "Chemical / Toxic Substance": 93,
       "Drowning Risk": 4,
       "Electrical Fault": 35,
-      "Entrapment": 175,
+      "Entrapment": 176,
       "Explosion": 8,
       "Flammability / Overheating": 79,
       "Instability / Fall Risk": 31,
       "Mechanical Failure": 38,
       "Microbiological Contamination": 3,
-      "Other": 138,
+      "Other": 140,
       "Radiation": 0,
       "Sharp Edges / Points": 25,
       "Small Parts / Choking Hazard": 106
@@ -1087,14 +1087,14 @@
   },
   {
     "severity": "Moderate",
-    "total": 9444,
+    "total": 9445,
     "total_injuries": 0,
     "by_region": {
       "Canada": 8799,
       "EU / EEA": 0,
       "France": 0,
       "New Zealand": 1,
-      "USA": 644,
+      "USA": 645,
       "United Kingdom": 0
     },
     "by_category": {
@@ -1521,7 +1521,7 @@
       "Ophthalmology": 30,
       "Ophthalmology - General Hospital And Personal Use": 1,
       "Orthopaedics": 98,
-      "Other": 722,
+      "Other": 723,
       "Other -  Herbal Product For Smoking": 0,
       "Other - Back Patch, Recovery Tape": 0,
       "Other - Books": 0,
@@ -1613,7 +1613,7 @@
     },
     "by_hazard_type": {
       "Allergen": 717,
-      "Chemical / Toxic Substance": 110,
+      "Chemical / Toxic Substance": 111,
       "Drowning Risk": 36,
       "Electrical Fault": 51,
       "Entrapment": 41,
@@ -2173,14 +2173,14 @@
   },
   {
     "severity": "Not Reported",
-    "total": 28183,
+    "total": 28188,
     "total_injuries": 0,
     "by_region": {
-      "Canada": 18360,
+      "Canada": 18363,
       "EU / EEA": 5000,
       "France": 3000,
-      "New Zealand": 1609,
-      "USA": 2,
+      "New Zealand": 1610,
+      "USA": 3,
       "United Kingdom": 212
     },
     "by_category": {
@@ -2473,7 +2473,7 @@
       "Eggs": 0,
       "Electric Or Gas Products": 8,
       "Electric Or Gas Productsbuilding Products": 1,
-      "Electrical & Electronics": 1714,
+      "Electrical & Electronics": 1715,
       "Food & Food Contact": 201,
       "Fresh": 1,
       "Frozen": 1,
@@ -2549,7 +2549,7 @@
       "Light Trailer": 62,
       "Light Trailer - Heavy Trailer": 1,
       "Light Trailer - Rv Trailer": 6,
-      "Light Truck & Van": 618,
+      "Light Truck & Van": 619,
       "Light Truck & Van - Car": 4,
       "Light Truck & Van - Car - Suv": 3,
       "Light Truck & Van - Car - Suv - Minivan": 1,
@@ -2607,7 +2607,7 @@
       "Ophthalmology": 0,
       "Ophthalmology - General Hospital And Personal Use": 0,
       "Orthopaedics": 0,
-      "Other": 3539,
+      "Other": 3540,
       "Other -  Herbal Product For Smoking": 1,
       "Other - Back Patch, Recovery Tape": 1,
       "Other - Books": 1,
@@ -2663,7 +2663,7 @@
       "Specialized Products - Other": 2,
       "Sports & Leisure": 883,
       "Stationery": 9,
-      "Suv": 1485,
+      "Suv": 1486,
       "Suv - Car": 142,
       "Suv - Car - Light Truck & Van": 6,
       "Suv - Car - Minivan - Light Truck & Van": 1,
@@ -2677,7 +2677,7 @@
       "Suv - Minivan - Light Truck & Van": 2,
       "Suv - Truck - Med. & H.D.": 1,
       "Suv - Truck - Med. & H.D. - Car - Chassis Cab - Light Truck & Van - Minivan": 1,
-      "Tools & Machinery": 917,
+      "Tools & Machinery": 918,
       "Toys & Childcare": 2393,
       "Truck - Med. & H.D.": 995,
       "Truck - Med. & H.D. - A.T.V.": 1,
@@ -2708,8 +2708,8 @@
       "Instability / Fall Risk": 325,
       "Mechanical Failure": 39,
       "Microbiological Contamination": 90,
-      "Other": 21773,
-      "Radiation": 1651,
+      "Other": 21777,
+      "Radiation": 1652,
       "Sharp Edges / Points": 179,
       "Small Parts / Choking Hazard": 530
     }

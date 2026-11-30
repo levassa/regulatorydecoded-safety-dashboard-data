@@ -1,7 +1,7 @@
 [
   {
     "region": "Canada",
-    "total": 34446,
+    "total": 34449,
     "by_category": {
       "1 November 2019Greenstar Holding - 6 Pack Coloured Ducks": 0,
       "1 November 2019Greenstar Holding - Large Yellow Duck": 0,
@@ -368,7 +368,7 @@
       "Light Trailer": 62,
       "Light Trailer - Heavy Trailer": 1,
       "Light Trailer - Rv Trailer": 6,
-      "Light Truck & Van": 618,
+      "Light Truck & Van": 619,
       "Light Truck & Van - Car": 4,
       "Light Truck & Van - Car - Suv": 3,
       "Light Truck & Van - Car - Suv - Minivan": 1,
@@ -482,7 +482,7 @@
       "Specialized Products - Other": 2,
       "Sports & Leisure": 652,
       "Stationery": 0,
-      "Suv": 1485,
+      "Suv": 1486,
       "Suv - Car": 142,
       "Suv - Car - Light Truck & Van": 6,
       "Suv - Car - Minivan - Light Truck & Van": 1,
@@ -496,7 +496,7 @@
       "Suv - Minivan - Light Truck & Van": 2,
       "Suv - Truck - Med. & H.D.": 1,
       "Suv - Truck - Med. & H.D. - Car - Chassis Cab - Light Truck & Van - Minivan": 1,
-      "Tools & Machinery": 507,
+      "Tools & Machinery": 508,
       "Toys & Childcare": 753,
       "Truck - Med. & H.D.": 995,
       "Truck - Med. & H.D. - A.T.V.": 1,
@@ -520,7 +520,7 @@
       "Fatal": 0,
       "Minor": 4353,
       "Moderate": 8799,
-      "Not Reported": 18360,
+      "Not Reported": 18363,
       "Serious": 2934
     }
   },
@@ -1576,7 +1576,7 @@
   },
   {
     "region": "New Zealand",
-    "total": 1622,
+    "total": 1623,
     "by_category": {
       "1 November 2019Greenstar Holding - 6 Pack Coloured Ducks": 1,
       "1 November 2019Greenstar Holding - Large Yellow Duck": 1,
@@ -1867,7 +1867,7 @@
       "Eggs": 0,
       "Electric Or Gas Products": 8,
       "Electric Or Gas Productsbuilding Products": 1,
-      "Electrical & Electronics": 250,
+      "Electrical & Electronics": 251,
       "Food & Food Contact": 2,
       "Fresh": 0,
       "Frozen": 0,
@@ -2095,13 +2095,13 @@
       "Fatal": 1,
       "Minor": 8,
       "Moderate": 1,
-      "Not Reported": 1609,
+      "Not Reported": 1610,
       "Serious": 3
     }
   },
   {
     "region": "USA",
-    "total": 6347,
+    "total": 6352,
     "by_category": {
       "1 November 2019Greenstar Holding - 6 Pack Coloured Ducks": 0,
       "1 November 2019Greenstar Holding - Large Yellow Duck": 0,
@@ -2526,7 +2526,7 @@
       "Ophthalmology": 0,
       "Ophthalmology - General Hospital And Personal Use": 0,
       "Orthopaedics": 0,
-      "Other": 2347,
+      "Other": 2352,
       "Other -  Herbal Product For Smoking": 0,
       "Other - Back Patch, Recovery Tape": 0,
       "Other - Books": 0,
@@ -2617,10 +2617,10 @@
       "Veterinary Drugs": 0
     },
     "by_severity": {
-      "Fatal": 729,
+      "Fatal": 732,
       "Minor": 901,
-      "Moderate": 644,
-      "Not Reported": 2,
+      "Moderate": 645,
+      "Not Reported": 3,
       "Serious": 4071
     }
   },

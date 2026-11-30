@@ -1,13 +1,13 @@
 [
   {
     "hazard_type": "Other",
-    "total": 35706,
+    "total": 35712,
     "by_source": {
-      "CPSC": 405,
+      "CPSC": 408,
       "EU Safety Gate": 5000,
       "FDA": 1874,
-      "Health Canada": 23669,
-      "NZ Product Safety": 1502,
+      "Health Canada": 23671,
+      "NZ Product Safety": 1503,
       "OPSS": 256,
       "RappelConso": 3000
     }
@@ -53,12 +53,12 @@
   },
   {
     "hazard_type": "Radiation",
-    "total": 1742,
+    "total": 1743,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 48,
-      "Health Canada": 1677,
+      "Health Canada": 1678,
       "NZ Product Safety": 17,
       "OPSS": 0,
       "RappelConso": 0
@@ -79,9 +79,9 @@
   },
   {
     "hazard_type": "Chemical / Toxic Substance",
-    "total": 1078,
+    "total": 1079,
     "by_source": {
-      "CPSC": 188,
+      "CPSC": 189,
       "EU Safety Gate": 0,
       "FDA": 201,
       "Health Canada": 587,
@@ -144,9 +144,9 @@
   },
   {
     "hazard_type": "Entrapment",
-    "total": 345,
+    "total": 346,
     "by_source": {
-      "CPSC": 222,
+      "CPSC": 223,
       "EU Safety Gate": 0,
       "FDA": 7,
       "Health Canada": 99,

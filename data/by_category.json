@@ -14,9 +14,9 @@
   },
   {
     "product_category": "Other",
-    "total": 6903,
+    "total": 6908,
     "by_source": {
-      "CPSC": 2347,
+      "CPSC": 2352,
       "EU Safety Gate": 0,
       "FDA": 0,
       "Health Canada": 556,
@@ -66,13 +66,13 @@
   },
   {
     "product_category": "Electrical & Electronics",
-    "total": 1714,
+    "total": 1715,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 1022,
       "FDA": 0,
       "Health Canada": 442,
-      "NZ Product Safety": 250,
+      "NZ Product Safety": 251,
       "OPSS": 0,
       "RappelConso": 0
     }
@@ -92,12 +92,12 @@
   },
   {
     "product_category": "Suv",
-    "total": 1485,
+    "total": 1486,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 1485,
+      "Health Canada": 1486,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -196,12 +196,12 @@
   },
   {
     "product_category": "Tools & Machinery",
-    "total": 919,
+    "total": 920,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 334,
       "FDA": 0,
-      "Health Canada": 507,
+      "Health Canada": 508,
       "NZ Product Safety": 78,
       "OPSS": 0,
       "RappelConso": 0
@@ -235,12 +235,12 @@
   },
   {
     "product_category": "Light Truck & Van",
-    "total": 618,
+    "total": 619,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 618,
+      "Health Canada": 619,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0

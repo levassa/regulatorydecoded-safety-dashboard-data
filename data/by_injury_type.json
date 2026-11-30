@@ -1,22 +1,22 @@
 [
   {
     "injury_type": "Not Specified",
-    "total": 45892,
+    "total": 45898,
     "by_source": {
-      "CPSC": 354,
+      "CPSC": 356,
       "EU Safety Gate": 5000,
       "FDA": 3257,
-      "Health Canada": 32125,
-      "NZ Product Safety": 1574,
+      "Health Canada": 32128,
+      "NZ Product Safety": 1575,
       "OPSS": 582,
       "RappelConso": 3000
     }
   },
   {
     "injury_type": "Choking / Suffocation",
-    "total": 983,
+    "total": 984,
     "by_source": {
-      "CPSC": 246,
+      "CPSC": 247,
       "EU Safety Gate": 0,
       "FDA": 6,
       "Health Canada": 521,
@@ -66,9 +66,9 @@
   },
   {
     "injury_type": "Poisoning / Ingestion",
-    "total": 508,
+    "total": 509,
     "by_source": {
-      "CPSC": 333,
+      "CPSC": 334,
       "EU Safety Gate": 0,
       "FDA": 12,
       "Health Canada": 152,
@@ -144,9 +144,9 @@
   },
   {
     "injury_type": "Skin Irritation",
-    "total": 182,
+    "total": 183,
     "by_source": {
-      "CPSC": 150,
+      "CPSC": 151,
       "EU Safety Gate": 0,
       "FDA": 16,
       "Health Canada": 16,

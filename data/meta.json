@@ -1,22 +1,22 @@
 {
-  "last_updated": "2026-11-29T16:00:14Z",
-  "total_records": 51415,
+  "last_updated": "2026-11-30T19:51:55Z",
+  "total_records": 51424,
   "by_source": {
-    "CPSC": 2347,
+    "CPSC": 2352,
     "EU Safety Gate": 5000,
     "FDA": 4000,
-    "Health Canada": 34446,
-    "NZ Product Safety": 1622,
+    "Health Canada": 34449,
+    "NZ Product Safety": 1623,
     "OPSS": 1000,
     "RappelConso": 3000
   },
-  "injury_reports": 2344,
+  "injury_reports": 2348,
   "total_injuries": 0,
   "by_severity": {
-    "Fatal": 735,
+    "Fatal": 738,
     "Minor": 6043,
-    "Moderate": 9444,
-    "Not Reported": 28183,
+    "Moderate": 9445,
+    "Not Reported": 28188,
     "Serious": 7010
   }
 }
