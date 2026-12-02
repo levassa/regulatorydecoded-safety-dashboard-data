@@ -1,5 +1,24 @@
 [
   {
+    "id": "355a8dfebc913aab70b992f88177eb3495095dc5",
+    "source": "CPSC",
+    "date": "2026-11-25",
+    "region": "USA",
+    "notifying_country": "United States",
+    "country_of_origin": "",
+    "product_category": "Other",
+    "product_desc": "HOMEAL Adult Portable Bed Rails",
+    "risk_type": "The Recalled Bed Rails Violate The Mandatory Standard For Adult Portable Bed Rails Because When The Bed Rails Are Attached To A Bed, Users Can Become Entrapped Within The Bed Rail Or Between The Bed Rail And The Side Of The Mattress, Posing A Serious Entrapment Hazard And Risk Of Death By Asphyxiation.",
+    "hazard_type": "Entrapment",
+    "injury_type": "Choking / Suffocation",
+    "injury_description": "None reported",
+    "severity": "Fatal",
+    "injury_flag": true,
+    "injury_count": 0,
+    "corrective_action": "Consumers should stop using the bed rails immediately and contact HOMEAL US for a full refund. Consumers will be asked to cut the black storage bag and straps and to cut the foam padding on the bed rails, write “RECALLED” on the upper and lower bed rails, and send a photo of the marked rails to Homealrecall@outlook.com. Consumers should then dispose of the recalled product.",
+    "reference": "27104"
+  },
+  {
     "id": "b79fbd6d52e1753ae3bab1c09a626e7698d42cc6",
     "source": "CPSC",
     "date": "2026-11-25",
@@ -38,6 +57,25 @@
     "reference": "27106"
   },
   {
+    "id": "7e3b3d98e8fc4c132500968ac006a6499ef159b6",
+    "source": "CPSC",
+    "date": "2026-11-25",
+    "region": "USA",
+    "notifying_country": "United States",
+    "country_of_origin": "",
+    "product_category": "Other",
+    "product_desc": "YY Vertical VerticalBase Hangboard Doorway Mount Holders",
+    "risk_type": "Injury",
+    "hazard_type": "Explosion",
+    "injury_type": "Fall Injury",
+    "injury_description": "The firm has received three reports of the assembly tilting forward when body weight was applied or of users falling from the doorframe mount, including one report of an injury.",
+    "severity": "Fatal",
+    "injury_flag": true,
+    "injury_count": 0,
+    "corrective_action": "Consumers should stop using the recalled doorframe mount immediately and contact YY Vertical for free repair kit, including shipping at no cost to the consumer. The repair kit consists of replacement safety clamps, with availability beginning in late January 2027. If the replacement safety clamps are not suitable for a consumer’s installation, the consumer will receive a full refund. Consumers should email yyvertical.mkp@gmail.com and provide their name, full mailing address, telephone number, Amazon order number (if available), installation details including the doorframe trim thickness and width or the hallway width and a photo of the installed product. A receipt is not required to participate in the recall.",
+    "reference": "27105"
+  },
+  {
     "id": "374f1b4b55cf962851f406a794b8447b731119a3",
     "source": "CPSC",
     "date": "2026-11-25",
@@ -55,6 +93,25 @@
     "injury_count": 0,
     "corrective_action": "Consumers should contact Zenara immediately for a free replacement and continue to use the recalled detectors until they install the replacement. Consumers will be asked to register at www.truststeadfast.com/pages/recall, write in permanent marker the word “RECALLED” and their initials on the product and upload a photograph of the marked product to the registration page. Once registration is confirmed, consumers should dispose of the product in their household trash.",
     "reference": "27109"
+  },
+  {
+    "id": "77db09f03681f68f6518e2b33194059c0d3d51ae",
+    "source": "CPSC",
+    "date": "2026-11-25",
+    "region": "USA",
+    "notifying_country": "United States",
+    "country_of_origin": "",
+    "product_category": "Other",
+    "product_desc": "Zero XB and XE Electric Off-Road Motorcycles",
+    "risk_type": "Injury",
+    "hazard_type": "Mechanical Failure",
+    "injury_type": "Skin Irritation",
+    "injury_description": "Zero Motorcycles has received four reports of the motorcycle’s cruise control unexpectedly increasing the dirt bike’s power. No injuries have been reported.",
+    "severity": "Fatal",
+    "injury_flag": true,
+    "injury_count": 0,
+    "corrective_action": "Consumers should stop using the motorcycles, also known as dirt bikes, immediately and contact an authorized Zero Motorcycles dealer to schedule a free repair. A qualified technician will install updated cruise control operating firmware.",
+    "reference": "27107"
   },
   {
     "id": "7d5da5d12b327316afc812e955bb093530953cc9",

@@ -14,9 +14,9 @@
   },
   {
     "product_category": "Other",
-    "total": 6908,
+    "total": 6910,
     "by_source": {
-      "CPSC": 2352,
+      "CPSC": 2354,
       "EU Safety Gate": 0,
       "FDA": 0,
       "Health Canada": 556,
@@ -53,13 +53,13 @@
   },
   {
     "product_category": "Toys & Childcare",
-    "total": 2404,
+    "total": 2412,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 1165,
       "FDA": 0,
       "Health Canada": 753,
-      "NZ Product Safety": 486,
+      "NZ Product Safety": 494,
       "OPSS": 0,
       "RappelConso": 0
     }
@@ -144,12 +144,12 @@
   },
   {
     "product_category": "Natural Health Products",
-    "total": 1049,
+    "total": 1051,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 1049,
+      "Health Canada": 1051,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -222,13 +222,13 @@
   },
   {
     "product_category": "Clothing & Textiles",
-    "total": 780,
+    "total": 785,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 189,
       "FDA": 0,
       "Health Canada": 566,
-      "NZ Product Safety": 25,
+      "NZ Product Safety": 30,
       "OPSS": 0,
       "RappelConso": 0
     }
@@ -261,12 +261,12 @@
   },
   {
     "product_category": "Bus",
-    "total": 556,
+    "total": 557,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 556,
+      "Health Canada": 557,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -1547,7 +1547,7 @@
     }
   },
   {
-    "product_category": "Anaesthesiology - Cardiovascular",
+    "product_category": "Egg Products",
     "total": 5,
     "by_source": {
       "CPSC": 0,
@@ -1560,7 +1560,7 @@
     }
   },
   {
-    "product_category": "Egg Products",
+    "product_category": "Anaesthesiology - Cardiovascular",
     "total": 5,
     "by_source": {
       "CPSC": 0,
@@ -1600,6 +1600,19 @@
   },
   {
     "product_category": "Bus - School Bus - Truck - Med. & H.D.",
+    "total": 5,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 5,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Suv - Light Truck & Van - Car",
     "total": 5,
     "by_source": {
       "CPSC": 0,
@@ -1730,19 +1743,6 @@
   },
   {
     "product_category": "Beverages",
-    "total": 4,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 4,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "Suv - Light Truck & Van - Car",
     "total": 4,
     "by_source": {
       "CPSC": 0,

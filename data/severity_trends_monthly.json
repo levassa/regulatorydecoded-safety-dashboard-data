@@ -2065,11 +2065,11 @@
   },
   {
     "month": "2020-01",
-    "Fatal": 7,
+    "Fatal": 6,
     "Minor": 62,
     "Moderate": 68,
     "Not Reported": 27,
-    "Serious": 79
+    "Serious": 78
   },
   {
     "month": "2020-02",
@@ -2618,9 +2618,9 @@
   {
     "month": "2025-10",
     "Fatal": 30,
-    "Minor": 78,
+    "Minor": 72,
     "Moderate": 90,
-    "Not Reported": 595,
+    "Not Reported": 593,
     "Serious": 9
   },
   {
@@ -2645,7 +2645,7 @@
     "Minor": 75,
     "Moderate": 43,
     "Not Reported": 352,
-    "Serious": 34
+    "Serious": 42
   },
   {
     "month": "2026-02",
@@ -2708,7 +2708,7 @@
     "Fatal": 36,
     "Minor": 53,
     "Moderate": 46,
-    "Not Reported": 335,
+    "Not Reported": 334,
     "Serious": 13
   },
   {
@@ -2721,10 +2721,18 @@
   },
   {
     "month": "2026-11",
-    "Fatal": 20,
-    "Minor": 55,
-    "Moderate": 46,
-    "Not Reported": 426,
+    "Fatal": 23,
+    "Minor": 56,
+    "Moderate": 47,
+    "Not Reported": 428,
     "Serious": 21
+  },
+  {
+    "month": "2026-12",
+    "Fatal": 0,
+    "Minor": 8,
+    "Moderate": 0,
+    "Not Reported": 0,
+    "Serious": 0
   }
 ]

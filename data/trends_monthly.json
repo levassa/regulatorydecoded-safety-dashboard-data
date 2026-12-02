@@ -2067,7 +2067,7 @@
     "month": "2020-01",
     "CPSC": 17,
     "EU Safety Gate": 0,
-    "FDA": 78,
+    "FDA": 76,
     "Health Canada": 148,
     "OPSS": 0
   },
@@ -2621,7 +2621,7 @@
     "EU Safety Gate": 459,
     "FDA": 0,
     "Health Canada": 221,
-    "OPSS": 71
+    "OPSS": 63
   },
   {
     "month": "2025-11",
@@ -2643,7 +2643,7 @@
     "month": "2026-01",
     "CPSC": 50,
     "EU Safety Gate": 264,
-    "FDA": 28,
+    "FDA": 36,
     "Health Canada": 126,
     "OPSS": 68
   },
@@ -2708,7 +2708,7 @@
     "CPSC": 50,
     "EU Safety Gate": 248,
     "FDA": 0,
-    "Health Canada": 126,
+    "Health Canada": 125,
     "OPSS": 59
   },
   {
@@ -2721,10 +2721,18 @@
   },
   {
     "month": "2026-11",
-    "CPSC": 33,
+    "CPSC": 35,
     "EU Safety Gate": 351,
     "FDA": 0,
-    "Health Canada": 126,
+    "Health Canada": 131,
     "OPSS": 58
+  },
+  {
+    "month": "2026-12",
+    "CPSC": 0,
+    "EU Safety Gate": 0,
+    "FDA": 0,
+    "Health Canada": 0,
+    "OPSS": 8
   }
 ]
