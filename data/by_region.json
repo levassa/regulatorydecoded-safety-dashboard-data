@@ -1,7 +1,7 @@
 [
   {
     "region": "Canada",
-    "total": 34453,
+    "total": 34456,
     "by_category": {
       "1 November 2019Greenstar Holding - 6 Pack Coloured Ducks": 0,
       "1 November 2019Greenstar Holding - Large Yellow Duck": 0,
@@ -208,7 +208,7 @@
       "Bus - School Bus - Truck - Med. & H.D.": 5,
       "Bus - Truck - Med. & H.D.": 14,
       "Bus - Truck - Med. & H.D. - School Bus": 1,
-      "Candy, Confectionary, Snacks And Sweeteners": 195,
+      "Candy, Confectionary, Snacks And Sweeteners": 196,
       "Candy, Confectionary, Snacks And Sweeteners - Nuts, Grains, And Seeds": 5,
       "Cannabis": 100,
       "Canned": 5,
@@ -407,7 +407,7 @@
       "Motor Vehicles": 244,
       "Motorcycle": 526,
       "Motorcycle - Motor Tricycle": 1,
-      "Natural Health Products": 1051,
+      "Natural Health Products": 1052,
       "Neurology": 66,
       "Neurology - Anaesthesiology": 1,
       "Neurology - Cardiovascular - General And Plastic Surgery": 1,
@@ -426,7 +426,7 @@
       "Ophthalmology": 31,
       "Ophthalmology - General Hospital And Personal Use": 1,
       "Orthopaedics": 102,
-      "Other": 556,
+      "Other": 557,
       "Other -  Herbal Product For Smoking": 0,
       "Other - Back Patch, Recovery Tape": 0,
       "Other - Books": 0,
@@ -518,8 +518,8 @@
     },
     "by_severity": {
       "Fatal": 0,
-      "Minor": 4354,
-      "Moderate": 8800,
+      "Minor": 4356,
+      "Moderate": 8801,
       "Not Reported": 18365,
       "Serious": 2934
     }
@@ -3143,9 +3143,9 @@
     },
     "by_severity": {
       "Fatal": 5,
-      "Minor": 783,
+      "Minor": 782,
       "Moderate": 0,
-      "Not Reported": 210,
+      "Not Reported": 211,
       "Serious": 2
     }
   }

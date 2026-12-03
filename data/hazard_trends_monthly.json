@@ -3601,7 +3601,7 @@
     "Allergen": 3,
     "Chemical / Toxic Substance": 10,
     "Electrical Fault": 19,
-    "Flammability / Overheating": 45,
+    "Flammability / Overheating": 44,
     "Microbiological Contamination": 36,
     "Other": 609,
     "Radiation": 25,
@@ -3752,12 +3752,12 @@
   },
   {
     "month": "2026-12",
-    "Allergen": 0,
-    "Chemical / Toxic Substance": 0,
+    "Allergen": 1,
+    "Chemical / Toxic Substance": 1,
     "Electrical Fault": 1,
     "Flammability / Overheating": 0,
     "Microbiological Contamination": 0,
-    "Other": 5,
+    "Other": 7,
     "Radiation": 0,
     "Small Parts / Choking Hazard": 2
   }

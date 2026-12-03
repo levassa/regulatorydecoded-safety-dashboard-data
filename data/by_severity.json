@@ -1087,10 +1087,10 @@
   },
   {
     "severity": "Moderate",
-    "total": 9446,
+    "total": 9447,
     "total_injuries": 0,
     "by_region": {
-      "Canada": 8800,
+      "Canada": 8801,
       "EU / EEA": 0,
       "France": 0,
       "New Zealand": 1,
@@ -1521,7 +1521,7 @@
       "Ophthalmology": 30,
       "Ophthalmology - General Hospital And Personal Use": 1,
       "Orthopaedics": 98,
-      "Other": 723,
+      "Other": 724,
       "Other -  Herbal Product For Smoking": 0,
       "Other - Back Patch, Recovery Tape": 0,
       "Other - Books": 0,
@@ -1612,7 +1612,7 @@
       "Veterinary Drugs": 22
     },
     "by_hazard_type": {
-      "Allergen": 717,
+      "Allergen": 718,
       "Chemical / Toxic Substance": 111,
       "Drowning Risk": 36,
       "Electrical Fault": 51,
@@ -1630,15 +1630,15 @@
   },
   {
     "severity": "Minor",
-    "total": 6046,
+    "total": 6047,
     "total_injuries": 0,
     "by_region": {
-      "Canada": 4354,
+      "Canada": 4356,
       "EU / EEA": 0,
       "France": 0,
       "New Zealand": 8,
       "USA": 901,
-      "United Kingdom": 783
+      "United Kingdom": 782
     },
     "by_category": {
       "1 November 2019Greenstar Holding - 6 Pack Coloured Ducks": 0,
@@ -1846,7 +1846,7 @@
       "Bus - School Bus - Truck - Med. & H.D.": 0,
       "Bus - Truck - Med. & H.D.": 0,
       "Bus - Truck - Med. & H.D. - School Bus": 0,
-      "Candy, Confectionary, Snacks And Sweeteners": 41,
+      "Candy, Confectionary, Snacks And Sweeteners": 42,
       "Candy, Confectionary, Snacks And Sweeteners - Nuts, Grains, And Seeds": 0,
       "Cannabis": 0,
       "Canned": 1,
@@ -2045,7 +2045,7 @@
       "Motor Vehicles": 1,
       "Motorcycle": 0,
       "Motorcycle - Motor Tricycle": 0,
-      "Natural Health Products": 122,
+      "Natural Health Products": 123,
       "Neurology": 0,
       "Neurology - Anaesthesiology": 0,
       "Neurology - Cardiovascular - General And Plastic Surgery": 0,
@@ -2064,7 +2064,7 @@
       "Ophthalmology": 0,
       "Ophthalmology - General Hospital And Personal Use": 0,
       "Orthopaedics": 0,
-      "Other": 1782,
+      "Other": 1781,
       "Other -  Herbal Product For Smoking": 0,
       "Other - Back Patch, Recovery Tape": 0,
       "Other - Books": 0,
@@ -2161,11 +2161,11 @@
       "Electrical Fault": 166,
       "Entrapment": 23,
       "Explosion": 50,
-      "Flammability / Overheating": 601,
+      "Flammability / Overheating": 600,
       "Instability / Fall Risk": 77,
       "Mechanical Failure": 92,
       "Microbiological Contamination": 150,
-      "Other": 3785,
+      "Other": 3787,
       "Radiation": 11,
       "Sharp Edges / Points": 72,
       "Small Parts / Choking Hazard": 250
@@ -2173,7 +2173,7 @@
   },
   {
     "severity": "Not Reported",
-    "total": 28200,
+    "total": 28201,
     "total_injuries": 0,
     "by_region": {
       "Canada": 18365,
@@ -2181,7 +2181,7 @@
       "France": 3000,
       "New Zealand": 1623,
       "USA": 2,
-      "United Kingdom": 210
+      "United Kingdom": 211
     },
     "by_category": {
       "1 November 2019Greenstar Holding - 6 Pack Coloured Ducks": 1,
@@ -2607,7 +2607,7 @@
       "Ophthalmology": 0,
       "Ophthalmology - General Hospital And Personal Use": 0,
       "Orthopaedics": 0,
-      "Other": 3537,
+      "Other": 3538,
       "Other -  Herbal Product For Smoking": 1,
       "Other - Back Patch, Recovery Tape": 1,
       "Other - Books": 1,
@@ -2699,7 +2699,7 @@
     },
     "by_hazard_type": {
       "Allergen": 446,
-      "Chemical / Toxic Substance": 586,
+      "Chemical / Toxic Substance": 587,
       "Drowning Risk": 123,
       "Electrical Fault": 1413,
       "Entrapment": 93,
