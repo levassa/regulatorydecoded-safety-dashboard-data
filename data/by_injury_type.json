@@ -1,13 +1,13 @@
 [
   {
     "injury_type": "Not Specified",
-    "total": 45917,
+    "total": 45927,
     "by_source": {
-      "CPSC": 355,
+      "CPSC": 356,
       "EU Safety Gate": 5000,
       "FDA": 3258,
-      "Health Canada": 32135,
-      "NZ Product Safety": 1588,
+      "Health Canada": 32143,
+      "NZ Product Safety": 1589,
       "OPSS": 581,
       "RappelConso": 3000
     }
@@ -53,9 +53,9 @@
   },
   {
     "injury_type": "Fall Injury",
-    "total": 532,
+    "total": 534,
     "by_source": {
-      "CPSC": 171,
+      "CPSC": 173,
       "EU Safety Gate": 0,
       "FDA": 32,
       "Health Canada": 329,
@@ -66,9 +66,9 @@
   },
   {
     "injury_type": "Poisoning / Ingestion",
-    "total": 509,
+    "total": 510,
     "by_source": {
-      "CPSC": 334,
+      "CPSC": 335,
       "EU Safety Gate": 0,
       "FDA": 12,
       "Health Canada": 152,
@@ -105,9 +105,9 @@
   },
   {
     "injury_type": "Electric Shock",
-    "total": 294,
+    "total": 295,
     "by_source": {
-      "CPSC": 74,
+      "CPSC": 75,
       "EU Safety Gate": 0,
       "FDA": 14,
       "Health Canada": 72,
@@ -131,9 +131,9 @@
   },
   {
     "injury_type": "Entrapment",
-    "total": 282,
+    "total": 283,
     "by_source": {
-      "CPSC": 192,
+      "CPSC": 193,
       "EU Safety Gate": 0,
       "FDA": 3,
       "Health Canada": 74,
