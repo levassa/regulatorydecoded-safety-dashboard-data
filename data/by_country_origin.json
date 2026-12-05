@@ -1,35 +1,35 @@
 [
   {
     "country": "United States",
-    "count": 3770
+    "count": 3768
   },
   {
     "country": "People's Republic of China",
-    "count": 2867
+    "count": 2874
   },
   {
     "country": "Unknown",
-    "count": 471
+    "count": 478
   },
   {
     "country": "Italy",
-    "count": 301
+    "count": 305
   },
   {
     "country": "Germany",
-    "count": 280
+    "count": 277
   },
   {
     "country": "France",
-    "count": 247
-  },
-  {
-    "country": "Spain",
-    "count": 105
+    "count": 241
   },
   {
     "country": "United Kingdom",
     "count": 102
+  },
+  {
+    "country": "Spain",
+    "count": 101
   },
   {
     "country": "Poland",
@@ -37,19 +37,19 @@
   },
   {
     "country": "Sweden",
-    "count": 58
-  },
-  {
-    "country": "Japan",
-    "count": 52
+    "count": 59
   },
   {
     "country": "Türkiye",
-    "count": 52
+    "count": 50
+  },
+  {
+    "country": "Japan",
+    "count": 50
   },
   {
     "country": "Hong Kong",
-    "count": 48
+    "count": 47
   },
   {
     "country": "India",
@@ -57,7 +57,7 @@
   },
   {
     "country": "Czechia",
-    "count": 39
+    "count": 38
   },
   {
     "country": "Canada",
@@ -65,19 +65,19 @@
   },
   {
     "country": "The Netherlands",
-    "count": 29
-  },
-  {
-    "country": "Israel",
-    "count": 27
+    "count": 31
   },
   {
     "country": "China",
     "count": 27
   },
   {
+    "country": "Israel",
+    "count": 27
+  },
+  {
     "country": "Austria",
-    "count": 26
+    "count": 24
   },
   {
     "country": "Ireland",
@@ -89,11 +89,11 @@
   },
   {
     "country": "United Arab Emirates",
-    "count": 19
+    "count": 18
   },
   {
     "country": "Pakistan",
-    "count": 19
+    "count": 18
   },
   {
     "country": "Belgium",
@@ -105,7 +105,7 @@
   },
   {
     "country": "Switzerland",
-    "count": 15
+    "count": 16
   },
   {
     "country": "Denmark",
@@ -113,7 +113,7 @@
   },
   {
     "country": "Republic of Korea",
-    "count": 13
+    "count": 14
   },
   {
     "country": "Portugal",

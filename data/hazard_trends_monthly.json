@@ -3581,7 +3581,7 @@
     "Electrical Fault": 7,
     "Flammability / Overheating": 16,
     "Microbiological Contamination": 21,
-    "Other": 219,
+    "Other": 118,
     "Radiation": 15,
     "Small Parts / Choking Hazard": 5
   },
@@ -3702,7 +3702,7 @@
     "Electrical Fault": 28,
     "Flammability / Overheating": 25,
     "Microbiological Contamination": 4,
-    "Other": 363,
+    "Other": 362,
     "Radiation": 27,
     "Small Parts / Choking Hazard": 15
   },
@@ -3746,18 +3746,18 @@
     "Electrical Fault": 17,
     "Flammability / Overheating": 24,
     "Microbiological Contamination": 2,
-    "Other": 461,
+    "Other": 462,
     "Radiation": 9,
     "Small Parts / Choking Hazard": 20
   },
   {
     "month": "2026-12",
     "Allergen": 1,
-    "Chemical / Toxic Substance": 3,
+    "Chemical / Toxic Substance": 4,
     "Electrical Fault": 2,
     "Flammability / Overheating": 3,
     "Microbiological Contamination": 0,
-    "Other": 15,
+    "Other": 124,
     "Radiation": 0,
     "Small Parts / Choking Hazard": 3
   }

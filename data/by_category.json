@@ -1,12 +1,12 @@
 [
   {
     "product_category": "Medical Devices",
-    "total": 8815,
+    "total": 8816,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 2000,
-      "Health Canada": 6803,
+      "Health Canada": 6804,
       "NZ Product Safety": 12,
       "OPSS": 0,
       "RappelConso": 0
@@ -53,12 +53,12 @@
   },
   {
     "product_category": "Toys & Childcare",
-    "total": 2410,
+    "total": 2405,
     "by_source": {
       "CPSC": 0,
-      "EU Safety Gate": 1163,
+      "EU Safety Gate": 1157,
       "FDA": 0,
-      "Health Canada": 753,
+      "Health Canada": 754,
       "NZ Product Safety": 494,
       "OPSS": 0,
       "RappelConso": 0
@@ -66,10 +66,10 @@
   },
   {
     "product_category": "Electrical & Electronics",
-    "total": 1715,
+    "total": 1714,
     "by_source": {
       "CPSC": 0,
-      "EU Safety Gate": 1022,
+      "EU Safety Gate": 1021,
       "FDA": 0,
       "Health Canada": 442,
       "NZ Product Safety": 251,
@@ -118,10 +118,10 @@
   },
   {
     "product_category": "Cosmetics & Personal Care",
-    "total": 1264,
+    "total": 1282,
     "by_source": {
       "CPSC": 0,
-      "EU Safety Gate": 1013,
+      "EU Safety Gate": 1031,
       "FDA": 0,
       "Health Canada": 201,
       "NZ Product Safety": 50,
@@ -170,10 +170,10 @@
   },
   {
     "product_category": "Motor Vehicles",
-    "total": 986,
+    "total": 972,
     "by_source": {
       "CPSC": 0,
-      "EU Safety Gate": 492,
+      "EU Safety Gate": 478,
       "FDA": 0,
       "Health Canada": 244,
       "NZ Product Safety": 250,
@@ -196,10 +196,10 @@
   },
   {
     "product_category": "Tools & Machinery",
-    "total": 921,
+    "total": 924,
     "by_source": {
       "CPSC": 0,
-      "EU Safety Gate": 335,
+      "EU Safety Gate": 338,
       "FDA": 0,
       "Health Canada": 508,
       "NZ Product Safety": 78,
@@ -212,9 +212,9 @@
     "total": 885,
     "by_source": {
       "CPSC": 0,
-      "EU Safety Gate": 134,
+      "EU Safety Gate": 132,
       "FDA": 0,
-      "Health Canada": 652,
+      "Health Canada": 654,
       "NZ Product Safety": 99,
       "OPSS": 0,
       "RappelConso": 0
@@ -222,10 +222,10 @@
   },
   {
     "product_category": "Clothing & Textiles",
-    "total": 787,
+    "total": 782,
     "by_source": {
       "CPSC": 0,
-      "EU Safety Gate": 191,
+      "EU Safety Gate": 186,
       "FDA": 0,
       "Health Canada": 566,
       "NZ Product Safety": 30,
@@ -248,10 +248,10 @@
   },
   {
     "product_category": "Chemicals",
-    "total": 616,
+    "total": 615,
     "by_source": {
       "CPSC": 0,
-      "EU Safety Gate": 231,
+      "EU Safety Gate": 230,
       "FDA": 0,
       "Health Canada": 375,
       "NZ Product Safety": 10,
@@ -365,10 +365,10 @@
   },
   {
     "product_category": "Jewellery",
-    "total": 235,
+    "total": 240,
     "by_source": {
       "CPSC": 0,
-      "EU Safety Gate": 141,
+      "EU Safety Gate": 146,
       "FDA": 0,
       "Health Canada": 94,
       "NZ Product Safety": 0,
@@ -378,12 +378,12 @@
   },
   {
     "product_category": "General And Plastic Surgery",
-    "total": 200,
+    "total": 201,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 200,
+      "Health Canada": 201,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -404,12 +404,12 @@
   },
   {
     "product_category": "Anaesthesiology",
-    "total": 161,
+    "total": 162,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 161,
+      "Health Canada": 162,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -650,6 +650,19 @@
     }
   },
   {
+    "product_category": "Snowmobile",
+    "total": 70,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 70,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
     "product_category": "Haematology",
     "total": 70,
     "by_source": {
@@ -663,26 +676,13 @@
     }
   },
   {
-    "product_category": "Snowmobile",
-    "total": 69,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 69,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
     "product_category": "Neurology",
-    "total": 66,
+    "total": 67,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 66,
+      "Health Canada": 67,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -742,10 +742,10 @@
   },
   {
     "product_category": "Decorative Articles",
-    "total": 51,
+    "total": 54,
     "by_source": {
       "CPSC": 0,
-      "EU Safety Gate": 51,
+      "EU Safety Gate": 54,
       "FDA": 0,
       "Health Canada": 0,
       "NZ Product Safety": 0,
@@ -833,12 +833,12 @@
   },
   {
     "product_category": "Dental",
-    "total": 39,
+    "total": 40,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 39,
+      "Health Canada": 40,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -950,12 +950,12 @@
   },
   {
     "product_category": "Alcoholic",
-    "total": 26,
+    "total": 27,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 26,
+      "Health Canada": 27,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -1196,11 +1196,11 @@
     }
   },
   {
-    "product_category": "Stationery",
-    "total": 9,
+    "product_category": "Construction Products",
+    "total": 10,
     "by_source": {
       "CPSC": 0,
-      "EU Safety Gate": 9,
+      "EU Safety Gate": 10,
       "FDA": 0,
       "Health Canada": 0,
       "NZ Product Safety": 0,
@@ -1235,19 +1235,6 @@
     }
   },
   {
-    "product_category": "Construction Products",
-    "total": 9,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 9,
-      "FDA": 0,
-      "Health Canada": 0,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
     "product_category": "Car - Light Truck & Van",
     "total": 9,
     "by_source": {
@@ -1255,6 +1242,19 @@
       "EU Safety Gate": 0,
       "FDA": 0,
       "Health Canada": 9,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Immunology",
+    "total": 8,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 8,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -1300,7 +1300,7 @@
     }
   },
   {
-    "product_category": "Immunology",
+    "product_category": "Specialized Products - Natural Health Products",
     "total": 8,
     "by_source": {
       "CPSC": 0,
@@ -1339,13 +1339,13 @@
     }
   },
   {
-    "product_category": "Specialized Products - Natural Health Products",
+    "product_category": "Stationery",
     "total": 8,
     "by_source": {
       "CPSC": 0,
-      "EU Safety Gate": 0,
+      "EU Safety Gate": 8,
       "FDA": 0,
-      "Health Canada": 8,
+      "Health Canada": 0,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
