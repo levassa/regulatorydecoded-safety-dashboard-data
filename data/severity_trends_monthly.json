@@ -2724,7 +2724,7 @@
     "Fatal": 23,
     "Minor": 56,
     "Moderate": 47,
-    "Not Reported": 432,
+    "Not Reported": 431,
     "Serious": 21
   },
   {
@@ -2732,7 +2732,7 @@
     "Fatal": 4,
     "Minor": 17,
     "Moderate": 11,
-    "Not Reported": 108,
-    "Serious": 2
+    "Not Reported": 115,
+    "Serious": 4
   }
 ]

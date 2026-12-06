@@ -79,12 +79,12 @@
   },
   {
     "product_category": "Car",
-    "total": 1564,
+    "total": 1565,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 1564,
+      "Health Canada": 1565,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -92,12 +92,12 @@
   },
   {
     "product_category": "Suv",
-    "total": 1487,
+    "total": 1488,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 1487,
+      "Health Canada": 1488,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -157,12 +157,12 @@
   },
   {
     "product_category": "Truck - Med. & H.D.",
-    "total": 996,
+    "total": 999,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 996,
+      "Health Canada": 999,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -196,12 +196,12 @@
   },
   {
     "product_category": "Tools & Machinery",
-    "total": 924,
+    "total": 925,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 338,
       "FDA": 0,
-      "Health Canada": 508,
+      "Health Canada": 509,
       "NZ Product Safety": 78,
       "OPSS": 0,
       "RappelConso": 0
@@ -573,12 +573,12 @@
   },
   {
     "product_category": "Dairy",
-    "total": 91,
+    "total": 92,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 91,
+      "Health Canada": 92,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -820,12 +820,12 @@
   },
   {
     "product_category": "Herbs And Spices",
-    "total": 42,
+    "total": 43,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 42,
+      "Health Canada": 43,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0

@@ -1,12 +1,12 @@
 [
   {
     "injury_type": "Not Specified",
-    "total": 45936,
+    "total": 45944,
     "by_source": {
       "CPSC": 356,
       "EU Safety Gate": 5000,
       "FDA": 3258,
-      "Health Canada": 32152,
+      "Health Canada": 32160,
       "NZ Product Safety": 1589,
       "OPSS": 581,
       "RappelConso": 3000

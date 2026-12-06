@@ -3746,19 +3746,19 @@
     "Electrical Fault": 17,
     "Flammability / Overheating": 24,
     "Microbiological Contamination": 2,
-    "Other": 462,
+    "Other": 461,
     "Radiation": 9,
     "Small Parts / Choking Hazard": 20
   },
   {
     "month": "2026-12",
-    "Allergen": 1,
+    "Allergen": 2,
     "Chemical / Toxic Substance": 4,
     "Electrical Fault": 2,
     "Flammability / Overheating": 3,
-    "Microbiological Contamination": 0,
-    "Other": 124,
-    "Radiation": 0,
+    "Microbiological Contamination": 1,
+    "Other": 130,
+    "Radiation": 1,
     "Small Parts / Choking Hazard": 3
   }
 ]

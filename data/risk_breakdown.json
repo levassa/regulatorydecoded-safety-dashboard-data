@@ -41,7 +41,7 @@
   },
   {
     "risk_type": "Brakes",
-    "count": 906,
+    "count": 907,
     "percentage": 1.8
   },
   {
@@ -81,12 +81,12 @@
   },
   {
     "risk_type": "Airbag",
-    "count": 642,
+    "count": 643,
     "percentage": 1.2
   },
   {
     "risk_type": "Powertrain",
-    "count": 610,
+    "count": 612,
     "percentage": 1.2
   },
   {
@@ -106,7 +106,7 @@
   },
   {
     "risk_type": "Engine",
-    "count": 514,
+    "count": 515,
     "percentage": 1.0
   },
   {
@@ -116,7 +116,7 @@
   },
   {
     "risk_type": "Listeria",
-    "count": 511,
+    "count": 512,
     "percentage": 1.0
   },
   {
@@ -146,7 +146,7 @@
   },
   {
     "risk_type": "Visual System",
-    "count": 362,
+    "count": 363,
     "percentage": 0.7
   },
   {
@@ -520,6 +520,11 @@
     "percentage": 0.0
   },
   {
+    "risk_type": "Wheat - Gluten",
+    "count": 15,
+    "percentage": 0.0
+  },
+  {
     "risk_type": "Recall Required By Order Of Permanent Injunction. The Products Are Misbranded And Deemed Unapproved Drugs Based On Labeling Claims.",
     "count": 15,
     "percentage": 0.0
@@ -527,11 +532,6 @@
   {
     "risk_type": "Gluten - Wheat",
     "count": 15,
-    "percentage": 0.0
-  },
-  {
-    "risk_type": "Wheat - Gluten",
-    "count": 14,
     "percentage": 0.0
   },
   {
