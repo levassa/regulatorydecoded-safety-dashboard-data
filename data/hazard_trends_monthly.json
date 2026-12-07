@@ -3754,11 +3754,11 @@
     "month": "2026-12",
     "Allergen": 2,
     "Chemical / Toxic Substance": 4,
-    "Electrical Fault": 2,
+    "Electrical Fault": 3,
     "Flammability / Overheating": 3,
     "Microbiological Contamination": 1,
-    "Other": 130,
-    "Radiation": 1,
+    "Other": 132,
+    "Radiation": 2,
     "Small Parts / Choking Hazard": 3
   }
 ]

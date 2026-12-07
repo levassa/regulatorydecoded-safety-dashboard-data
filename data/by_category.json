@@ -92,12 +92,12 @@
   },
   {
     "product_category": "Suv",
-    "total": 1488,
+    "total": 1489,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 1488,
+      "Health Canada": 1489,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -157,12 +157,12 @@
   },
   {
     "product_category": "Truck - Med. & H.D.",
-    "total": 999,
+    "total": 1001,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 999,
+      "Health Canada": 1001,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -170,12 +170,12 @@
   },
   {
     "product_category": "Motor Vehicles",
-    "total": 972,
+    "total": 973,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 478,
       "FDA": 0,
-      "Health Canada": 244,
+      "Health Canada": 245,
       "NZ Product Safety": 250,
       "OPSS": 0,
       "RappelConso": 0

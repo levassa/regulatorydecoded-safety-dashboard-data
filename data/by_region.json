@@ -1,7 +1,7 @@
 [
   {
     "region": "Canada",
-    "total": 34482,
+    "total": 34486,
     "by_category": {
       "1 November 2019Greenstar Holding - 6 Pack Coloured Ducks": 0,
       "1 November 2019Greenstar Holding - Large Yellow Duck": 0,
@@ -404,7 +404,7 @@
       "Motor Tricycle": 23,
       "Motor Tricycle - Motorcycle": 3,
       "Motor Tricycle - Motorcycle - A.T.V.": 1,
-      "Motor Vehicles": 244,
+      "Motor Vehicles": 245,
       "Motorcycle": 526,
       "Motorcycle - Motor Tricycle": 1,
       "Natural Health Products": 1052,
@@ -482,7 +482,7 @@
       "Specialized Products - Other": 2,
       "Sports & Leisure": 654,
       "Stationery": 0,
-      "Suv": 1488,
+      "Suv": 1489,
       "Suv - Car": 142,
       "Suv - Car - Light Truck & Van": 6,
       "Suv - Car - Minivan - Light Truck & Van": 1,
@@ -498,7 +498,7 @@
       "Suv - Truck - Med. & H.D. - Car - Chassis Cab - Light Truck & Van - Minivan": 1,
       "Tools & Machinery": 509,
       "Toys & Childcare": 754,
-      "Truck - Med. & H.D.": 999,
+      "Truck - Med. & H.D.": 1001,
       "Truck - Med. & H.D. - A.T.V.": 1,
       "Truck - Med. & H.D. - Bus": 5,
       "Truck - Med. & H.D. - Chassis Cab": 1,
@@ -520,7 +520,7 @@
       "Fatal": 0,
       "Minor": 4357,
       "Moderate": 8809,
-      "Not Reported": 18379,
+      "Not Reported": 18383,
       "Serious": 2937
     }
   },
