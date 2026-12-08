@@ -196,13 +196,13 @@
   },
   {
     "product_category": "Tools & Machinery",
-    "total": 925,
+    "total": 926,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 338,
       "FDA": 0,
       "Health Canada": 509,
-      "NZ Product Safety": 78,
+      "NZ Product Safety": 79,
       "OPSS": 0,
       "RappelConso": 0
     }

@@ -2163,7 +2163,7 @@
     "month": "2021-01",
     "CPSC": 11,
     "EU Safety Gate": 0,
-    "FDA": 91,
+    "FDA": 89,
     "Health Canada": 98,
     "OPSS": 0
   },
@@ -2621,7 +2621,7 @@
     "EU Safety Gate": 459,
     "FDA": 0,
     "Health Canada": 221,
-    "OPSS": 55
+    "OPSS": 52
   },
   {
     "month": "2025-11",
@@ -2643,7 +2643,7 @@
     "month": "2026-01",
     "CPSC": 50,
     "EU Safety Gate": 264,
-    "FDA": 36,
+    "FDA": 50,
     "Health Canada": 126,
     "OPSS": 68
   },
@@ -2733,6 +2733,6 @@
     "EU Safety Gate": 101,
     "FDA": 0,
     "Health Canada": 32,
-    "OPSS": 16
+    "OPSS": 19
   }
 ]

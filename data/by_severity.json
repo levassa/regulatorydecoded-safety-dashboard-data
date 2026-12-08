@@ -1069,17 +1069,17 @@
       "Veterinary Drugs": 5
     },
     "by_hazard_type": {
-      "Allergen": 1483,
-      "Chemical / Toxic Substance": 211,
-      "Drowning Risk": 82,
-      "Electrical Fault": 69,
+      "Allergen": 1482,
+      "Chemical / Toxic Substance": 209,
+      "Drowning Risk": 84,
+      "Electrical Fault": 70,
       "Entrapment": 13,
       "Explosion": 77,
       "Flammability / Overheating": 57,
-      "Instability / Fall Risk": 32,
-      "Mechanical Failure": 229,
-      "Microbiological Contamination": 1762,
-      "Other": 2872,
+      "Instability / Fall Risk": 33,
+      "Mechanical Failure": 228,
+      "Microbiological Contamination": 1761,
+      "Other": 2873,
       "Radiation": 50,
       "Sharp Edges / Points": 66,
       "Small Parts / Choking Hazard": 12
@@ -1630,7 +1630,7 @@
   },
   {
     "severity": "Minor",
-    "total": 6048,
+    "total": 6049,
     "total_injuries": 0,
     "by_region": {
       "Canada": 4357,
@@ -1638,7 +1638,7 @@
       "France": 0,
       "New Zealand": 8,
       "USA": 901,
-      "United Kingdom": 782
+      "United Kingdom": 783
     },
     "by_category": {
       "1 November 2019Greenstar Holding - 6 Pack Coloured Ducks": 0,
@@ -2064,7 +2064,7 @@
       "Ophthalmology": 0,
       "Ophthalmology - General Hospital And Personal Use": 0,
       "Orthopaedics": 0,
-      "Other": 1781,
+      "Other": 1782,
       "Other -  Herbal Product For Smoking": 0,
       "Other - Back Patch, Recovery Tape": 0,
       "Other - Books": 0,
@@ -2165,7 +2165,7 @@
       "Instability / Fall Risk": 77,
       "Mechanical Failure": 92,
       "Microbiological Contamination": 150,
-      "Other": 3789,
+      "Other": 3790,
       "Radiation": 11,
       "Sharp Edges / Points": 72,
       "Small Parts / Choking Hazard": 250
@@ -2179,9 +2179,9 @@
       "Canada": 18383,
       "EU / EEA": 5000,
       "France": 3000,
-      "New Zealand": 1624,
+      "New Zealand": 1625,
       "USA": 2,
-      "United Kingdom": 211
+      "United Kingdom": 210
     },
     "by_category": {
       "1 November 2019Greenstar Holding - 6 Pack Coloured Ducks": 1,
@@ -2607,7 +2607,7 @@
       "Ophthalmology": 0,
       "Ophthalmology - General Hospital And Personal Use": 0,
       "Orthopaedics": 0,
-      "Other": 3538,
+      "Other": 3537,
       "Other -  Herbal Product For Smoking": 1,
       "Other - Back Patch, Recovery Tape": 1,
       "Other - Books": 1,
@@ -2677,7 +2677,7 @@
       "Suv - Minivan - Light Truck & Van": 2,
       "Suv - Truck - Med. & H.D.": 1,
       "Suv - Truck - Med. & H.D. - Car - Chassis Cab - Light Truck & Van - Minivan": 1,
-      "Tools & Machinery": 923,
+      "Tools & Machinery": 924,
       "Toys & Childcare": 2394,
       "Truck - Med. & H.D.": 1001,
       "Truck - Med. & H.D. - A.T.V.": 1,
@@ -2699,8 +2699,8 @@
     },
     "by_hazard_type": {
       "Allergen": 446,
-      "Chemical / Toxic Substance": 589,
-      "Drowning Risk": 123,
+      "Chemical / Toxic Substance": 588,
+      "Drowning Risk": 124,
       "Electrical Fault": 1414,
       "Entrapment": 93,
       "Explosion": 41,

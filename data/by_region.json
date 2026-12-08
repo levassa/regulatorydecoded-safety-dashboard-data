@@ -1576,7 +1576,7 @@
   },
   {
     "region": "New Zealand",
-    "total": 1637,
+    "total": 1638,
     "by_category": {
       "1 November 2019Greenstar Holding - 6 Pack Coloured Ducks": 1,
       "1 November 2019Greenstar Holding - Large Yellow Duck": 1,
@@ -2071,7 +2071,7 @@
       "Suv - Minivan - Light Truck & Van": 0,
       "Suv - Truck - Med. & H.D.": 0,
       "Suv - Truck - Med. & H.D. - Car - Chassis Cab - Light Truck & Van - Minivan": 0,
-      "Tools & Machinery": 78,
+      "Tools & Machinery": 79,
       "Toys & Childcare": 494,
       "Truck - Med. & H.D.": 0,
       "Truck - Med. & H.D. - A.T.V.": 0,
@@ -2095,7 +2095,7 @@
       "Fatal": 1,
       "Minor": 8,
       "Moderate": 1,
-      "Not Reported": 1624,
+      "Not Reported": 1625,
       "Serious": 3
     }
   },
@@ -3143,9 +3143,9 @@
     },
     "by_severity": {
       "Fatal": 5,
-      "Minor": 782,
+      "Minor": 783,
       "Moderate": 0,
-      "Not Reported": 211,
+      "Not Reported": 210,
       "Serious": 2
     }
   }

@@ -1,7 +1,7 @@
 [
   {
     "country": "United States",
-    "count": 3768
+    "count": 3766
   },
   {
     "country": "People's Republic of China",
@@ -13,7 +13,7 @@
   },
   {
     "country": "Italy",
-    "count": 305
+    "count": 306
   },
   {
     "country": "Germany",
@@ -61,7 +61,7 @@
   },
   {
     "country": "Canada",
-    "count": 33
+    "count": 35
   },
   {
     "country": "The Netherlands",
@@ -69,7 +69,7 @@
   },
   {
     "country": "China",
-    "count": 27
+    "count": 28
   },
   {
     "country": "Israel",
@@ -100,19 +100,19 @@
     "count": 17
   },
   {
-    "country": "Brazil",
-    "count": 16
-  },
-  {
     "country": "Switzerland",
     "count": 16
   },
   {
-    "country": "Denmark",
-    "count": 15
+    "country": "Brazil",
+    "count": 14
   },
   {
     "country": "Republic of Korea",
+    "count": 14
+  },
+  {
+    "country": "Denmark",
     "count": 14
   },
   {

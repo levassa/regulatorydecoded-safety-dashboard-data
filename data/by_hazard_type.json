@@ -1,24 +1,24 @@
 [
   {
     "hazard_type": "Other",
-    "total": 35755,
+    "total": 35757,
     "by_source": {
       "CPSC": 407,
       "EU Safety Gate": 5000,
-      "FDA": 1873,
+      "FDA": 1874,
       "Health Canada": 23698,
       "NZ Product Safety": 1517,
-      "OPSS": 260,
+      "OPSS": 261,
       "RappelConso": 3000
     }
   },
   {
     "hazard_type": "Allergen",
-    "total": 3274,
+    "total": 3273,
     "by_source": {
       "CPSC": 2,
       "EU Safety Gate": 0,
-      "FDA": 514,
+      "FDA": 513,
       "Health Canada": 2758,
       "NZ Product Safety": 0,
       "OPSS": 0,
@@ -27,11 +27,11 @@
   },
   {
     "hazard_type": "Microbiological Contamination",
-    "total": 2732,
+    "total": 2731,
     "by_source": {
       "CPSC": 12,
       "EU Safety Gate": 0,
-      "FDA": 822,
+      "FDA": 821,
       "Health Canada": 1887,
       "NZ Product Safety": 1,
       "OPSS": 10,
@@ -66,11 +66,11 @@
   },
   {
     "hazard_type": "Electrical Fault",
-    "total": 1736,
+    "total": 1737,
     "by_source": {
       "CPSC": 112,
       "EU Safety Gate": 0,
-      "FDA": 66,
+      "FDA": 67,
       "Health Canada": 1421,
       "NZ Product Safety": 7,
       "OPSS": 130,
@@ -79,14 +79,14 @@
   },
   {
     "hazard_type": "Chemical / Toxic Substance",
-    "total": 1083,
+    "total": 1080,
     "by_source": {
       "CPSC": 190,
       "EU Safety Gate": 0,
-      "FDA": 202,
+      "FDA": 200,
       "Health Canada": 588,
       "NZ Product Safety": 17,
-      "OPSS": 86,
+      "OPSS": 85,
       "RappelConso": 0
     }
   },
@@ -105,11 +105,11 @@
   },
   {
     "hazard_type": "Mechanical Failure",
-    "total": 562,
+    "total": 561,
     "by_source": {
       "CPSC": 186,
       "EU Safety Gate": 0,
-      "FDA": 207,
+      "FDA": 206,
       "Health Canada": 167,
       "NZ Product Safety": 2,
       "OPSS": 0,
@@ -118,11 +118,11 @@
   },
   {
     "hazard_type": "Instability / Fall Risk",
-    "total": 532,
+    "total": 533,
     "by_source": {
       "CPSC": 180,
       "EU Safety Gate": 0,
-      "FDA": 26,
+      "FDA": 27,
       "Health Canada": 326,
       "NZ Product Safety": 0,
       "OPSS": 0,
@@ -157,13 +157,13 @@
   },
   {
     "hazard_type": "Drowning Risk",
-    "total": 309,
+    "total": 312,
     "by_source": {
       "CPSC": 42,
       "EU Safety Gate": 0,
-      "FDA": 75,
+      "FDA": 77,
       "Health Canada": 121,
-      "NZ Product Safety": 38,
+      "NZ Product Safety": 39,
       "OPSS": 33,
       "RappelConso": 0
     }
