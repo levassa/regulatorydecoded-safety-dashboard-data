@@ -1630,10 +1630,10 @@
   },
   {
     "severity": "Minor",
-    "total": 6049,
+    "total": 6050,
     "total_injuries": 0,
     "by_region": {
-      "Canada": 4357,
+      "Canada": 4358,
       "EU / EEA": 0,
       "France": 0,
       "New Zealand": 8,
@@ -1913,7 +1913,7 @@
       "Dental - General And Plastic Surgery - General Hospital And Personal Use": 0,
       "Dental - General Hospital And Personal Use": 0,
       "Dental - Orthopaedics - General And Plastic Surgery": 0,
-      "Drugs": 446,
+      "Drugs": 447,
       "Drugs - Biologic Or Vaccine": 0,
       "Drugs - Cannabis": 0,
       "Drugs - Natural Health Products": 1,
@@ -2165,7 +2165,7 @@
       "Instability / Fall Risk": 77,
       "Mechanical Failure": 92,
       "Microbiological Contamination": 150,
-      "Other": 3790,
+      "Other": 3791,
       "Radiation": 11,
       "Sharp Edges / Points": 72,
       "Small Parts / Choking Hazard": 250
@@ -2173,10 +2173,10 @@
   },
   {
     "severity": "Not Reported",
-    "total": 28220,
+    "total": 28221,
     "total_injuries": 0,
     "by_region": {
-      "Canada": 18383,
+      "Canada": 18384,
       "EU / EEA": 5000,
       "France": 3000,
       "New Zealand": 1625,
@@ -2678,7 +2678,7 @@
       "Suv - Truck - Med. & H.D.": 1,
       "Suv - Truck - Med. & H.D. - Car - Chassis Cab - Light Truck & Van - Minivan": 1,
       "Tools & Machinery": 924,
-      "Toys & Childcare": 2394,
+      "Toys & Childcare": 2395,
       "Truck - Med. & H.D.": 1001,
       "Truck - Med. & H.D. - A.T.V.": 1,
       "Truck - Med. & H.D. - Bus": 5,
@@ -2708,10 +2708,10 @@
       "Instability / Fall Risk": 326,
       "Mechanical Failure": 39,
       "Microbiological Contamination": 90,
-      "Other": 21802,
-      "Radiation": 1655,
+      "Other": 21796,
+      "Radiation": 1661,
       "Sharp Edges / Points": 179,
-      "Small Parts / Choking Hazard": 530
+      "Small Parts / Choking Hazard": 531
     }
   }
 ]

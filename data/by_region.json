@@ -1,7 +1,7 @@
 [
   {
     "region": "Canada",
-    "total": 34486,
+    "total": 34488,
     "by_category": {
       "1 November 2019Greenstar Holding - 6 Pack Coloured Ducks": 0,
       "1 November 2019Greenstar Holding - Large Yellow Duck": 0,
@@ -275,7 +275,7 @@
       "Dental - General And Plastic Surgery - General Hospital And Personal Use": 1,
       "Dental - General Hospital And Personal Use": 2,
       "Dental - Orthopaedics - General And Plastic Surgery": 1,
-      "Drugs": 2818,
+      "Drugs": 2819,
       "Drugs - Biologic Or Vaccine": 8,
       "Drugs - Cannabis": 1,
       "Drugs - Natural Health Products": 73,
@@ -497,7 +497,7 @@
       "Suv - Truck - Med. & H.D.": 1,
       "Suv - Truck - Med. & H.D. - Car - Chassis Cab - Light Truck & Van - Minivan": 1,
       "Tools & Machinery": 509,
-      "Toys & Childcare": 754,
+      "Toys & Childcare": 755,
       "Truck - Med. & H.D.": 1001,
       "Truck - Med. & H.D. - A.T.V.": 1,
       "Truck - Med. & H.D. - Bus": 5,
@@ -518,9 +518,9 @@
     },
     "by_severity": {
       "Fatal": 0,
-      "Minor": 4357,
+      "Minor": 4358,
       "Moderate": 8809,
-      "Not Reported": 18383,
+      "Not Reported": 18384,
       "Serious": 2937
     }
   },

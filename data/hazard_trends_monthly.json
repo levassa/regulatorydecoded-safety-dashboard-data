@@ -3735,8 +3735,8 @@
     "Electrical Fault": 22,
     "Flammability / Overheating": 31,
     "Microbiological Contamination": 1,
-    "Other": 623,
-    "Radiation": 14,
+    "Other": 622,
+    "Radiation": 15,
     "Small Parts / Choking Hazard": 26
   },
   {
@@ -3746,8 +3746,8 @@
     "Electrical Fault": 17,
     "Flammability / Overheating": 24,
     "Microbiological Contamination": 2,
-    "Other": 461,
-    "Radiation": 9,
+    "Other": 456,
+    "Radiation": 14,
     "Small Parts / Choking Hazard": 20
   },
   {
@@ -3757,8 +3757,8 @@
     "Electrical Fault": 4,
     "Flammability / Overheating": 3,
     "Microbiological Contamination": 1,
-    "Other": 133,
+    "Other": 134,
     "Radiation": 2,
-    "Small Parts / Choking Hazard": 4
+    "Small Parts / Choking Hazard": 5
   }
 ]
