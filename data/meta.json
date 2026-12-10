@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-09T21:56:39Z",
-  "total_records": 51486,
+  "last_updated": "2026-12-10T23:42:07Z",
+  "total_records": 51490,
   "by_source": {
     "CPSC": 2360,
     "EU Safety Gate": 5000,
     "FDA": 4000,
-    "Health Canada": 34488,
+    "Health Canada": 34492,
     "NZ Product Safety": 1638,
     "OPSS": 1000,
     "RappelConso": 3000
@@ -15,8 +15,8 @@
   "by_severity": {
     "Fatal": 744,
     "Minor": 6050,
-    "Moderate": 9456,
-    "Not Reported": 28221,
+    "Moderate": 9459,
+    "Not Reported": 28222,
     "Serious": 7015
   }
 }
