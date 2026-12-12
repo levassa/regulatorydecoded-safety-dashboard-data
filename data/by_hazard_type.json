@@ -1,12 +1,12 @@
 [
   {
     "hazard_type": "Other",
-    "total": 35772,
+    "total": 35783,
     "by_source": {
       "CPSC": 409,
       "EU Safety Gate": 5000,
       "FDA": 1874,
-      "Health Canada": 23709,
+      "Health Canada": 23720,
       "NZ Product Safety": 1519,
       "OPSS": 261,
       "RappelConso": 3000
@@ -27,12 +27,12 @@
   },
   {
     "hazard_type": "Microbiological Contamination",
-    "total": 2731,
+    "total": 2732,
     "by_source": {
       "CPSC": 12,
       "EU Safety Gate": 0,
       "FDA": 821,
-      "Health Canada": 1887,
+      "Health Canada": 1888,
       "NZ Product Safety": 1,
       "OPSS": 10,
       "RappelConso": 0
@@ -53,12 +53,12 @@
   },
   {
     "hazard_type": "Radiation",
-    "total": 1746,
+    "total": 1748,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 48,
-      "Health Canada": 1681,
+      "Health Canada": 1683,
       "NZ Product Safety": 17,
       "OPSS": 0,
       "RappelConso": 0
@@ -118,12 +118,12 @@
   },
   {
     "hazard_type": "Instability / Fall Risk",
-    "total": 534,
+    "total": 537,
     "by_source": {
       "CPSC": 181,
       "EU Safety Gate": 0,
       "FDA": 27,
-      "Health Canada": 326,
+      "Health Canada": 329,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -131,12 +131,12 @@
   },
   {
     "hazard_type": "Sharp Edges / Points",
-    "total": 452,
+    "total": 453,
     "by_source": {
       "CPSC": 189,
       "EU Safety Gate": 0,
       "FDA": 43,
-      "Health Canada": 210,
+      "Health Canada": 211,
       "NZ Product Safety": 8,
       "OPSS": 2,
       "RappelConso": 0
@@ -157,12 +157,12 @@
   },
   {
     "hazard_type": "Drowning Risk",
-    "total": 312,
+    "total": 313,
     "by_source": {
       "CPSC": 43,
       "EU Safety Gate": 0,
       "FDA": 77,
-      "Health Canada": 121,
+      "Health Canada": 122,
       "NZ Product Safety": 39,
       "OPSS": 32,
       "RappelConso": 0
