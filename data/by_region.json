@@ -1,7 +1,7 @@
 [
   {
     "region": "Canada",
-    "total": 34492,
+    "total": 34500,
     "by_category": {
       "A.T.V.": 139,
       "A.T.V. - Motor Tricycle": 1,
@@ -196,7 +196,7 @@
       "Car - Suv - Light Truck & Van": 6,
       "Car - Suv - Light Truck & Van - Minivan": 1,
       "Car - Suv - Minivan": 2,
-      "Cardiovascular": 270,
+      "Cardiovascular": 271,
       "Cardiovascular - Anaesthesiology": 1,
       "Cardiovascular - Chemistry": 1,
       "Cardiovascular - Gastroenterology And Urology": 2,
@@ -286,7 +286,7 @@
       "General And Plastic Surgery - General Hospital And Personal Use": 12,
       "General And Plastic Surgery - Obstetrics And Gynaecology": 1,
       "General And Plastic Surgery - Orthopaedics": 1,
-      "General Hospital And Personal Use": 420,
+      "General Hospital And Personal Use": 422,
       "General Hospital And Personal Use - Cardiovascular": 6,
       "General Hospital And Personal Use - Cardiovascular - General And Plastic Surgery": 1,
       "General Hospital And Personal Use - Chemistry - Microbiology - Ophthalmology - Haematology": 1,
@@ -401,7 +401,7 @@
       "November 10, 2026Eufy Smart Sock T8340 Sold At Various Retailers": 0,
       "November 15, 2019Carrier Fan-Coil Units": 0,
       "November 25, 2015Haier Top Load Washing Machines": 0,
-      "Nuts, Grains, And Seeds": 103,
+      "Nuts, Grains, And Seeds": 104,
       "Nuts, Grains, And Seeds - Candy, Confectionary, Snacks And Sweeteners": 4,
       "Nuts, Grains, And Seeds - Candy, Confectionary, Snacks And Sweeteners - Dairy": 1,
       "Oatmeal - Other": 1,
@@ -454,7 +454,7 @@
       "Processed - Fruits And Vegetables": 1,
       "Processed - Fruits And Vegetables - Egg Products": 1,
       "Pyrotechnic Articles": 0,
-      "Radiology": 263,
+      "Radiology": 264,
       "Radiology - Anaesthesiology": 2,
       "Radiology - Cardiovascular": 1,
       "Radiology - General Hospital And Personal Use": 1,
@@ -496,8 +496,8 @@
       "Suv - Truck - Med. & H.D.": 1,
       "Suv - Truck - Med. & H.D. - Car - Chassis Cab - Light Truck & Van - Minivan": 1,
       "Tools & Machinery": 509,
-      "Toys & Childcare": 755,
-      "Truck - Med. & H.D.": 1001,
+      "Toys & Childcare": 757,
+      "Truck - Med. & H.D.": 1002,
       "Truck - Med. & H.D. - A.T.V.": 1,
       "Truck - Med. & H.D. - Bus": 5,
       "Truck - Med. & H.D. - Chassis Cab": 1,
@@ -518,9 +518,9 @@
     "by_severity": {
       "Fatal": 0,
       "Minor": 4358,
-      "Moderate": 8812,
-      "Not Reported": 18385,
-      "Serious": 2937
+      "Moderate": 8816,
+      "Not Reported": 18388,
+      "Serious": 2938
     }
   },
   {
@@ -1573,7 +1573,7 @@
   },
   {
     "region": "New Zealand",
-    "total": 1638,
+    "total": 1640,
     "by_category": {
       "A.T.V.": 0,
       "A.T.V. - Motor Tricycle": 0,
@@ -1796,7 +1796,7 @@
       "Chemistry - Immunology": 0,
       "Child Car Seat": 0,
       "Clinical Toxicology": 0,
-      "Clothing & Textiles": 30,
+      "Clothing & Textiles": 31,
       "Communications": 0,
       "Condiments": 0,
       "Construction Products": 0,
@@ -2068,7 +2068,7 @@
       "Suv - Truck - Med. & H.D.": 0,
       "Suv - Truck - Med. & H.D. - Car - Chassis Cab - Light Truck & Van - Minivan": 0,
       "Tools & Machinery": 79,
-      "Toys & Childcare": 494,
+      "Toys & Childcare": 495,
       "Truck - Med. & H.D.": 0,
       "Truck - Med. & H.D. - A.T.V.": 0,
       "Truck - Med. & H.D. - Bus": 0,
@@ -2091,13 +2091,13 @@
       "Fatal": 1,
       "Minor": 8,
       "Moderate": 1,
-      "Not Reported": 1625,
+      "Not Reported": 1627,
       "Serious": 3
     }
   },
   {
     "region": "USA",
-    "total": 6360,
+    "total": 6375,
     "by_category": {
       "A.T.V.": 0,
       "A.T.V. - Motor Tricycle": 0,
@@ -2515,7 +2515,7 @@
       "Ophthalmology": 0,
       "Ophthalmology - General Hospital And Personal Use": 0,
       "Orthopaedics": 0,
-      "Other": 2360,
+      "Other": 2375,
       "Other -  Herbal Product For Smoking": 0,
       "Other - Back Patch, Recovery Tape": 0,
       "Other - Books": 0,
@@ -2612,11 +2612,11 @@
       "Veterinary Drugs": 0
     },
     "by_severity": {
-      "Fatal": 738,
+      "Fatal": 749,
       "Minor": 901,
-      "Moderate": 646,
+      "Moderate": 648,
       "Not Reported": 2,
-      "Serious": 4073
+      "Serious": 4075
     }
   },
   {
@@ -3137,9 +3137,9 @@
     },
     "by_severity": {
       "Fatal": 5,
-      "Minor": 783,
+      "Minor": 781,
       "Moderate": 0,
-      "Not Reported": 210,
+      "Not Reported": 212,
       "Serious": 2
     }
   }

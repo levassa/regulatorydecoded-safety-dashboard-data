@@ -1,14 +1,14 @@
 [
   {
     "severity": "Fatal",
-    "total": 744,
+    "total": 755,
     "total_injuries": 0,
     "by_region": {
       "Canada": 0,
       "EU / EEA": 0,
       "France": 0,
       "New Zealand": 1,
-      "USA": 738,
+      "USA": 749,
       "United Kingdom": 5
     },
     "by_category": {
@@ -428,7 +428,7 @@
       "Ophthalmology": 0,
       "Ophthalmology - General Hospital And Personal Use": 0,
       "Orthopaedics": 0,
-      "Other": 720,
+      "Other": 731,
       "Other -  Herbal Product For Smoking": 0,
       "Other - Back Patch, Recovery Tape": 0,
       "Other - Books": 0,
@@ -526,31 +526,31 @@
     },
     "by_hazard_type": {
       "Allergen": 0,
-      "Chemical / Toxic Substance": 93,
-      "Drowning Risk": 4,
+      "Chemical / Toxic Substance": 96,
+      "Drowning Risk": 5,
       "Electrical Fault": 36,
       "Entrapment": 178,
-      "Explosion": 9,
-      "Flammability / Overheating": 80,
+      "Explosion": 10,
+      "Flammability / Overheating": 82,
       "Instability / Fall Risk": 32,
-      "Mechanical Failure": 39,
+      "Mechanical Failure": 40,
       "Microbiological Contamination": 3,
-      "Other": 139,
+      "Other": 141,
       "Radiation": 0,
       "Sharp Edges / Points": 25,
-      "Small Parts / Choking Hazard": 106
+      "Small Parts / Choking Hazard": 107
     }
   },
   {
     "severity": "Serious",
-    "total": 7015,
+    "total": 7018,
     "total_injuries": 0,
     "by_region": {
-      "Canada": 2937,
+      "Canada": 2938,
       "EU / EEA": 0,
       "France": 0,
       "New Zealand": 3,
-      "USA": 4073,
+      "USA": 4075,
       "United Kingdom": 2
     },
     "by_category": {
@@ -970,7 +970,7 @@
       "Ophthalmology": 1,
       "Ophthalmology - General Hospital And Personal Use": 0,
       "Orthopaedics": 4,
-      "Other": 153,
+      "Other": 155,
       "Other -  Herbal Product For Smoking": 0,
       "Other - Back Patch, Recovery Tape": 0,
       "Other - Books": 0,
@@ -1005,7 +1005,7 @@
       "Processed - Fruits And Vegetables": 1,
       "Processed - Fruits And Vegetables - Egg Products": 1,
       "Pyrotechnic Articles": 0,
-      "Radiology": 15,
+      "Radiology": 16,
       "Radiology - Anaesthesiology": 0,
       "Radiology - Cardiovascular": 0,
       "Radiology - General Hospital And Personal Use": 0,
@@ -1073,11 +1073,11 @@
       "Electrical Fault": 70,
       "Entrapment": 13,
       "Explosion": 77,
-      "Flammability / Overheating": 57,
-      "Instability / Fall Risk": 33,
+      "Flammability / Overheating": 58,
+      "Instability / Fall Risk": 34,
       "Mechanical Failure": 228,
       "Microbiological Contamination": 1761,
-      "Other": 2873,
+      "Other": 2874,
       "Radiation": 50,
       "Sharp Edges / Points": 66,
       "Small Parts / Choking Hazard": 12
@@ -1085,14 +1085,14 @@
   },
   {
     "severity": "Moderate",
-    "total": 9459,
+    "total": 9465,
     "total_injuries": 0,
     "by_region": {
-      "Canada": 8812,
+      "Canada": 8816,
       "EU / EEA": 0,
       "France": 0,
       "New Zealand": 1,
-      "USA": 646,
+      "USA": 648,
       "United Kingdom": 0
     },
     "by_category": {
@@ -1289,7 +1289,7 @@
       "Car - Suv - Light Truck & Van": 0,
       "Car - Suv - Light Truck & Van - Minivan": 0,
       "Car - Suv - Minivan": 0,
-      "Cardiovascular": 210,
+      "Cardiovascular": 211,
       "Cardiovascular - Anaesthesiology": 0,
       "Cardiovascular - Chemistry": 1,
       "Cardiovascular - Gastroenterology And Urology": 2,
@@ -1379,7 +1379,7 @@
       "General And Plastic Surgery - General Hospital And Personal Use": 11,
       "General And Plastic Surgery - Obstetrics And Gynaecology": 1,
       "General And Plastic Surgery - Orthopaedics": 1,
-      "General Hospital And Personal Use": 368,
+      "General Hospital And Personal Use": 370,
       "General Hospital And Personal Use - Cardiovascular": 3,
       "General Hospital And Personal Use - Cardiovascular - General And Plastic Surgery": 1,
       "General Hospital And Personal Use - Chemistry - Microbiology - Ophthalmology - Haematology": 1,
@@ -1494,7 +1494,7 @@
       "November 10, 2026Eufy Smart Sock T8340 Sold At Various Retailers": 0,
       "November 15, 2019Carrier Fan-Coil Units": 0,
       "November 25, 2015Haier Top Load Washing Machines": 0,
-      "Nuts, Grains, And Seeds": 90,
+      "Nuts, Grains, And Seeds": 91,
       "Nuts, Grains, And Seeds - Candy, Confectionary, Snacks And Sweeteners": 4,
       "Nuts, Grains, And Seeds - Candy, Confectionary, Snacks And Sweeteners - Dairy": 1,
       "Oatmeal - Other": 1,
@@ -1512,7 +1512,7 @@
       "Ophthalmology": 30,
       "Ophthalmology - General Hospital And Personal Use": 1,
       "Orthopaedics": 98,
-      "Other": 725,
+      "Other": 727,
       "Other -  Herbal Product For Smoking": 0,
       "Other - Back Patch, Recovery Tape": 0,
       "Other - Books": 0,
@@ -1619,15 +1619,15 @@
       "Instability / Fall Risk": 65,
       "Mechanical Failure": 163,
       "Microbiological Contamination": 727,
-      "Other": 7156,
+      "Other": 7160,
       "Radiation": 30,
-      "Sharp Edges / Points": 108,
-      "Small Parts / Choking Hazard": 64
+      "Sharp Edges / Points": 109,
+      "Small Parts / Choking Hazard": 65
     }
   },
   {
     "severity": "Minor",
-    "total": 6050,
+    "total": 6048,
     "total_injuries": 0,
     "by_region": {
       "Canada": 4358,
@@ -1635,7 +1635,7 @@
       "France": 0,
       "New Zealand": 8,
       "USA": 901,
-      "United Kingdom": 783
+      "United Kingdom": 781
     },
     "by_category": {
       "A.T.V.": 0,
@@ -2054,7 +2054,7 @@
       "Ophthalmology": 0,
       "Ophthalmology - General Hospital And Personal Use": 0,
       "Orthopaedics": 0,
-      "Other": 1782,
+      "Other": 1780,
       "Other -  Herbal Product For Smoking": 0,
       "Other - Back Patch, Recovery Tape": 0,
       "Other - Books": 0,
@@ -2153,31 +2153,31 @@
     "by_hazard_type": {
       "Allergen": 627,
       "Chemical / Toxic Substance": 78,
-      "Drowning Risk": 64,
-      "Electrical Fault": 166,
+      "Drowning Risk": 63,
+      "Electrical Fault": 169,
       "Entrapment": 23,
-      "Explosion": 50,
-      "Flammability / Overheating": 599,
+      "Explosion": 49,
+      "Flammability / Overheating": 594,
       "Instability / Fall Risk": 77,
       "Mechanical Failure": 92,
       "Microbiological Contamination": 150,
       "Other": 3791,
       "Radiation": 11,
-      "Sharp Edges / Points": 72,
-      "Small Parts / Choking Hazard": 250
+      "Sharp Edges / Points": 73,
+      "Small Parts / Choking Hazard": 251
     }
   },
   {
     "severity": "Not Reported",
-    "total": 28222,
+    "total": 28229,
     "total_injuries": 0,
     "by_region": {
-      "Canada": 18385,
+      "Canada": 18388,
       "EU / EEA": 5000,
       "France": 3000,
-      "New Zealand": 1625,
+      "New Zealand": 1627,
       "USA": 2,
-      "United Kingdom": 210
+      "United Kingdom": 212
     },
     "by_category": {
       "A.T.V.": 139,
@@ -2401,7 +2401,7 @@
       "Chemistry - Immunology": 0,
       "Child Car Seat": 81,
       "Clinical Toxicology": 0,
-      "Clothing & Textiles": 782,
+      "Clothing & Textiles": 783,
       "Communications": 1,
       "Condiments": 0,
       "Construction Products": 10,
@@ -2596,7 +2596,7 @@
       "Ophthalmology": 0,
       "Ophthalmology - General Hospital And Personal Use": 0,
       "Orthopaedics": 0,
-      "Other": 3537,
+      "Other": 3539,
       "Other -  Herbal Product For Smoking": 1,
       "Other - Back Patch, Recovery Tape": 1,
       "Other - Books": 1,
@@ -2673,8 +2673,8 @@
       "Suv - Truck - Med. & H.D.": 1,
       "Suv - Truck - Med. & H.D. - Car - Chassis Cab - Light Truck & Van - Minivan": 1,
       "Tools & Machinery": 924,
-      "Toys & Childcare": 2395,
-      "Truck - Med. & H.D.": 1001,
+      "Toys & Childcare": 2398,
+      "Truck - Med. & H.D.": 1002,
       "Truck - Med. & H.D. - A.T.V.": 1,
       "Truck - Med. & H.D. - Bus": 5,
       "Truck - Med. & H.D. - Chassis Cab": 1,
@@ -2694,19 +2694,19 @@
     },
     "by_hazard_type": {
       "Allergen": 446,
-      "Chemical / Toxic Substance": 588,
+      "Chemical / Toxic Substance": 590,
       "Drowning Risk": 124,
       "Electrical Fault": 1414,
       "Entrapment": 93,
       "Explosion": 41,
-      "Flammability / Overheating": 893,
+      "Flammability / Overheating": 894,
       "Instability / Fall Risk": 326,
       "Mechanical Failure": 39,
       "Microbiological Contamination": 90,
-      "Other": 21803,
+      "Other": 21806,
       "Radiation": 1655,
       "Sharp Edges / Points": 179,
-      "Small Parts / Choking Hazard": 531
+      "Small Parts / Choking Hazard": 532
     }
   }
 ]

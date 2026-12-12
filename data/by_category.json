@@ -14,9 +14,9 @@
   },
   {
     "product_category": "Other",
-    "total": 6917,
+    "total": 6932,
     "by_source": {
-      "CPSC": 2360,
+      "CPSC": 2375,
       "EU Safety Gate": 0,
       "FDA": 0,
       "Health Canada": 557,
@@ -53,13 +53,13 @@
   },
   {
     "product_category": "Toys & Childcare",
-    "total": 2406,
+    "total": 2409,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 1157,
       "FDA": 0,
-      "Health Canada": 755,
-      "NZ Product Safety": 494,
+      "Health Canada": 757,
+      "NZ Product Safety": 495,
       "OPSS": 0,
       "RappelConso": 0
     }
@@ -157,12 +157,12 @@
   },
   {
     "product_category": "Truck - Med. & H.D.",
-    "total": 1001,
+    "total": 1002,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 1001,
+      "Health Canada": 1002,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -222,13 +222,13 @@
   },
   {
     "product_category": "Clothing & Textiles",
-    "total": 782,
+    "total": 783,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 186,
       "FDA": 0,
       "Health Canada": 566,
-      "NZ Product Safety": 30,
+      "NZ Product Safety": 31,
       "OPSS": 0,
       "RappelConso": 0
     }
@@ -287,12 +287,12 @@
   },
   {
     "product_category": "General Hospital And Personal Use",
-    "total": 420,
+    "total": 422,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 420,
+      "Health Canada": 422,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -326,12 +326,12 @@
   },
   {
     "product_category": "Cardiovascular",
-    "total": 270,
+    "total": 271,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 270,
+      "Health Canada": 271,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -339,12 +339,12 @@
   },
   {
     "product_category": "Radiology",
-    "total": 263,
+    "total": 264,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 263,
+      "Health Canada": 264,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -508,12 +508,12 @@
   },
   {
     "product_category": "Nuts, Grains, And Seeds",
-    "total": 103,
+    "total": 104,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 103,
+      "Health Canada": 104,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
