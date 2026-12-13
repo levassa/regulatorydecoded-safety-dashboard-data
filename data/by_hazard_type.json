@@ -1,12 +1,12 @@
 [
   {
     "hazard_type": "Other",
-    "total": 35783,
+    "total": 35793,
     "by_source": {
       "CPSC": 409,
       "EU Safety Gate": 5000,
       "FDA": 1874,
-      "Health Canada": 23720,
+      "Health Canada": 23730,
       "NZ Product Safety": 1519,
       "OPSS": 261,
       "RappelConso": 3000
@@ -14,12 +14,12 @@
   },
   {
     "hazard_type": "Allergen",
-    "total": 3273,
+    "total": 3274,
     "by_source": {
       "CPSC": 2,
       "EU Safety Gate": 0,
       "FDA": 513,
-      "Health Canada": 2758,
+      "Health Canada": 2759,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -27,12 +27,12 @@
   },
   {
     "hazard_type": "Microbiological Contamination",
-    "total": 2732,
+    "total": 2733,
     "by_source": {
       "CPSC": 12,
       "EU Safety Gate": 0,
       "FDA": 821,
-      "Health Canada": 1888,
+      "Health Canada": 1889,
       "NZ Product Safety": 1,
       "OPSS": 10,
       "RappelConso": 0
@@ -53,12 +53,12 @@
   },
   {
     "hazard_type": "Radiation",
-    "total": 1748,
+    "total": 1750,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 48,
-      "Health Canada": 1683,
+      "Health Canada": 1685,
       "NZ Product Safety": 17,
       "OPSS": 0,
       "RappelConso": 0
