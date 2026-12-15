@@ -1,11 +1,11 @@
 [
   {
     "injury_type": "Not Specified",
-    "total": 45979,
+    "total": 45978,
     "by_source": {
       "CPSC": 356,
       "EU Safety Gate": 5000,
-      "FDA": 3256,
+      "FDA": 3255,
       "Health Canada": 32200,
       "NZ Product Safety": 1592,
       "OPSS": 575,
@@ -118,11 +118,11 @@
   },
   {
     "injury_type": "Eye Injury",
-    "total": 290,
+    "total": 291,
     "by_source": {
       "CPSC": 10,
       "EU Safety Gate": 0,
-      "FDA": 82,
+      "FDA": 83,
       "Health Canada": 190,
       "NZ Product Safety": 3,
       "OPSS": 5,

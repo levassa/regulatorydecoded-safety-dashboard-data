@@ -27,11 +27,11 @@
   },
   {
     "hazard_type": "Microbiological Contamination",
-    "total": 2733,
+    "total": 2734,
     "by_source": {
       "CPSC": 12,
       "EU Safety Gate": 0,
-      "FDA": 821,
+      "FDA": 822,
       "Health Canada": 1889,
       "NZ Product Safety": 1,
       "OPSS": 10,
@@ -79,11 +79,11 @@
   },
   {
     "hazard_type": "Chemical / Toxic Substance",
-    "total": 1085,
+    "total": 1084,
     "by_source": {
       "CPSC": 193,
       "EU Safety Gate": 0,
-      "FDA": 200,
+      "FDA": 199,
       "Health Canada": 589,
       "NZ Product Safety": 17,
       "OPSS": 86,

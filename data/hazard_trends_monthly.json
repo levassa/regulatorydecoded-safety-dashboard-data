@@ -2840,7 +2840,7 @@
   {
     "month": "2020-01",
     "Allergen": 12,
-    "Chemical / Toxic Substance": 5,
+    "Chemical / Toxic Substance": 4,
     "Electrical Fault": 0,
     "Flammability / Overheating": 6,
     "Microbiological Contamination": 15,
@@ -3503,7 +3503,7 @@
     "Chemical / Toxic Substance": 6,
     "Electrical Fault": 10,
     "Flammability / Overheating": 14,
-    "Microbiological Contamination": 32,
+    "Microbiological Contamination": 31,
     "Other": 139,
     "Radiation": 12,
     "Small Parts / Choking Hazard": 6
@@ -3635,8 +3635,8 @@
     "Chemical / Toxic Substance": 20,
     "Electrical Fault": 28,
     "Flammability / Overheating": 30,
-    "Microbiological Contamination": 16,
-    "Other": 380,
+    "Microbiological Contamination": 19,
+    "Other": 384,
     "Radiation": 13,
     "Small Parts / Choking Hazard": 24
   },

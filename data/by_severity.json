@@ -1068,7 +1068,7 @@
     },
     "by_hazard_type": {
       "Allergen": 1483,
-      "Chemical / Toxic Substance": 209,
+      "Chemical / Toxic Substance": 208,
       "Drowning Risk": 84,
       "Electrical Fault": 70,
       "Entrapment": 13,
@@ -1076,7 +1076,7 @@
       "Flammability / Overheating": 58,
       "Instability / Fall Risk": 34,
       "Mechanical Failure": 228,
-      "Microbiological Contamination": 1762,
+      "Microbiological Contamination": 1763,
       "Other": 2874,
       "Radiation": 50,
       "Sharp Edges / Points": 66,
