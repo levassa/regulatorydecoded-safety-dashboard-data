@@ -3600,12 +3600,12 @@
     "month": "2025-10",
     "Allergen": 3,
     "Chemical / Toxic Substance": 6,
-    "Electrical Fault": 17,
-    "Flammability / Overheating": 32,
+    "Electrical Fault": 16,
+    "Flammability / Overheating": 29,
     "Microbiological Contamination": 36,
     "Other": 600,
     "Radiation": 25,
-    "Small Parts / Choking Hazard": 9
+    "Small Parts / Choking Hazard": 7
   },
   {
     "month": "2025-11",
@@ -3754,10 +3754,10 @@
     "month": "2026-12",
     "Allergen": 4,
     "Chemical / Toxic Substance": 13,
-    "Electrical Fault": 9,
-    "Flammability / Overheating": 11,
+    "Electrical Fault": 10,
+    "Flammability / Overheating": 15,
     "Microbiological Contamination": 3,
-    "Other": 292,
+    "Other": 293,
     "Radiation": 6,
     "Small Parts / Choking Hazard": 15
   }

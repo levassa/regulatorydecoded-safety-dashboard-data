@@ -2157,14 +2157,14 @@
       "Electrical Fault": 169,
       "Entrapment": 23,
       "Explosion": 49,
-      "Flammability / Overheating": 594,
+      "Flammability / Overheating": 595,
       "Instability / Fall Risk": 77,
       "Mechanical Failure": 92,
       "Microbiological Contamination": 151,
-      "Other": 3793,
+      "Other": 3794,
       "Radiation": 11,
       "Sharp Edges / Points": 73,
-      "Small Parts / Choking Hazard": 251
+      "Small Parts / Choking Hazard": 249
     }
   },
   {
