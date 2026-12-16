@@ -3748,17 +3748,17 @@
     "Microbiological Contamination": 2,
     "Other": 460,
     "Radiation": 9,
-    "Small Parts / Choking Hazard": 20
+    "Small Parts / Choking Hazard": 19
   },
   {
     "month": "2026-12",
-    "Allergen": 3,
+    "Allergen": 4,
     "Chemical / Toxic Substance": 13,
     "Electrical Fault": 9,
     "Flammability / Overheating": 11,
     "Microbiological Contamination": 3,
-    "Other": 290,
+    "Other": 292,
     "Radiation": 6,
-    "Small Parts / Choking Hazard": 14
+    "Small Parts / Choking Hazard": 15
   }
 ]

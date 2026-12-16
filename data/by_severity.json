@@ -543,10 +543,10 @@
   },
   {
     "severity": "Serious",
-    "total": 7020,
+    "total": 7021,
     "total_injuries": 0,
     "by_region": {
-      "Canada": 2940,
+      "Canada": 2941,
       "EU / EEA": 0,
       "France": 0,
       "New Zealand": 3,
@@ -812,7 +812,7 @@
       "Electrical & Electronics": 0,
       "Food & Food Contact": 3635,
       "Fresh": 39,
-      "Frozen": 35,
+      "Frozen": 36,
       "Frozen - Herbs And Spices": 1,
       "Frozen - Other": 0,
       "Fruits And Vegetables": 7,
@@ -1067,7 +1067,7 @@
       "Veterinary Drugs": 5
     },
     "by_hazard_type": {
-      "Allergen": 1483,
+      "Allergen": 1484,
       "Chemical / Toxic Substance": 208,
       "Drowning Risk": 84,
       "Electrical Fault": 70,
@@ -2169,10 +2169,10 @@
   },
   {
     "severity": "Not Reported",
-    "total": 28251,
+    "total": 28253,
     "total_injuries": 0,
     "by_region": {
-      "Canada": 18410,
+      "Canada": 18412,
       "EU / EEA": 5000,
       "France": 3000,
       "New Zealand": 1627,
@@ -2521,7 +2521,7 @@
       "Light Trailer": 62,
       "Light Trailer - Heavy Trailer": 1,
       "Light Trailer - Rv Trailer": 6,
-      "Light Truck & Van": 619,
+      "Light Truck & Van": 620,
       "Light Truck & Van - Car": 4,
       "Light Truck & Van - Car - Suv": 3,
       "Light Truck & Van - Car - Suv - Minivan": 1,
@@ -2656,7 +2656,7 @@
       "Specialized Products - Drugs - Biologic Or Vaccine": 1,
       "Specialized Products - Natural Health Products": 8,
       "Specialized Products - Other": 2,
-      "Sports & Leisure": 891,
+      "Sports & Leisure": 892,
       "Stationery": 7,
       "Suv": 1493,
       "Suv - Car": 142,
@@ -2703,7 +2703,7 @@
       "Instability / Fall Risk": 329,
       "Mechanical Failure": 39,
       "Microbiological Contamination": 90,
-      "Other": 21819,
+      "Other": 21821,
       "Radiation": 1659,
       "Sharp Edges / Points": 180,
       "Small Parts / Choking Hazard": 532

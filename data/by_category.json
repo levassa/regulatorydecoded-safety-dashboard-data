@@ -209,12 +209,12 @@
   },
   {
     "product_category": "Sports & Leisure",
-    "total": 892,
+    "total": 893,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 134,
       "FDA": 0,
-      "Health Canada": 659,
+      "Health Canada": 660,
       "NZ Product Safety": 99,
       "OPSS": 0,
       "RappelConso": 0
@@ -235,12 +235,12 @@
   },
   {
     "product_category": "Light Truck & Van",
-    "total": 619,
+    "total": 620,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 619,
+      "Health Canada": 620,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -612,12 +612,12 @@
   },
   {
     "product_category": "Frozen",
-    "total": 78,
+    "total": 79,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 78,
+      "Health Canada": 79,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0

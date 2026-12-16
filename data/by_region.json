@@ -1,7 +1,7 @@
 [
   {
     "region": "Canada",
-    "total": 34533,
+    "total": 34536,
     "by_category": {
       "A.T.V.": 139,
       "A.T.V. - Motor Tricycle": 1,
@@ -261,7 +261,7 @@
       "Electrical & Electronics": 442,
       "Food & Food Contact": 4400,
       "Fresh": 94,
-      "Frozen": 78,
+      "Frozen": 79,
       "Frozen - Herbs And Spices": 1,
       "Frozen - Other": 1,
       "Fruits And Vegetables": 27,
@@ -344,7 +344,7 @@
       "Light Trailer": 62,
       "Light Trailer - Heavy Trailer": 1,
       "Light Trailer - Rv Trailer": 6,
-      "Light Truck & Van": 619,
+      "Light Truck & Van": 620,
       "Light Truck & Van - Car": 4,
       "Light Truck & Van - Car - Suv": 3,
       "Light Truck & Van - Car - Suv - Minivan": 1,
@@ -479,7 +479,7 @@
       "Specialized Products - Drugs - Biologic Or Vaccine": 1,
       "Specialized Products - Natural Health Products": 8,
       "Specialized Products - Other": 2,
-      "Sports & Leisure": 659,
+      "Sports & Leisure": 660,
       "Stationery": 0,
       "Suv": 1493,
       "Suv - Car": 142,
@@ -519,8 +519,8 @@
       "Fatal": 0,
       "Minor": 4361,
       "Moderate": 8822,
-      "Not Reported": 18410,
-      "Serious": 2940
+      "Not Reported": 18412,
+      "Serious": 2941
     }
   },
   {

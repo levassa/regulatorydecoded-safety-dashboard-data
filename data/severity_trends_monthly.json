@@ -2722,7 +2722,7 @@
   {
     "month": "2026-11",
     "Fatal": 23,
-    "Minor": 56,
+    "Minor": 55,
     "Moderate": 46,
     "Not Reported": 430,
     "Serious": 21
@@ -2730,9 +2730,9 @@
   {
     "month": "2026-12",
     "Fatal": 15,
-    "Minor": 43,
+    "Minor": 44,
     "Moderate": 27,
-    "Not Reported": 271,
-    "Serious": 9
+    "Not Reported": 273,
+    "Serious": 10
   }
 ]
