@@ -543,10 +543,10 @@
   },
   {
     "severity": "Serious",
-    "total": 7021,
+    "total": 7022,
     "total_injuries": 0,
     "by_region": {
-      "Canada": 2941,
+      "Canada": 2942,
       "EU / EEA": 0,
       "France": 0,
       "New Zealand": 3,
@@ -747,7 +747,7 @@
       "Car - Suv - Light Truck & Van": 0,
       "Car - Suv - Light Truck & Van - Minivan": 0,
       "Car - Suv - Minivan": 0,
-      "Cardiovascular": 59,
+      "Cardiovascular": 60,
       "Cardiovascular - Anaesthesiology": 1,
       "Cardiovascular - Chemistry": 0,
       "Cardiovascular - Gastroenterology And Urology": 0,
@@ -1077,7 +1077,7 @@
       "Instability / Fall Risk": 34,
       "Mechanical Failure": 228,
       "Microbiological Contamination": 1763,
-      "Other": 2874,
+      "Other": 2875,
       "Radiation": 50,
       "Sharp Edges / Points": 66,
       "Small Parts / Choking Hazard": 12
@@ -2169,10 +2169,10 @@
   },
   {
     "severity": "Not Reported",
-    "total": 28253,
+    "total": 28254,
     "total_injuries": 0,
     "by_region": {
-      "Canada": 18412,
+      "Canada": 18413,
       "EU / EEA": 5000,
       "France": 3000,
       "New Zealand": 1627,
@@ -2689,7 +2689,7 @@
       "Truck - Med. & H.D. - Suv - Light Truck & Van": 2,
       "Truck - Med. & H.D. - Suv - Light Truck & Van - Car": 1,
       "Truck - Med. & H.D. - Suv - Light Truck & Van - Chassis Cab": 2,
-      "Vaping And Tobacco Products": 13,
+      "Vaping And Tobacco Products": 14,
       "Veterinary Drugs": 2
     },
     "by_hazard_type": {
@@ -2703,7 +2703,7 @@
       "Instability / Fall Risk": 329,
       "Mechanical Failure": 39,
       "Microbiological Contamination": 90,
-      "Other": 21821,
+      "Other": 21822,
       "Radiation": 1659,
       "Sharp Edges / Points": 180,
       "Small Parts / Choking Hazard": 532

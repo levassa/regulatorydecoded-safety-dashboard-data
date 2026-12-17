@@ -1,7 +1,7 @@
 [
   {
     "region": "Canada",
-    "total": 34536,
+    "total": 34538,
     "by_category": {
       "A.T.V.": 139,
       "A.T.V. - Motor Tricycle": 1,
@@ -196,7 +196,7 @@
       "Car - Suv - Light Truck & Van": 6,
       "Car - Suv - Light Truck & Van - Minivan": 1,
       "Car - Suv - Minivan": 2,
-      "Cardiovascular": 272,
+      "Cardiovascular": 273,
       "Cardiovascular - Anaesthesiology": 1,
       "Cardiovascular - Chemistry": 1,
       "Cardiovascular - Gastroenterology And Urology": 2,
@@ -512,15 +512,15 @@
       "Truck - Med. & H.D. - Suv - Light Truck & Van": 2,
       "Truck - Med. & H.D. - Suv - Light Truck & Van - Car": 1,
       "Truck - Med. & H.D. - Suv - Light Truck & Van - Chassis Cab": 2,
-      "Vaping And Tobacco Products": 13,
+      "Vaping And Tobacco Products": 14,
       "Veterinary Drugs": 56
     },
     "by_severity": {
       "Fatal": 0,
       "Minor": 4361,
       "Moderate": 8822,
-      "Not Reported": 18412,
-      "Serious": 2941
+      "Not Reported": 18413,
+      "Serious": 2942
     }
   },
   {
