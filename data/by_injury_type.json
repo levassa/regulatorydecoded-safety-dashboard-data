@@ -1,22 +1,22 @@
 [
   {
     "injury_type": "Not Specified",
-    "total": 45985,
+    "total": 45992,
     "by_source": {
-      "CPSC": 356,
+      "CPSC": 358,
       "EU Safety Gate": 5000,
       "FDA": 3255,
-      "Health Canada": 32205,
-      "NZ Product Safety": 1592,
-      "OPSS": 577,
+      "Health Canada": 32210,
+      "NZ Product Safety": 1593,
+      "OPSS": 576,
       "RappelConso": 3000
     }
   },
   {
     "injury_type": "Choking / Suffocation",
-    "total": 989,
+    "total": 991,
     "by_source": {
-      "CPSC": 249,
+      "CPSC": 251,
       "EU Safety Gate": 0,
       "FDA": 6,
       "Health Canada": 522,
@@ -27,22 +27,22 @@
   },
   {
     "injury_type": "Burns",
-    "total": 729,
+    "total": 733,
     "by_source": {
-      "CPSC": 419,
+      "CPSC": 422,
       "EU Safety Gate": 0,
       "FDA": 22,
       "Health Canada": 249,
       "NZ Product Safety": 12,
-      "OPSS": 27,
+      "OPSS": 28,
       "RappelConso": 0
     }
   },
   {
     "injury_type": "Laceration / Cut",
-    "total": 681,
+    "total": 682,
     "by_source": {
-      "CPSC": 185,
+      "CPSC": 186,
       "EU Safety Gate": 0,
       "FDA": 113,
       "Health Canada": 367,
@@ -66,9 +66,9 @@
   },
   {
     "injury_type": "Poisoning / Ingestion",
-    "total": 515,
+    "total": 517,
     "by_source": {
-      "CPSC": 339,
+      "CPSC": 341,
       "EU Safety Gate": 0,
       "FDA": 12,
       "Health Canada": 153,
@@ -79,9 +79,9 @@
   },
   {
     "injury_type": "Fracture / Blunt Trauma",
-    "total": 369,
+    "total": 373,
     "by_source": {
-      "CPSC": 147,
+      "CPSC": 151,
       "EU Safety Gate": 0,
       "FDA": 135,
       "Health Canada": 84,
@@ -131,9 +131,9 @@
   },
   {
     "injury_type": "Entrapment",
-    "total": 283,
+    "total": 284,
     "by_source": {
-      "CPSC": 193,
+      "CPSC": 194,
       "EU Safety Gate": 0,
       "FDA": 3,
       "Health Canada": 74,
@@ -144,9 +144,9 @@
   },
   {
     "injury_type": "Skin Irritation",
-    "total": 185,
+    "total": 188,
     "by_source": {
-      "CPSC": 153,
+      "CPSC": 156,
       "EU Safety Gate": 0,
       "FDA": 16,
       "Health Canada": 16,
