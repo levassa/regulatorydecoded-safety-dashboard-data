@@ -1,12 +1,12 @@
 [
   {
     "injury_type": "Not Specified",
-    "total": 45992,
+    "total": 45997,
     "by_source": {
       "CPSC": 358,
       "EU Safety Gate": 5000,
       "FDA": 3255,
-      "Health Canada": 32210,
+      "Health Canada": 32215,
       "NZ Product Safety": 1593,
       "OPSS": 576,
       "RappelConso": 3000
@@ -27,12 +27,12 @@
   },
   {
     "injury_type": "Burns",
-    "total": 733,
+    "total": 734,
     "by_source": {
       "CPSC": 422,
       "EU Safety Gate": 0,
       "FDA": 22,
-      "Health Canada": 249,
+      "Health Canada": 250,
       "NZ Product Safety": 12,
       "OPSS": 28,
       "RappelConso": 0
@@ -40,12 +40,12 @@
   },
   {
     "injury_type": "Laceration / Cut",
-    "total": 682,
+    "total": 683,
     "by_source": {
       "CPSC": 186,
       "EU Safety Gate": 0,
       "FDA": 113,
-      "Health Canada": 367,
+      "Health Canada": 368,
       "NZ Product Safety": 10,
       "OPSS": 6,
       "RappelConso": 0
@@ -53,12 +53,12 @@
   },
   {
     "injury_type": "Fall Injury",
-    "total": 540,
+    "total": 541,
     "by_source": {
       "CPSC": 174,
       "EU Safety Gate": 0,
       "FDA": 33,
-      "Health Canada": 333,
+      "Health Canada": 334,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0

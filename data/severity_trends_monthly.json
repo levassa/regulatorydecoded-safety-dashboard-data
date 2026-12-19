@@ -2460,7 +2460,7 @@
     "Fatal": 6,
     "Minor": 27,
     "Moderate": 65,
-    "Not Reported": 106,
+    "Not Reported": 105,
     "Serious": 11
   },
   {
@@ -2612,7 +2612,7 @@
     "Fatal": 11,
     "Minor": 14,
     "Moderate": 56,
-    "Not Reported": 239,
+    "Not Reported": 82,
     "Serious": 7
   },
   {
@@ -2731,8 +2731,8 @@
     "month": "2026-12",
     "Fatal": 29,
     "Minor": 57,
-    "Moderate": 31,
-    "Not Reported": 275,
+    "Moderate": 33,
+    "Not Reported": 439,
     "Serious": 14
   }
 ]

@@ -1,12 +1,12 @@
 [
   {
     "hazard_type": "Other",
-    "total": 35806,
+    "total": 35808,
     "by_source": {
       "CPSC": 412,
       "EU Safety Gate": 5000,
       "FDA": 1874,
-      "Health Canada": 23737,
+      "Health Canada": 23739,
       "NZ Product Safety": 1520,
       "OPSS": 263,
       "RappelConso": 3000
@@ -14,12 +14,12 @@
   },
   {
     "hazard_type": "Allergen",
-    "total": 3276,
+    "total": 3277,
     "by_source": {
       "CPSC": 2,
       "EU Safety Gate": 0,
       "FDA": 513,
-      "Health Canada": 2761,
+      "Health Canada": 2762,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -40,12 +40,12 @@
   },
   {
     "hazard_type": "Flammability / Overheating",
-    "total": 1765,
+    "total": 1767,
     "by_source": {
       "CPSC": 553,
       "EU Safety Gate": 0,
       "FDA": 39,
-      "Health Canada": 900,
+      "Health Canada": 902,
       "NZ Product Safety": 22,
       "OPSS": 251,
       "RappelConso": 0
@@ -118,12 +118,12 @@
   },
   {
     "hazard_type": "Instability / Fall Risk",
-    "total": 537,
+    "total": 538,
     "by_source": {
       "CPSC": 181,
       "EU Safety Gate": 0,
       "FDA": 27,
-      "Health Canada": 329,
+      "Health Canada": 330,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -131,12 +131,12 @@
   },
   {
     "hazard_type": "Sharp Edges / Points",
-    "total": 454,
+    "total": 455,
     "by_source": {
       "CPSC": 190,
       "EU Safety Gate": 0,
       "FDA": 43,
-      "Health Canada": 211,
+      "Health Canada": 212,
       "NZ Product Safety": 8,
       "OPSS": 2,
       "RappelConso": 0
@@ -170,12 +170,12 @@
   },
   {
     "hazard_type": "Explosion",
-    "total": 233,
+    "total": 234,
     "by_source": {
       "CPSC": 36,
       "EU Safety Gate": 0,
       "FDA": 71,
-      "Health Canada": 116,
+      "Health Canada": 117,
       "NZ Product Safety": 3,
       "OPSS": 7,
       "RappelConso": 0
