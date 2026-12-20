@@ -1,12 +1,12 @@
 [
   {
     "hazard_type": "Other",
-    "total": 35808,
+    "total": 35810,
     "by_source": {
       "CPSC": 412,
       "EU Safety Gate": 5000,
       "FDA": 1874,
-      "Health Canada": 23739,
+      "Health Canada": 23741,
       "NZ Product Safety": 1520,
       "OPSS": 263,
       "RappelConso": 3000
@@ -14,12 +14,12 @@
   },
   {
     "hazard_type": "Allergen",
-    "total": 3277,
+    "total": 3278,
     "by_source": {
       "CPSC": 2,
       "EU Safety Gate": 0,
       "FDA": 513,
-      "Health Canada": 2762,
+      "Health Canada": 2763,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -92,12 +92,12 @@
   },
   {
     "hazard_type": "Small Parts / Choking Hazard",
-    "total": 967,
+    "total": 968,
     "by_source": {
       "CPSC": 238,
       "EU Safety Gate": 0,
       "FDA": 7,
-      "Health Canada": 517,
+      "Health Canada": 518,
       "NZ Product Safety": 1,
       "OPSS": 204,
       "RappelConso": 0

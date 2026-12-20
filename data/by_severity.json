@@ -544,10 +544,10 @@
   },
   {
     "severity": "Serious",
-    "total": 7025,
+    "total": 7027,
     "total_injuries": 0,
     "by_region": {
-      "Canada": 2942,
+      "Canada": 2944,
       "EU / EEA": 0,
       "France": 0,
       "New Zealand": 3,
@@ -778,7 +778,7 @@
       "Clinical Toxicology": 0,
       "Clothing & Textiles": 0,
       "Communications": 0,
-      "Condiments": 12,
+      "Condiments": 13,
       "Construction Products": 0,
       "Consumer Products": 0,
       "Consumer Products - Drugs": 0,
@@ -794,7 +794,7 @@
       "Dental - General And Plastic Surgery - General Hospital And Personal Use": 0,
       "Dental - General Hospital And Personal Use": 0,
       "Dental - Orthopaedics - General And Plastic Surgery": 0,
-      "Drugs": 382,
+      "Drugs": 383,
       "Drugs - Biologic Or Vaccine": 1,
       "Drugs - Cannabis": 0,
       "Drugs - Natural Health Products": 0,
@@ -1069,7 +1069,7 @@
       "Veterinary Drugs": 5
     },
     "by_hazard_type": {
-      "Allergen": 1484,
+      "Allergen": 1485,
       "Chemical / Toxic Substance": 208,
       "Drowning Risk": 84,
       "Electrical Fault": 70,
@@ -1079,7 +1079,7 @@
       "Instability / Fall Risk": 34,
       "Mechanical Failure": 229,
       "Microbiological Contamination": 1763,
-      "Other": 2875,
+      "Other": 2876,
       "Radiation": 50,
       "Sharp Edges / Points": 67,
       "Small Parts / Choking Hazard": 12
@@ -2173,10 +2173,10 @@
   },
   {
     "severity": "Not Reported",
-    "total": 28261,
+    "total": 28263,
     "total_injuries": 0,
     "by_region": {
-      "Canada": 18420,
+      "Canada": 18422,
       "EU / EEA": 5000,
       "France": 3000,
       "New Zealand": 1628,
@@ -2655,7 +2655,7 @@
       "September 9, 2020Honda Sxs1000 (2016-20) Steering Universal Joint": 1,
       "September 9, 2020Honda Sxs700 (2017-20) Steering Universal Joint": 1,
       "Snowmobile": 70,
-      "Specialized Products": 49,
+      "Specialized Products": 50,
       "Specialized Products - Drugs": 1,
       "Specialized Products - Drugs - Biologic Or Vaccine": 1,
       "Specialized Products - Natural Health Products": 8,
@@ -2667,7 +2667,7 @@
       "Suv - Car": 142,
       "Suv - Car - Light Truck & Van": 6,
       "Suv - Car - Minivan - Light Truck & Van": 1,
-      "Suv - Light Truck & Van": 51,
+      "Suv - Light Truck & Van": 52,
       "Suv - Light Truck & Van - Car": 5,
       "Suv - Light Truck & Van - Car - Minivan": 1,
       "Suv - Light Truck & Van - Minivan - Truck - Med. & H.D.": 1,
@@ -2708,10 +2708,10 @@
       "Instability / Fall Risk": 330,
       "Mechanical Failure": 39,
       "Microbiological Contamination": 90,
-      "Other": 21824,
+      "Other": 21825,
       "Radiation": 1659,
       "Sharp Edges / Points": 181,
-      "Small Parts / Choking Hazard": 532
+      "Small Parts / Choking Hazard": 533
     }
   }
 ]

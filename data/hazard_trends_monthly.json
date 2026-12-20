@@ -3752,13 +3752,13 @@
   },
   {
     "month": "2026-12",
-    "Allergen": 6,
+    "Allergen": 7,
     "Chemical / Toxic Substance": 16,
     "Electrical Fault": 13,
     "Flammability / Overheating": 21,
     "Microbiological Contamination": 3,
-    "Other": 463,
+    "Other": 465,
     "Radiation": 6,
-    "Small Parts / Choking Hazard": 19
+    "Small Parts / Choking Hazard": 20
   }
 ]

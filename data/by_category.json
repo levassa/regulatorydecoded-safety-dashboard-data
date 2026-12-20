@@ -40,12 +40,12 @@
   },
   {
     "product_category": "Drugs",
-    "total": 2819,
+    "total": 2820,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 2819,
+      "Health Canada": 2820,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -755,12 +755,25 @@
   },
   {
     "product_category": "Suv - Light Truck & Van",
-    "total": 51,
+    "total": 52,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 51,
+      "Health Canada": 52,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Specialized Products",
+    "total": 50,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 50,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -780,26 +793,13 @@
     }
   },
   {
-    "product_category": "Specialized Products",
-    "total": 49,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 49,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
     "product_category": "Condiments",
-    "total": 47,
+    "total": 48,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 47,
+      "Health Canada": 48,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0

@@ -1,12 +1,12 @@
 [
   {
     "injury_type": "Not Specified",
-    "total": 45997,
+    "total": 45999,
     "by_source": {
       "CPSC": 358,
       "EU Safety Gate": 5000,
       "FDA": 3255,
-      "Health Canada": 32215,
+      "Health Canada": 32217,
       "NZ Product Safety": 1593,
       "OPSS": 576,
       "RappelConso": 3000
@@ -14,12 +14,12 @@
   },
   {
     "injury_type": "Choking / Suffocation",
-    "total": 991,
+    "total": 992,
     "by_source": {
       "CPSC": 251,
       "EU Safety Gate": 0,
       "FDA": 6,
-      "Health Canada": 522,
+      "Health Canada": 523,
       "NZ Product Safety": 0,
       "OPSS": 212,
       "RappelConso": 0
@@ -118,12 +118,12 @@
   },
   {
     "injury_type": "Eye Injury",
-    "total": 291,
+    "total": 292,
     "by_source": {
       "CPSC": 10,
       "EU Safety Gate": 0,
       "FDA": 83,
-      "Health Canada": 190,
+      "Health Canada": 191,
       "NZ Product Safety": 3,
       "OPSS": 5,
       "RappelConso": 0
