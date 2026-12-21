@@ -1,7 +1,7 @@
 [
   {
     "region": "Canada",
-    "total": 34555,
+    "total": 34562,
     "by_category": {
       "A.T.V.": 139,
       "A.T.V. - Motor Tricycle": 1,
@@ -226,7 +226,7 @@
       "Clinical Toxicology": 2,
       "Clothing & Textiles": 566,
       "Communications": 1,
-      "Condiments": 48,
+      "Condiments": 49,
       "Construction Products": 0,
       "Consumer Products": 31,
       "Consumer Products - Drugs": 7,
@@ -265,7 +265,7 @@
       "Frozen - Herbs And Spices": 1,
       "Frozen - Other": 1,
       "Fruits And Vegetables": 27,
-      "Furniture & Home": 954,
+      "Furniture & Home": 955,
       "Gadgets": 0,
       "Gastroenterology And Urology": 117,
       "Gastroenterology And Urology - Anaesthesiology - Ear, Nose And Throat": 1,
@@ -299,7 +299,7 @@
       "General Hospital And Personal Use - Ophthalmology": 1,
       "General Hospital And Personal Use - Orthopaedics": 3,
       "General Hospital And Personal Use - Radiology": 6,
-      "Grain Products": 34,
+      "Grain Products": 35,
       "Grain Products - Cereal": 1,
       "Haematology": 70,
       "Haematology - Pathology": 2,
@@ -483,7 +483,7 @@
       "Stationary And Occasion Supplies": 1,
       "Stationery": 0,
       "Suv": 1493,
-      "Suv - Car": 142,
+      "Suv - Car": 144,
       "Suv - Car - Light Truck & Van": 6,
       "Suv - Car - Minivan - Light Truck & Van": 1,
       "Suv - Light Truck & Van": 52,
@@ -498,7 +498,7 @@
       "Suv - Truck - Med. & H.D. - Car - Chassis Cab - Light Truck & Van - Minivan": 1,
       "Tools & Machinery": 510,
       "Toys & Childcare": 758,
-      "Truck - Med. & H.D.": 1003,
+      "Truck - Med. & H.D.": 1005,
       "Truck - Med. & H.D. - A.T.V.": 1,
       "Truck - Med. & H.D. - Bus": 5,
       "Truck - Med. & H.D. - Chassis Cab": 1,
@@ -520,8 +520,8 @@
       "Fatal": 0,
       "Minor": 4362,
       "Moderate": 8827,
-      "Not Reported": 18422,
-      "Serious": 2944
+      "Not Reported": 18427,
+      "Serious": 2946
     }
   },
   {
@@ -2101,7 +2101,7 @@
   },
   {
     "region": "USA",
-    "total": 6393,
+    "total": 4000,
     "by_category": {
       "A.T.V.": 0,
       "A.T.V. - Motor Tricycle": 0,
@@ -2520,7 +2520,7 @@
       "Ophthalmology": 0,
       "Ophthalmology - General Hospital And Personal Use": 0,
       "Orthopaedics": 0,
-      "Other": 2393,
+      "Other": 0,
       "Other -  Herbal Product For Smoking": 0,
       "Other - Back Patch, Recovery Tape": 0,
       "Other - Books": 0,
@@ -2617,11 +2617,11 @@
       "Veterinary Drugs": 0
     },
     "by_severity": {
-      "Fatal": 763,
-      "Minor": 902,
-      "Moderate": 648,
-      "Not Reported": 2,
-      "Serious": 4078
+      "Fatal": 23,
+      "Minor": 0,
+      "Moderate": 0,
+      "Not Reported": 0,
+      "Serious": 3977
     }
   },
   {
@@ -3142,11 +3142,11 @@
       "Veterinary Drugs": 0
     },
     "by_severity": {
-      "Fatal": 5,
-      "Minor": 782,
+      "Fatal": 4,
+      "Minor": 781,
       "Moderate": 0,
-      "Not Reported": 211,
-      "Serious": 2
+      "Not Reported": 212,
+      "Serious": 3
     }
   }
 ]

@@ -1,22 +1,20 @@
 [
   {
     "injury_type": "Not Specified",
-    "total": 45999,
+    "total": 45649,
     "by_source": {
-      "CPSC": 358,
       "EU Safety Gate": 5000,
       "FDA": 3255,
-      "Health Canada": 32217,
+      "Health Canada": 32224,
       "NZ Product Safety": 1593,
-      "OPSS": 576,
+      "OPSS": 577,
       "RappelConso": 3000
     }
   },
   {
     "injury_type": "Choking / Suffocation",
-    "total": 992,
+    "total": 741,
     "by_source": {
-      "CPSC": 251,
       "EU Safety Gate": 0,
       "FDA": 6,
       "Health Canada": 523,
@@ -26,23 +24,9 @@
     }
   },
   {
-    "injury_type": "Burns",
-    "total": 734,
-    "by_source": {
-      "CPSC": 422,
-      "EU Safety Gate": 0,
-      "FDA": 22,
-      "Health Canada": 250,
-      "NZ Product Safety": 12,
-      "OPSS": 28,
-      "RappelConso": 0
-    }
-  },
-  {
     "injury_type": "Laceration / Cut",
-    "total": 683,
+    "total": 497,
     "by_source": {
-      "CPSC": 186,
       "EU Safety Gate": 0,
       "FDA": 113,
       "Health Canada": 368,
@@ -53,9 +37,8 @@
   },
   {
     "injury_type": "Fall Injury",
-    "total": 541,
+    "total": 367,
     "by_source": {
-      "CPSC": 174,
       "EU Safety Gate": 0,
       "FDA": 33,
       "Health Canada": 334,
@@ -65,36 +48,9 @@
     }
   },
   {
-    "injury_type": "Poisoning / Ingestion",
-    "total": 517,
-    "by_source": {
-      "CPSC": 341,
-      "EU Safety Gate": 0,
-      "FDA": 12,
-      "Health Canada": 153,
-      "NZ Product Safety": 11,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "injury_type": "Fracture / Blunt Trauma",
-    "total": 373,
-    "by_source": {
-      "CPSC": 151,
-      "EU Safety Gate": 0,
-      "FDA": 135,
-      "Health Canada": 84,
-      "NZ Product Safety": 3,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
     "injury_type": "Allergic Reaction",
-    "total": 343,
+    "total": 342,
     "by_source": {
-      "CPSC": 1,
       "EU Safety Gate": 0,
       "FDA": 205,
       "Health Canada": 136,
@@ -104,23 +60,21 @@
     }
   },
   {
-    "injury_type": "Electric Shock",
-    "total": 297,
+    "injury_type": "Burns",
+    "total": 312,
     "by_source": {
-      "CPSC": 75,
       "EU Safety Gate": 0,
-      "FDA": 13,
-      "Health Canada": 72,
-      "NZ Product Safety": 4,
-      "OPSS": 133,
+      "FDA": 22,
+      "Health Canada": 250,
+      "NZ Product Safety": 12,
+      "OPSS": 28,
       "RappelConso": 0
     }
   },
   {
     "injury_type": "Eye Injury",
-    "total": 292,
+    "total": 282,
     "by_source": {
-      "CPSC": 10,
       "EU Safety Gate": 0,
       "FDA": 83,
       "Health Canada": 191,
@@ -130,41 +84,38 @@
     }
   },
   {
-    "injury_type": "Entrapment",
-    "total": 284,
+    "injury_type": "Fracture / Blunt Trauma",
+    "total": 222,
     "by_source": {
-      "CPSC": 194,
       "EU Safety Gate": 0,
-      "FDA": 3,
-      "Health Canada": 74,
-      "NZ Product Safety": 0,
-      "OPSS": 13,
-      "RappelConso": 0
-    }
-  },
-  {
-    "injury_type": "Skin Irritation",
-    "total": 188,
-    "by_source": {
-      "CPSC": 156,
-      "EU Safety Gate": 0,
-      "FDA": 16,
-      "Health Canada": 16,
-      "NZ Product Safety": 0,
+      "FDA": 135,
+      "Health Canada": 84,
+      "NZ Product Safety": 3,
       "OPSS": 0,
       "RappelConso": 0
     }
   },
   {
-    "injury_type": "Respiratory",
-    "total": 148,
+    "injury_type": "Electric Shock",
+    "total": 221,
     "by_source": {
-      "CPSC": 42,
       "EU Safety Gate": 0,
-      "FDA": 37,
-      "Health Canada": 64,
-      "NZ Product Safety": 3,
-      "OPSS": 2,
+      "FDA": 13,
+      "Health Canada": 72,
+      "NZ Product Safety": 4,
+      "OPSS": 132,
+      "RappelConso": 0
+    }
+  },
+  {
+    "injury_type": "Poisoning / Ingestion",
+    "total": 176,
+    "by_source": {
+      "EU Safety Gate": 0,
+      "FDA": 12,
+      "Health Canada": 153,
+      "NZ Product Safety": 11,
+      "OPSS": 0,
       "RappelConso": 0
     }
   },
@@ -172,7 +123,6 @@
     "injury_type": "Radiation Exposure",
     "total": 129,
     "by_source": {
-      "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 67,
       "Health Canada": 61,
@@ -182,15 +132,50 @@
     }
   },
   {
-    "injury_type": "Drowning",
-    "total": 69,
+    "injury_type": "Respiratory",
+    "total": 106,
     "by_source": {
-      "CPSC": 32,
+      "EU Safety Gate": 0,
+      "FDA": 37,
+      "Health Canada": 64,
+      "NZ Product Safety": 3,
+      "OPSS": 2,
+      "RappelConso": 0
+    }
+  },
+  {
+    "injury_type": "Entrapment",
+    "total": 90,
+    "by_source": {
+      "EU Safety Gate": 0,
+      "FDA": 3,
+      "Health Canada": 74,
+      "NZ Product Safety": 0,
+      "OPSS": 13,
+      "RappelConso": 0
+    }
+  },
+  {
+    "injury_type": "Drowning",
+    "total": 37,
+    "by_source": {
       "EU Safety Gate": 0,
       "FDA": 0,
       "Health Canada": 12,
       "NZ Product Safety": 0,
       "OPSS": 25,
+      "RappelConso": 0
+    }
+  },
+  {
+    "injury_type": "Skin Irritation",
+    "total": 32,
+    "by_source": {
+      "EU Safety Gate": 0,
+      "FDA": 16,
+      "Health Canada": 16,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
       "RappelConso": 0
     }
   }
