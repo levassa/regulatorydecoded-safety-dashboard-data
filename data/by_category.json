@@ -248,12 +248,12 @@
   },
   {
     "product_category": "Chemicals",
-    "total": 612,
+    "total": 613,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 223,
       "FDA": 0,
-      "Health Canada": 379,
+      "Health Canada": 380,
       "NZ Product Safety": 10,
       "OPSS": 0,
       "RappelConso": 0
@@ -417,12 +417,12 @@
   },
   {
     "product_category": "Chemistry",
-    "total": 156,
+    "total": 157,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 156,
+      "Health Canada": 157,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -768,12 +768,12 @@
   },
   {
     "product_category": "Specialized Products",
-    "total": 50,
+    "total": 51,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 50,
+      "Health Canada": 51,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0

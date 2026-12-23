@@ -1,7 +1,7 @@
 [
   {
     "region": "Canada",
-    "total": 34571,
+    "total": 34574,
     "by_category": {
       "A.T.V.": 140,
       "A.T.V. - Motor Tricycle": 1,
@@ -216,8 +216,8 @@
       "Chassis Cab - Suv - Light Truck & Van - Truck - Med. & H.D.": 1,
       "Chassis Cab - Truck - Med. & H.D.": 19,
       "Chassis Cab - Truck - Med. & H.D. - Light Truck & Van": 2,
-      "Chemicals": 379,
-      "Chemistry": 156,
+      "Chemicals": 380,
+      "Chemistry": 157,
       "Chemistry - Gastroenterology And Urology": 2,
       "Chemistry - General Hospital And Personal Use": 3,
       "Chemistry - Haematology": 2,
@@ -474,7 +474,7 @@
       "September 9, 2020Honda Sxs1000 (2016-20) Steering Universal Joint": 0,
       "September 9, 2020Honda Sxs700 (2017-20) Steering Universal Joint": 0,
       "Snowmobile": 70,
-      "Specialized Products": 50,
+      "Specialized Products": 51,
       "Specialized Products - Drugs": 1,
       "Specialized Products - Drugs - Biologic Or Vaccine": 1,
       "Specialized Products - Natural Health Products": 8,
@@ -519,8 +519,8 @@
     "by_severity": {
       "Fatal": 0,
       "Minor": 4362,
-      "Moderate": 8827,
-      "Not Reported": 18436,
+      "Moderate": 8828,
+      "Not Reported": 18438,
       "Serious": 2946
     }
   },

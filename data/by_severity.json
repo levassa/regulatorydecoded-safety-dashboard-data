@@ -1087,10 +1087,10 @@
   },
   {
     "severity": "Moderate",
-    "total": 9476,
+    "total": 9477,
     "total_injuries": 0,
     "by_region": {
-      "Canada": 8827,
+      "Canada": 8828,
       "EU / EEA": 0,
       "France": 0,
       "New Zealand": 1,
@@ -1312,7 +1312,7 @@
       "Chassis Cab - Truck - Med. & H.D.": 0,
       "Chassis Cab - Truck - Med. & H.D. - Light Truck & Van": 0,
       "Chemicals": 0,
-      "Chemistry": 155,
+      "Chemistry": 156,
       "Chemistry - Gastroenterology And Urology": 2,
       "Chemistry - General Hospital And Personal Use": 3,
       "Chemistry - Haematology": 2,
@@ -1622,7 +1622,7 @@
       "Instability / Fall Risk": 65,
       "Mechanical Failure": 163,
       "Microbiological Contamination": 727,
-      "Other": 7169,
+      "Other": 7170,
       "Radiation": 30,
       "Sharp Edges / Points": 109,
       "Small Parts / Choking Hazard": 65
@@ -2173,10 +2173,10 @@
   },
   {
     "severity": "Not Reported",
-    "total": 28279,
+    "total": 28281,
     "total_injuries": 0,
     "by_region": {
-      "Canada": 18436,
+      "Canada": 18438,
       "EU / EEA": 5000,
       "France": 3000,
       "New Zealand": 1628,
@@ -2397,7 +2397,7 @@
       "Chassis Cab - Suv - Light Truck & Van - Truck - Med. & H.D.": 1,
       "Chassis Cab - Truck - Med. & H.D.": 19,
       "Chassis Cab - Truck - Med. & H.D. - Light Truck & Van": 2,
-      "Chemicals": 611,
+      "Chemicals": 612,
       "Chemistry": 0,
       "Chemistry - Gastroenterology And Urology": 0,
       "Chemistry - General Hospital And Personal Use": 0,
@@ -2655,7 +2655,7 @@
       "September 9, 2020Honda Sxs1000 (2016-20) Steering Universal Joint": 1,
       "September 9, 2020Honda Sxs700 (2017-20) Steering Universal Joint": 1,
       "Snowmobile": 70,
-      "Specialized Products": 50,
+      "Specialized Products": 51,
       "Specialized Products - Drugs": 1,
       "Specialized Products - Drugs - Biologic Or Vaccine": 1,
       "Specialized Products - Natural Health Products": 8,
@@ -2708,10 +2708,10 @@
       "Instability / Fall Risk": 330,
       "Mechanical Failure": 39,
       "Microbiological Contamination": 91,
-      "Other": 21837,
+      "Other": 21838,
       "Radiation": 1660,
       "Sharp Edges / Points": 181,
-      "Small Parts / Choking Hazard": 532
+      "Small Parts / Choking Hazard": 533
     }
   }
 ]
