@@ -1,7 +1,7 @@
 [
   {
     "region": "Canada",
-    "total": 34574,
+    "total": 34578,
     "by_category": {
       "A.T.V.": 140,
       "A.T.V. - Motor Tricycle": 1,
@@ -236,7 +236,7 @@
       "Dairy - Other": 1,
       "December 12, 2025E-Lok Gateway Wall Plug": 0,
       "Decorative Articles": 0,
-      "Dental": 40,
+      "Dental": 41,
       "Dental - Gastroenterology And Urology - General And Plastic Surgery - General Hospital And Personal Use - Obstetrics And Gynaecology": 1,
       "Dental - General And Plastic Surgery": 2,
       "Dental - General And Plastic Surgery - General Hospital And Personal Use": 1,
@@ -261,7 +261,7 @@
       "Electrical & Electronics": 444,
       "Food & Food Contact": 4402,
       "Fresh": 94,
-      "Frozen": 79,
+      "Frozen": 80,
       "Frozen - Herbs And Spices": 1,
       "Frozen - Other": 1,
       "Fruits And Vegetables": 27,
@@ -286,7 +286,7 @@
       "General And Plastic Surgery - General Hospital And Personal Use": 12,
       "General And Plastic Surgery - Obstetrics And Gynaecology": 1,
       "General And Plastic Surgery - Orthopaedics": 1,
-      "General Hospital And Personal Use": 423,
+      "General Hospital And Personal Use": 424,
       "General Hospital And Personal Use - Cardiovascular": 6,
       "General Hospital And Personal Use - Cardiovascular - General And Plastic Surgery": 1,
       "General Hospital And Personal Use - Chemistry - Microbiology - Ophthalmology - Haematology": 1,
@@ -391,7 +391,7 @@
       "Motorcycle": 526,
       "Motorcycle - Motor Tricycle": 1,
       "Natural Health Products": 1053,
-      "Neurology": 67,
+      "Neurology": 68,
       "Neurology - Anaesthesiology": 1,
       "Neurology - Cardiovascular - General And Plastic Surgery": 1,
       "Neurology - General Hospital And Personal Use": 1,
@@ -519,9 +519,9 @@
     "by_severity": {
       "Fatal": 0,
       "Minor": 4362,
-      "Moderate": 8828,
+      "Moderate": 8831,
       "Not Reported": 18438,
-      "Serious": 2946
+      "Serious": 2947
     }
   },
   {
@@ -1576,7 +1576,7 @@
   },
   {
     "region": "New Zealand",
-    "total": 1641,
+    "total": 1642,
     "by_category": {
       "A.T.V.": 0,
       "A.T.V. - Motor Tricycle": 0,
@@ -1833,7 +1833,7 @@
       "Egg Products": 0,
       "Eggs": 0,
       "Electric Or Gas Products": 8,
-      "Electrical & Electronics": 251,
+      "Electrical & Electronics": 252,
       "Food & Food Contact": 2,
       "Fresh": 0,
       "Frozen": 0,
@@ -2095,7 +2095,7 @@
       "Fatal": 1,
       "Minor": 8,
       "Moderate": 1,
-      "Not Reported": 1628,
+      "Not Reported": 1629,
       "Serious": 3
     }
   },

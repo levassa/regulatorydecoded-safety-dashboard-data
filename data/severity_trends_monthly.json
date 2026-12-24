@@ -2626,7 +2626,7 @@
   {
     "month": "2025-11",
     "Fatal": 27,
-    "Minor": 89,
+    "Minor": 86,
     "Moderate": 60,
     "Not Reported": 446,
     "Serious": 9
@@ -2730,9 +2730,9 @@
   {
     "month": "2026-12",
     "Fatal": 29,
-    "Minor": 68,
-    "Moderate": 34,
+    "Minor": 71,
+    "Moderate": 37,
     "Not Reported": 463,
-    "Serious": 19
+    "Serious": 20
   }
 ]

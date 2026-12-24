@@ -1,25 +1,25 @@
 [
   {
     "hazard_type": "Other",
-    "total": 35820,
+    "total": 35823,
     "by_source": {
       "CPSC": 412,
       "EU Safety Gate": 5000,
       "FDA": 1872,
-      "Health Canada": 23755,
-      "NZ Product Safety": 1520,
-      "OPSS": 261,
+      "Health Canada": 23758,
+      "NZ Product Safety": 1521,
+      "OPSS": 260,
       "RappelConso": 3000
     }
   },
   {
     "hazard_type": "Allergen",
-    "total": 3283,
+    "total": 3284,
     "by_source": {
       "CPSC": 2,
       "EU Safety Gate": 0,
       "FDA": 516,
-      "Health Canada": 2765,
+      "Health Canada": 2766,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -40,14 +40,14 @@
   },
   {
     "hazard_type": "Flammability / Overheating",
-    "total": 1767,
+    "total": 1766,
     "by_source": {
       "CPSC": 553,
       "EU Safety Gate": 0,
       "FDA": 38,
       "Health Canada": 902,
       "NZ Product Safety": 22,
-      "OPSS": 252,
+      "OPSS": 251,
       "RappelConso": 0
     }
   },
@@ -66,14 +66,14 @@
   },
   {
     "hazard_type": "Electrical Fault",
-    "total": 1745,
+    "total": 1746,
     "by_source": {
       "CPSC": 114,
       "EU Safety Gate": 0,
       "FDA": 67,
       "Health Canada": 1422,
       "NZ Product Safety": 7,
-      "OPSS": 135,
+      "OPSS": 136,
       "RappelConso": 0
     }
   },
@@ -92,14 +92,14 @@
   },
   {
     "hazard_type": "Small Parts / Choking Hazard",
-    "total": 967,
+    "total": 968,
     "by_source": {
       "CPSC": 238,
       "EU Safety Gate": 0,
       "FDA": 7,
       "Health Canada": 519,
       "NZ Product Safety": 1,
-      "OPSS": 202,
+      "OPSS": 203,
       "RappelConso": 0
     }
   },

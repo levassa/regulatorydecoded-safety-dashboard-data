@@ -66,13 +66,13 @@
   },
   {
     "product_category": "Electrical & Electronics",
-    "total": 1689,
+    "total": 1690,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 994,
       "FDA": 0,
       "Health Canada": 444,
-      "NZ Product Safety": 251,
+      "NZ Product Safety": 252,
       "OPSS": 0,
       "RappelConso": 0
     }
@@ -287,12 +287,12 @@
   },
   {
     "product_category": "General Hospital And Personal Use",
-    "total": 423,
+    "total": 424,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 423,
+      "Health Canada": 424,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -612,12 +612,12 @@
   },
   {
     "product_category": "Frozen",
-    "total": 79,
+    "total": 80,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 79,
+      "Health Canada": 80,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -677,12 +677,12 @@
   },
   {
     "product_category": "Neurology",
-    "total": 67,
+    "total": 68,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 67,
+      "Health Canada": 68,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -833,12 +833,12 @@
   },
   {
     "product_category": "Dental",
-    "total": 40,
+    "total": 41,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 40,
+      "Health Canada": 41,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
