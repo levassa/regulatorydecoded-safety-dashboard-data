@@ -40,12 +40,12 @@
   },
   {
     "product_category": "Drugs",
-    "total": 2820,
+    "total": 2821,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 2820,
+      "Health Canada": 2821,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -53,12 +53,12 @@
   },
   {
     "product_category": "Toys & Childcare",
-    "total": 2429,
+    "total": 2431,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 1176,
       "FDA": 0,
-      "Health Canada": 758,
+      "Health Canada": 760,
       "NZ Product Safety": 495,
       "OPSS": 0,
       "RappelConso": 0
@@ -92,12 +92,12 @@
   },
   {
     "product_category": "Suv",
-    "total": 1494,
+    "total": 1497,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 1494,
+      "Health Canada": 1497,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -131,12 +131,12 @@
   },
   {
     "product_category": "Furniture & Home",
-    "total": 1149,
+    "total": 1150,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 28,
       "FDA": 0,
-      "Health Canada": 955,
+      "Health Canada": 956,
       "NZ Product Safety": 166,
       "OPSS": 0,
       "RappelConso": 0
@@ -157,12 +157,12 @@
   },
   {
     "product_category": "Truck - Med. & H.D.",
-    "total": 1005,
+    "total": 1006,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 1005,
+      "Health Canada": 1006,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -235,12 +235,12 @@
   },
   {
     "product_category": "Light Truck & Van",
-    "total": 621,
+    "total": 623,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 621,
+      "Health Canada": 623,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -287,12 +287,12 @@
   },
   {
     "product_category": "General Hospital And Personal Use",
-    "total": 424,
+    "total": 425,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 424,
+      "Health Canada": 425,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -300,12 +300,12 @@
   },
   {
     "product_category": "School Bus",
-    "total": 352,
+    "total": 353,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 352,
+      "Health Canada": 353,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -326,12 +326,12 @@
   },
   {
     "product_category": "Cardiovascular",
-    "total": 274,
+    "total": 275,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 274,
+      "Health Canada": 275,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -404,12 +404,12 @@
   },
   {
     "product_category": "Anaesthesiology",
-    "total": 163,
+    "total": 164,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 163,
+      "Health Canada": 164,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -937,12 +937,12 @@
   },
   {
     "product_category": "Meat And Poultry",
-    "total": 28,
+    "total": 29,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 28,
+      "Health Canada": 29,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0

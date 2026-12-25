@@ -1,12 +1,12 @@
 [
   {
     "hazard_type": "Other",
-    "total": 35823,
+    "total": 35830,
     "by_source": {
       "CPSC": 412,
       "EU Safety Gate": 5000,
       "FDA": 1872,
-      "Health Canada": 23758,
+      "Health Canada": 23765,
       "NZ Product Safety": 1521,
       "OPSS": 260,
       "RappelConso": 3000
@@ -14,12 +14,12 @@
   },
   {
     "hazard_type": "Allergen",
-    "total": 3284,
+    "total": 3285,
     "by_source": {
       "CPSC": 2,
       "EU Safety Gate": 0,
       "FDA": 516,
-      "Health Canada": 2766,
+      "Health Canada": 2767,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -53,12 +53,12 @@
   },
   {
     "hazard_type": "Radiation",
-    "total": 1752,
+    "total": 1755,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 49,
-      "Health Canada": 1686,
+      "Health Canada": 1689,
       "NZ Product Safety": 17,
       "OPSS": 0,
       "RappelConso": 0
@@ -66,12 +66,12 @@
   },
   {
     "hazard_type": "Electrical Fault",
-    "total": 1746,
+    "total": 1748,
     "by_source": {
       "CPSC": 114,
       "EU Safety Gate": 0,
       "FDA": 67,
-      "Health Canada": 1422,
+      "Health Canada": 1424,
       "NZ Product Safety": 7,
       "OPSS": 136,
       "RappelConso": 0
@@ -92,12 +92,12 @@
   },
   {
     "hazard_type": "Small Parts / Choking Hazard",
-    "total": 968,
+    "total": 969,
     "by_source": {
       "CPSC": 238,
       "EU Safety Gate": 0,
       "FDA": 7,
-      "Health Canada": 519,
+      "Health Canada": 520,
       "NZ Product Safety": 1,
       "OPSS": 203,
       "RappelConso": 0
@@ -131,12 +131,12 @@
   },
   {
     "hazard_type": "Sharp Edges / Points",
-    "total": 455,
+    "total": 456,
     "by_source": {
       "CPSC": 190,
       "EU Safety Gate": 0,
       "FDA": 43,
-      "Health Canada": 212,
+      "Health Canada": 213,
       "NZ Product Safety": 8,
       "OPSS": 2,
       "RappelConso": 0
