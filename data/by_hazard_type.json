@@ -1,12 +1,12 @@
 [
   {
     "hazard_type": "Other",
-    "total": 35830,
+    "total": 35844,
     "by_source": {
       "CPSC": 412,
       "EU Safety Gate": 5000,
       "FDA": 1872,
-      "Health Canada": 23765,
+      "Health Canada": 23779,
       "NZ Product Safety": 1521,
       "OPSS": 260,
       "RappelConso": 3000
@@ -14,12 +14,12 @@
   },
   {
     "hazard_type": "Allergen",
-    "total": 3285,
+    "total": 3287,
     "by_source": {
       "CPSC": 2,
       "EU Safety Gate": 0,
       "FDA": 516,
-      "Health Canada": 2767,
+      "Health Canada": 2769,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -27,12 +27,12 @@
   },
   {
     "hazard_type": "Microbiological Contamination",
-    "total": 2736,
+    "total": 2737,
     "by_source": {
       "CPSC": 12,
       "EU Safety Gate": 0,
       "FDA": 823,
-      "Health Canada": 1889,
+      "Health Canada": 1890,
       "NZ Product Safety": 1,
       "OPSS": 11,
       "RappelConso": 0
@@ -66,12 +66,12 @@
   },
   {
     "hazard_type": "Electrical Fault",
-    "total": 1748,
+    "total": 1749,
     "by_source": {
       "CPSC": 114,
       "EU Safety Gate": 0,
       "FDA": 67,
-      "Health Canada": 1424,
+      "Health Canada": 1425,
       "NZ Product Safety": 7,
       "OPSS": 136,
       "RappelConso": 0
@@ -131,12 +131,12 @@
   },
   {
     "hazard_type": "Sharp Edges / Points",
-    "total": 456,
+    "total": 457,
     "by_source": {
       "CPSC": 190,
       "EU Safety Gate": 0,
       "FDA": 43,
-      "Health Canada": 213,
+      "Health Canada": 214,
       "NZ Product Safety": 8,
       "OPSS": 2,
       "RappelConso": 0

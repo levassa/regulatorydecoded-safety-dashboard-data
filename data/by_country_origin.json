@@ -5,27 +5,27 @@
   },
   {
     "country": "People's Republic of China",
-    "count": 2899
+    "count": 2917
   },
   {
     "country": "Unknown",
-    "count": 499
+    "count": 502
   },
   {
     "country": "Italy",
-    "count": 306
+    "count": 290
   },
   {
     "country": "Germany",
-    "count": 270
+    "count": 269
   },
   {
     "country": "France",
-    "count": 229
+    "count": 235
   },
   {
     "country": "Spain",
-    "count": 100
+    "count": 99
   },
   {
     "country": "United Kingdom",
@@ -33,19 +33,19 @@
   },
   {
     "country": "Poland",
-    "count": 80
+    "count": 79
   },
   {
     "country": "Sweden",
-    "count": 58
-  },
-  {
-    "country": "Türkiye",
-    "count": 47
+    "count": 56
   },
   {
     "country": "Japan",
-    "count": 46
+    "count": 45
+  },
+  {
+    "country": "Türkiye",
+    "count": 45
   },
   {
     "country": "Hong Kong",
@@ -60,12 +60,12 @@
     "count": 38
   },
   {
-    "country": "Canada",
+    "country": "The Netherlands",
     "count": 35
   },
   {
-    "country": "The Netherlands",
-    "count": 32
+    "country": "Canada",
+    "count": 35
   },
   {
     "country": "China",
@@ -77,18 +77,14 @@
   },
   {
     "country": "Austria",
-    "count": 24
-  },
-  {
-    "country": "Ireland",
-    "count": 21
+    "count": 25
   },
   {
     "country": "Netherlands",
     "count": 21
   },
   {
-    "country": "Switzerland",
+    "country": "Ireland",
     "count": 19
   },
   {
@@ -96,12 +92,12 @@
     "count": 18
   },
   {
-    "country": "United Arab Emirates",
-    "count": 17
+    "country": "Switzerland",
+    "count": 18
   },
   {
     "country": "Brazil",
-    "count": 16
+    "count": 17
   },
   {
     "country": "Denmark",
@@ -113,6 +109,10 @@
   },
   {
     "country": "Pakistan",
+    "count": 13
+  },
+  {
+    "country": "United Arab Emirates",
     "count": 13
   },
   {
