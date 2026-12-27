@@ -1,12 +1,12 @@
 [
   {
     "hazard_type": "Other",
-    "total": 35844,
+    "total": 35845,
     "by_source": {
       "CPSC": 412,
       "EU Safety Gate": 5000,
       "FDA": 1872,
-      "Health Canada": 23779,
+      "Health Canada": 23780,
       "NZ Product Safety": 1521,
       "OPSS": 260,
       "RappelConso": 3000

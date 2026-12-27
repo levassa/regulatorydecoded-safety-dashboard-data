@@ -2169,10 +2169,10 @@
   },
   {
     "severity": "Not Reported",
-    "total": 28307,
+    "total": 28308,
     "total_injuries": 0,
     "by_region": {
-      "Canada": 18463,
+      "Canada": 18464,
       "EU / EEA": 5000,
       "France": 3000,
       "New Zealand": 1629,
@@ -2355,7 +2355,7 @@
       "Candy, Confectionary, Snacks And Sweeteners - Nuts, Grains, And Seeds": 0,
       "Cannabis": 100,
       "Canned": 0,
-      "Car": 1570,
+      "Car": 1571,
       "Car - A.T.V. - Suv": 1,
       "Car - Bus": 1,
       "Car - Chassis Cab - Light Truck & Van - Suv - Minivan - Truck - Med. & H.D.": 1,
@@ -2703,7 +2703,7 @@
       "Instability / Fall Risk": 330,
       "Mechanical Failure": 39,
       "Microbiological Contamination": 91,
-      "Other": 21855,
+      "Other": 21856,
       "Radiation": 1663,
       "Sharp Edges / Points": 183,
       "Small Parts / Choking Hazard": 534
