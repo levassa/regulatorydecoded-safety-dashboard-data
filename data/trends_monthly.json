@@ -2629,7 +2629,7 @@
     "EU Safety Gate": 354,
     "FDA": 0,
     "Health Canada": 150,
-    "OPSS": 84
+    "OPSS": 75
   },
   {
     "month": "2025-12",
@@ -2733,6 +2733,6 @@
     "EU Safety Gate": 542,
     "FDA": 0,
     "Health Canada": 179,
-    "OPSS": 75
+    "OPSS": 84
   }
 ]

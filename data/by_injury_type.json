@@ -1,14 +1,14 @@
 [
   {
     "injury_type": "Not Specified",
-    "total": 46050,
+    "total": 45787,
     "by_source": {
       "CPSC": 358,
       "EU Safety Gate": 5000,
       "FDA": 3253,
       "Health Canada": 32271,
-      "NZ Product Safety": 1593,
-      "OPSS": 575,
+      "NZ Product Safety": 1333,
+      "OPSS": 572,
       "RappelConso": 3000
     }
   },
@@ -27,26 +27,26 @@
   },
   {
     "injury_type": "Burns",
-    "total": 735,
+    "total": 733,
     "by_source": {
       "CPSC": 422,
       "EU Safety Gate": 0,
       "FDA": 22,
       "Health Canada": 250,
-      "NZ Product Safety": 12,
+      "NZ Product Safety": 10,
       "OPSS": 29,
       "RappelConso": 0
     }
   },
   {
     "injury_type": "Laceration / Cut",
-    "total": 686,
+    "total": 680,
     "by_source": {
       "CPSC": 186,
       "EU Safety Gate": 0,
       "FDA": 114,
       "Health Canada": 370,
-      "NZ Product Safety": 10,
+      "NZ Product Safety": 4,
       "OPSS": 6,
       "RappelConso": 0
     }
@@ -105,40 +105,40 @@
   },
   {
     "injury_type": "Electric Shock",
-    "total": 300,
+    "total": 299,
     "by_source": {
       "CPSC": 75,
       "EU Safety Gate": 0,
       "FDA": 13,
       "Health Canada": 72,
-      "NZ Product Safety": 4,
+      "NZ Product Safety": 3,
       "OPSS": 136,
       "RappelConso": 0
     }
   },
   {
     "injury_type": "Eye Injury",
-    "total": 293,
+    "total": 294,
     "by_source": {
       "CPSC": 10,
       "EU Safety Gate": 0,
       "FDA": 83,
       "Health Canada": 191,
       "NZ Product Safety": 4,
-      "OPSS": 5,
+      "OPSS": 6,
       "RappelConso": 0
     }
   },
   {
     "injury_type": "Entrapment",
-    "total": 282,
+    "total": 283,
     "by_source": {
       "CPSC": 194,
       "EU Safety Gate": 0,
       "FDA": 3,
       "Health Canada": 74,
       "NZ Product Safety": 0,
-      "OPSS": 11,
+      "OPSS": 12,
       "RappelConso": 0
     }
   },
@@ -157,13 +157,13 @@
   },
   {
     "injury_type": "Respiratory",
-    "total": 148,
+    "total": 147,
     "by_source": {
       "CPSC": 42,
       "EU Safety Gate": 0,
       "FDA": 37,
       "Health Canada": 64,
-      "NZ Product Safety": 3,
+      "NZ Product Safety": 2,
       "OPSS": 2,
       "RappelConso": 0
     }
@@ -183,14 +183,14 @@
   },
   {
     "injury_type": "Drowning",
-    "total": 69,
+    "total": 70,
     "by_source": {
       "CPSC": 32,
       "EU Safety Gate": 0,
       "FDA": 0,
       "Health Canada": 12,
       "NZ Product Safety": 0,
-      "OPSS": 25,
+      "OPSS": 26,
       "RappelConso": 0
     }
   }
