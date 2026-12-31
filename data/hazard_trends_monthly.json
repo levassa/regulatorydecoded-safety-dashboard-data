@@ -3752,10 +3752,10 @@
   },
   {
     "month": "2026-12",
-    "Allergen": 13,
+    "Allergen": 15,
     "Chemical / Toxic Substance": 20,
     "Electrical Fault": 22,
-    "Flammability / Overheating": 29,
+    "Flammability / Overheating": 30,
     "Microbiological Contamination": 5,
     "Other": 691,
     "Radiation": 11,

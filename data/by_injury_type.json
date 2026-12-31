@@ -1,13 +1,13 @@
 [
   {
     "injury_type": "Not Specified",
-    "total": 45787,
+    "total": 46049,
     "by_source": {
       "CPSC": 358,
       "EU Safety Gate": 5000,
       "FDA": 3253,
-      "Health Canada": 32271,
-      "NZ Product Safety": 1333,
+      "Health Canada": 32273,
+      "NZ Product Safety": 1593,
       "OPSS": 572,
       "RappelConso": 3000
     }
@@ -27,26 +27,26 @@
   },
   {
     "injury_type": "Burns",
-    "total": 733,
+    "total": 736,
     "by_source": {
       "CPSC": 422,
       "EU Safety Gate": 0,
       "FDA": 22,
-      "Health Canada": 250,
-      "NZ Product Safety": 10,
+      "Health Canada": 251,
+      "NZ Product Safety": 12,
       "OPSS": 29,
       "RappelConso": 0
     }
   },
   {
     "injury_type": "Laceration / Cut",
-    "total": 680,
+    "total": 686,
     "by_source": {
       "CPSC": 186,
       "EU Safety Gate": 0,
       "FDA": 114,
       "Health Canada": 370,
-      "NZ Product Safety": 4,
+      "NZ Product Safety": 10,
       "OPSS": 6,
       "RappelConso": 0
     }
@@ -105,13 +105,13 @@
   },
   {
     "injury_type": "Electric Shock",
-    "total": 299,
+    "total": 300,
     "by_source": {
       "CPSC": 75,
       "EU Safety Gate": 0,
       "FDA": 13,
       "Health Canada": 72,
-      "NZ Product Safety": 3,
+      "NZ Product Safety": 4,
       "OPSS": 136,
       "RappelConso": 0
     }
@@ -157,13 +157,13 @@
   },
   {
     "injury_type": "Respiratory",
-    "total": 147,
+    "total": 148,
     "by_source": {
       "CPSC": 42,
       "EU Safety Gate": 0,
       "FDA": 37,
       "Health Canada": 64,
-      "NZ Product Safety": 2,
+      "NZ Product Safety": 3,
       "OPSS": 2,
       "RappelConso": 0
     }
