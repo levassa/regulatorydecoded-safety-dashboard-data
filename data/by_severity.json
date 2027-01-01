@@ -1,14 +1,14 @@
 [
   {
     "severity": "Fatal",
-    "total": 768,
+    "total": 774,
     "total_injuries": 0,
     "by_region": {
       "Canada": 0,
       "EU / EEA": 0,
       "France": 0,
       "New Zealand": 1,
-      "USA": 763,
+      "USA": 769,
       "United Kingdom": 4
     },
     "by_category": {
@@ -430,7 +430,7 @@
       "Ophthalmology": 0,
       "Ophthalmology - General Hospital And Personal Use": 0,
       "Orthopaedics": 0,
-      "Other": 744,
+      "Other": 750,
       "Other -  Herbal Product For Smoking": 0,
       "Other - Back Patch, Recovery Tape": 0,
       "Other - Books": 0,
@@ -529,16 +529,16 @@
       "Chemical / Toxic Substance": 99,
       "Drowning Risk": 5,
       "Electrical Fault": 37,
-      "Entrapment": 178,
+      "Entrapment": 180,
       "Explosion": 10,
       "Flammability / Overheating": 84,
       "Instability / Fall Risk": 32,
       "Mechanical Failure": 42,
       "Microbiological Contamination": 3,
-      "Other": 144,
+      "Other": 145,
       "Radiation": 0,
       "Sharp Edges / Points": 25,
-      "Small Parts / Choking Hazard": 109
+      "Small Parts / Choking Hazard": 112
     }
   },
   {
@@ -1085,14 +1085,14 @@
   },
   {
     "severity": "Moderate",
-    "total": 9487,
+    "total": 9495,
     "total_injuries": 0,
     "by_region": {
-      "Canada": 8838,
+      "Canada": 8844,
       "EU / EEA": 0,
       "France": 0,
       "New Zealand": 1,
-      "USA": 648,
+      "USA": 650,
       "United Kingdom": 0
     },
     "by_category": {
@@ -1289,7 +1289,7 @@
       "Car - Suv - Light Truck & Van": 0,
       "Car - Suv - Light Truck & Van - Minivan": 0,
       "Car - Suv - Minivan": 0,
-      "Cardiovascular": 214,
+      "Cardiovascular": 215,
       "Cardiovascular - Anaesthesiology": 0,
       "Cardiovascular - Chemistry": 1,
       "Cardiovascular - Gastroenterology And Urology": 2,
@@ -1319,7 +1319,7 @@
       "Clinical Toxicology": 2,
       "Clothing & Textiles": 0,
       "Communications": 0,
-      "Condiments": 21,
+      "Condiments": 22,
       "Construction Products": 0,
       "Consumer Products": 0,
       "Consumer Products - Drugs": 0,
@@ -1379,7 +1379,7 @@
       "General And Plastic Surgery - General Hospital And Personal Use": 11,
       "General And Plastic Surgery - Obstetrics And Gynaecology": 1,
       "General And Plastic Surgery - Orthopaedics": 1,
-      "General Hospital And Personal Use": 373,
+      "General Hospital And Personal Use": 375,
       "General Hospital And Personal Use - Cardiovascular": 3,
       "General Hospital And Personal Use - Cardiovascular - General And Plastic Surgery": 1,
       "General Hospital And Personal Use - Chemistry - Microbiology - Ophthalmology - Haematology": 1,
@@ -1513,8 +1513,8 @@
       "Office Supplies And Stationeryrecalled Sand Products": 0,
       "Ophthalmology": 30,
       "Ophthalmology - General Hospital And Personal Use": 1,
-      "Orthopaedics": 98,
-      "Other": 728,
+      "Orthopaedics": 99,
+      "Other": 730,
       "Other -  Herbal Product For Smoking": 0,
       "Other - Back Patch, Recovery Tape": 0,
       "Other - Books": 0,
@@ -1547,7 +1547,7 @@
       "Processed - Fruits And Vegetables - Egg Products": 0,
       "Pyrotechnic Articles": 0,
       "Radiology": 247,
-      "Radiology - Anaesthesiology": 2,
+      "Radiology - Anaesthesiology": 3,
       "Radiology - Cardiovascular": 1,
       "Radiology - General Hospital And Personal Use": 1,
       "Radiology - General Hospital And Personal Use - General And Plastic Surgery": 1,
@@ -1609,8 +1609,8 @@
       "Veterinary Drugs": 22
     },
     "by_hazard_type": {
-      "Allergen": 723,
-      "Chemical / Toxic Substance": 112,
+      "Allergen": 724,
+      "Chemical / Toxic Substance": 114,
       "Drowning Risk": 36,
       "Electrical Fault": 51,
       "Entrapment": 41,
@@ -1619,7 +1619,7 @@
       "Instability / Fall Risk": 65,
       "Mechanical Failure": 163,
       "Microbiological Contamination": 728,
-      "Other": 7176,
+      "Other": 7181,
       "Radiation": 30,
       "Sharp Edges / Points": 109,
       "Small Parts / Choking Hazard": 65
@@ -2169,10 +2169,10 @@
   },
   {
     "severity": "Not Reported",
-    "total": 28309,
+    "total": 28313,
     "total_injuries": 0,
     "by_region": {
-      "Canada": 18465,
+      "Canada": 18469,
       "EU / EEA": 5000,
       "France": 3000,
       "New Zealand": 1629,
@@ -2353,7 +2353,7 @@
       "Bus - Truck - Med. & H.D. - School Bus": 1,
       "Candy, Confectionary, Snacks And Sweeteners": 3,
       "Candy, Confectionary, Snacks And Sweeteners - Nuts, Grains, And Seeds": 0,
-      "Cannabis": 100,
+      "Cannabis": 101,
       "Canned": 0,
       "Car": 1571,
       "Car - A.T.V. - Suv": 1,
@@ -2393,7 +2393,7 @@
       "Chassis Cab - Suv - Light Truck & Van - Truck - Med. & H.D.": 1,
       "Chassis Cab - Truck - Med. & H.D.": 19,
       "Chassis Cab - Truck - Med. & H.D. - Light Truck & Van": 2,
-      "Chemicals": 612,
+      "Chemicals": 613,
       "Chemistry": 0,
       "Chemistry - Gastroenterology And Urology": 0,
       "Chemistry - General Hospital And Personal Use": 0,
@@ -2405,7 +2405,7 @@
       "Communications": 1,
       "Condiments": 0,
       "Construction Products": 10,
-      "Consumer Products": 31,
+      "Consumer Products": 32,
       "Consumer Products - Drugs": 7,
       "Consumer Products - Natural Health Products": 1,
       "Cosmetics & Personal Care": 1238,
@@ -2673,7 +2673,7 @@
       "Suv - Truck - Med. & H.D.": 1,
       "Suv - Truck - Med. & H.D. - Car - Chassis Cab - Light Truck & Van - Minivan": 1,
       "Tools & Machinery": 930,
-      "Toys & Childcare": 2402,
+      "Toys & Childcare": 2403,
       "Truck - Med. & H.D.": 1007,
       "Truck - Med. & H.D. - A.T.V.": 1,
       "Truck - Med. & H.D. - Bus": 5,
@@ -2694,19 +2694,19 @@
     },
     "by_hazard_type": {
       "Allergen": 446,
-      "Chemical / Toxic Substance": 592,
+      "Chemical / Toxic Substance": 593,
       "Drowning Risk": 124,
       "Electrical Fault": 1418,
       "Entrapment": 93,
       "Explosion": 42,
-      "Flammability / Overheating": 898,
+      "Flammability / Overheating": 899,
       "Instability / Fall Risk": 330,
       "Mechanical Failure": 39,
       "Microbiological Contamination": 91,
-      "Other": 21856,
+      "Other": 21857,
       "Radiation": 1663,
       "Sharp Edges / Points": 183,
-      "Small Parts / Choking Hazard": 534
+      "Small Parts / Choking Hazard": 535
     }
   }
 ]

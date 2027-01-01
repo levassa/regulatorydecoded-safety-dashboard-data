@@ -2729,10 +2729,10 @@
   },
   {
     "month": "2026-12",
-    "Fatal": 29,
+    "Fatal": 35,
     "Minor": 81,
-    "Moderate": 44,
-    "Not Reported": 671,
+    "Moderate": 52,
+    "Not Reported": 675,
     "Serious": 22
   }
 ]

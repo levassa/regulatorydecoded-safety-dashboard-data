@@ -1,12 +1,12 @@
 [
   {
     "injury_type": "Not Specified",
-    "total": 46049,
+    "total": 46058,
     "by_source": {
       "CPSC": 358,
       "EU Safety Gate": 5000,
       "FDA": 3253,
-      "Health Canada": 32273,
+      "Health Canada": 32282,
       "NZ Product Safety": 1593,
       "OPSS": 572,
       "RappelConso": 3000
@@ -14,12 +14,12 @@
   },
   {
     "injury_type": "Choking / Suffocation",
-    "total": 993,
+    "total": 998,
     "by_source": {
-      "CPSC": 251,
+      "CPSC": 255,
       "EU Safety Gate": 0,
       "FDA": 6,
-      "Health Canada": 525,
+      "Health Canada": 526,
       "NZ Product Safety": 0,
       "OPSS": 211,
       "RappelConso": 0
@@ -27,9 +27,9 @@
   },
   {
     "injury_type": "Burns",
-    "total": 736,
+    "total": 737,
     "by_source": {
-      "CPSC": 422,
+      "CPSC": 423,
       "EU Safety Gate": 0,
       "FDA": 22,
       "Health Canada": 251,
@@ -66,9 +66,9 @@
   },
   {
     "injury_type": "Poisoning / Ingestion",
-    "total": 517,
+    "total": 519,
     "by_source": {
-      "CPSC": 341,
+      "CPSC": 343,
       "EU Safety Gate": 0,
       "FDA": 12,
       "Health Canada": 153,
@@ -157,9 +157,9 @@
   },
   {
     "injury_type": "Respiratory",
-    "total": 148,
+    "total": 149,
     "by_source": {
-      "CPSC": 42,
+      "CPSC": 43,
       "EU Safety Gate": 0,
       "FDA": 37,
       "Health Canada": 64,

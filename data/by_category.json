@@ -14,9 +14,9 @@
   },
   {
     "product_category": "Other",
-    "total": 6952,
+    "total": 6960,
     "by_source": {
-      "CPSC": 2393,
+      "CPSC": 2401,
       "EU Safety Gate": 0,
       "FDA": 0,
       "Health Canada": 559,
@@ -53,12 +53,12 @@
   },
   {
     "product_category": "Toys & Childcare",
-    "total": 2413,
+    "total": 2414,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 1157,
       "FDA": 0,
-      "Health Canada": 761,
+      "Health Canada": 762,
       "NZ Product Safety": 495,
       "OPSS": 0,
       "RappelConso": 0
@@ -248,12 +248,12 @@
   },
   {
     "product_category": "Chemicals",
-    "total": 613,
+    "total": 614,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 223,
       "FDA": 0,
-      "Health Canada": 380,
+      "Health Canada": 381,
       "NZ Product Safety": 10,
       "OPSS": 0,
       "RappelConso": 0
@@ -287,12 +287,12 @@
   },
   {
     "product_category": "General Hospital And Personal Use",
-    "total": 425,
+    "total": 427,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 425,
+      "Health Canada": 427,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -339,12 +339,12 @@
   },
   {
     "product_category": "Cardiovascular",
-    "total": 275,
+    "total": 276,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 275,
+      "Health Canada": 276,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -521,12 +521,12 @@
   },
   {
     "product_category": "Orthopaedics",
-    "total": 102,
+    "total": 103,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 102,
+      "Health Canada": 103,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -534,12 +534,12 @@
   },
   {
     "product_category": "Cannabis",
-    "total": 100,
+    "total": 101,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 100,
+      "Health Canada": 101,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -650,7 +650,7 @@
     }
   },
   {
-    "product_category": "Haematology",
+    "product_category": "Snowmobile",
     "total": 70,
     "by_source": {
       "CPSC": 0,
@@ -663,7 +663,7 @@
     }
   },
   {
-    "product_category": "Snowmobile",
+    "product_category": "Haematology",
     "total": 70,
     "by_source": {
       "CPSC": 0,
@@ -728,19 +728,6 @@
     }
   },
   {
-    "product_category": "Decorative Articles",
-    "total": 56,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 56,
-      "FDA": 0,
-      "Health Canada": 0,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
     "product_category": "Veterinary Drugs",
     "total": 56,
     "by_source": {
@@ -748,6 +735,19 @@
       "EU Safety Gate": 0,
       "FDA": 0,
       "Health Canada": 56,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Decorative Articles",
+    "total": 56,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 56,
+      "FDA": 0,
+      "Health Canada": 0,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -767,7 +767,7 @@
     }
   },
   {
-    "product_category": "Specialized Products",
+    "product_category": "Condiments",
     "total": 51,
     "by_source": {
       "CPSC": 0,
@@ -780,13 +780,13 @@
     }
   },
   {
-    "product_category": "Condiments",
-    "total": 50,
+    "product_category": "Specialized Products",
+    "total": 51,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 50,
+      "Health Canada": 51,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -872,12 +872,12 @@
   },
   {
     "product_category": "Consumer Products",
-    "total": 31,
+    "total": 32,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 31,
+      "Health Canada": 32,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -1066,6 +1066,19 @@
     }
   },
   {
+    "product_category": "Bus - School Bus",
+    "total": 15,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 15,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
     "product_category": "Minivan - Suv",
     "total": 15,
     "by_source": {
@@ -1080,19 +1093,6 @@
   },
   {
     "product_category": "Household Items - Specialized Products",
-    "total": 15,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 15,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "Bus - School Bus",
     "total": 15,
     "by_source": {
       "CPSC": 0,
@@ -1131,6 +1131,19 @@
     }
   },
   {
+    "product_category": "Truck - Med. & H.D. - Light Truck & Van",
+    "total": 13,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 13,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
     "product_category": "Gadgets",
     "total": 13,
     "by_source": {
@@ -1144,13 +1157,13 @@
     }
   },
   {
-    "product_category": "Truck - Med. & H.D. - Light Truck & Van",
-    "total": 13,
+    "product_category": "Radiopharmaceuticals",
+    "total": 12,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 13,
+      "Health Canada": 12,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -1171,19 +1184,6 @@
   },
   {
     "product_category": "Chassis Cab - Light Truck & Van",
-    "total": 12,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 12,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "Radiopharmaceuticals",
     "total": 12,
     "by_source": {
       "CPSC": 0,
@@ -1222,19 +1222,6 @@
     }
   },
   {
-    "product_category": "Car - Light Truck & Van",
-    "total": 9,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 9,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
     "product_category": "Light Truck & Van - Chassis Cab",
     "total": 9,
     "by_source": {
@@ -1248,7 +1235,46 @@
     }
   },
   {
+    "product_category": "Car - Light Truck & Van",
+    "total": 9,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 9,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Electric Or Gas Products",
+    "total": 8,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 0,
+      "NZ Product Safety": 8,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
     "product_category": "Immunology",
+    "total": 8,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 8,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Suv - Minivan",
     "total": 8,
     "by_source": {
       "CPSC": 0,
@@ -1287,46 +1313,7 @@
     }
   },
   {
-    "product_category": "Electric Or Gas Products",
-    "total": 8,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 0,
-      "NZ Product Safety": 8,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
     "product_category": "Drugs - Biologic Or Vaccine",
-    "total": 8,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 8,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "Suv - Minivan",
-    "total": 8,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 8,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "Chassis Cab",
     "total": 8,
     "by_source": {
       "CPSC": 0,
@@ -1352,7 +1339,20 @@
     }
   },
   {
-    "product_category": "Rv Chassis",
+    "product_category": "Chassis Cab",
+    "total": 8,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 8,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Gastroenterology And Urology - General And Plastic Surgery",
     "total": 7,
     "by_source": {
       "CPSC": 0,
@@ -1365,7 +1365,20 @@
     }
   },
   {
-    "product_category": "Gastroenterology And Urology - General And Plastic Surgery",
+    "product_category": "Car - Minivan - Suv",
+    "total": 7,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 7,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Rv Chassis",
     "total": 7,
     "by_source": {
       "CPSC": 0,
@@ -1456,13 +1469,13 @@
     }
   },
   {
-    "product_category": "Car - Minivan - Suv",
-    "total": 7,
+    "product_category": "General Hospital And Personal Use - Gastroenterology And Urology",
+    "total": 6,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 7,
+      "Health Canada": 6,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -1508,7 +1521,7 @@
     }
   },
   {
-    "product_category": "General Hospital And Personal Use - Gastroenterology And Urology",
+    "product_category": "General Hospital And Personal Use - Radiology",
     "total": 6,
     "by_source": {
       "CPSC": 0,
@@ -1522,19 +1535,6 @@
   },
   {
     "product_category": "Light Trailer - Rv Trailer",
-    "total": 6,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 6,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "General Hospital And Personal Use - Radiology",
     "total": 6,
     "by_source": {
       "CPSC": 0,
@@ -1561,6 +1561,19 @@
   },
   {
     "product_category": "Anaesthesiology - Cardiovascular",
+    "total": 5,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 5,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Bus - School Bus - Truck - Med. & H.D.",
     "total": 5,
     "by_source": {
       "CPSC": 0,
@@ -1664,14 +1677,14 @@
     }
   },
   {
-    "product_category": "Bus - School Bus - Truck - Med. & H.D.",
+    "product_category": "Building Products",
     "total": 5,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 5,
-      "NZ Product Safety": 0,
+      "Health Canada": 0,
+      "NZ Product Safety": 5,
       "OPSS": 0,
       "RappelConso": 0
     }
@@ -1690,14 +1703,14 @@
     }
   },
   {
-    "product_category": "Building Products",
-    "total": 5,
+    "product_category": "Other - Guardrail",
+    "total": 4,
     "by_source": {
       "CPSC": 0,
-      "EU Safety Gate": 0,
+      "EU Safety Gate": 4,
       "FDA": 0,
       "Health Canada": 0,
-      "NZ Product Safety": 5,
+      "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
     }
@@ -1742,13 +1755,13 @@
     }
   },
   {
-    "product_category": "Other - Guardrail",
+    "product_category": "Light Truck & Van - Suv - Car",
     "total": 4,
     "by_source": {
       "CPSC": 0,
-      "EU Safety Gate": 4,
+      "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 0,
+      "Health Canada": 4,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -1794,7 +1807,7 @@
     }
   },
   {
-    "product_category": "Light Truck & Van - Suv - Car",
+    "product_category": "Light Truck & Van - Car",
     "total": 4,
     "by_source": {
       "CPSC": 0,
@@ -1807,13 +1820,13 @@
     }
   },
   {
-    "product_category": "Light Truck & Van - Car",
-    "total": 4,
+    "product_category": "Other - Car Floor Mats",
+    "total": 3,
     "by_source": {
       "CPSC": 0,
-      "EU Safety Gate": 0,
+      "EU Safety Gate": 3,
       "FDA": 0,
-      "Health Canada": 4,
+      "Health Canada": 0,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -1833,13 +1846,13 @@
     }
   },
   {
-    "product_category": "Other - Car Floor Mats",
+    "product_category": "Radiology - Anaesthesiology",
     "total": 3,
     "by_source": {
       "CPSC": 0,
-      "EU Safety Gate": 3,
+      "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 0,
+      "Health Canada": 3,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -2028,32 +2041,6 @@
     }
   },
   {
-    "product_category": "Low Speed Motorcycle",
-    "total": 2,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 2,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "Gastroenterology And Urology - Haematology",
-    "total": 2,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 2,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
     "product_category": "Audio Visual And Photography",
     "total": 2,
     "by_source": {
@@ -2067,7 +2054,20 @@
     }
   },
   {
-    "product_category": "Chemistry - Haematology",
+    "product_category": "Specialized Products - Other",
+    "total": 2,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 2,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Chemistry - Gastroenterology And Urology",
     "total": 2,
     "by_source": {
       "CPSC": 0,
@@ -2081,6 +2081,32 @@
   },
   {
     "product_category": "General And Plastic Surgery - Gastroenterology And Urology",
+    "total": 2,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 2,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Cardiovascular - Gastroenterology And Urology",
+    "total": 2,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 2,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Truck - Med. & H.D. - Suv - Light Truck & Van - Chassis Cab",
     "total": 2,
     "by_source": {
       "CPSC": 0,
@@ -2119,19 +2145,6 @@
     }
   },
   {
-    "product_category": "Truck - Med. & H.D. - Suv - Light Truck & Van - Chassis Cab",
-    "total": 2,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 2,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
     "product_category": "Truck - Med. & H.D. - Suv - Light Truck & Van",
     "total": 2,
     "by_source": {
@@ -2145,33 +2158,7 @@
     }
   },
   {
-    "product_category": "Radiology - Anaesthesiology",
-    "total": 2,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 2,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "Minivan - Light Truck & Van - Car - Suv",
-    "total": 2,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 2,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "Suv - Light Truck & Van - Truck - Med. & H.D.",
+    "product_category": "Low Speed Motorcycle",
     "total": 2,
     "by_source": {
       "CPSC": 0,
@@ -2185,6 +2172,19 @@
   },
   {
     "product_category": "Car - Suv - Minivan",
+    "total": 2,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 2,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Suv - Light Truck & Van - Truck - Med. & H.D.",
     "total": 2,
     "by_source": {
       "CPSC": 0,
@@ -2236,7 +2236,7 @@
     }
   },
   {
-    "product_category": "Anaesthesiology - Neurology",
+    "product_category": "Ear, Nose And Throat - General And Plastic Surgery - General Hospital And Personal Use",
     "total": 2,
     "by_source": {
       "CPSC": 0,
@@ -2262,7 +2262,7 @@
     }
   },
   {
-    "product_category": "Chemistry - Gastroenterology And Urology",
+    "product_category": "Anaesthesiology - Neurology",
     "total": 2,
     "by_source": {
       "CPSC": 0,
@@ -2275,7 +2275,7 @@
     }
   },
   {
-    "product_category": "Cardiovascular - Gastroenterology And Urology",
+    "product_category": "Chemistry - Haematology",
     "total": 2,
     "by_source": {
       "CPSC": 0,
@@ -2288,20 +2288,7 @@
     }
   },
   {
-    "product_category": "Light Truck & Van - Chassis Cab - Truck - Med. & H.D.",
-    "total": 2,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 2,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "Ear, Nose And Throat - General And Plastic Surgery - General Hospital And Personal Use",
+    "product_category": "Minivan - Light Truck & Van - Car - Suv",
     "total": 2,
     "by_source": {
       "CPSC": 0,
@@ -2327,98 +2314,20 @@
     }
   },
   {
-    "product_category": "Office Supplies And Stationeryrecalled Sand Products",
-    "total": 2,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 0,
-      "NZ Product Safety": 2,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "Eggs",
-    "total": 2,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 2,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "Other - Drugs",
-    "total": 2,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 2,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "Specialized Products - Other",
-    "total": 2,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 2,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "Other - Special Cleaning Agent For Domestic Use",
-    "total": 2,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 2,
-      "FDA": 0,
-      "Health Canada": 0,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "Other - Pet Accessories",
-    "total": 2,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 2,
-      "FDA": 0,
-      "Health Canada": 0,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "Dental - General And Plastic Surgery",
-    "total": 2,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 2,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
     "product_category": "Haematology - Pathology",
+    "total": 2,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 2,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Gastroenterology And Urology - Haematology",
     "total": 2,
     "by_source": {
       "CPSC": 0,
@@ -2444,19 +2353,6 @@
     }
   },
   {
-    "product_category": "Dental - General Hospital And Personal Use",
-    "total": 2,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 2,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
     "product_category": "Processed - Frozen",
     "total": 2,
     "by_source": {
@@ -2470,137 +2366,111 @@
     }
   },
   {
-    "product_category": "Archived 07 May 2017May 7, 2015Ryobi Tri Arc® Brush Cutter Blade",
-    "total": 1,
+    "product_category": "Other - Drugs",
+    "total": 2,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 0,
-      "NZ Product Safety": 1,
+      "Health Canada": 2,
+      "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
     }
   },
   {
-    "product_category": "March 6, 2014Nhp Kda-432 And Kdm-432 Isolator Switchs  For Photovoltaic (Pv) Installations",
-    "total": 1,
+    "product_category": "Office Supplies And Stationeryrecalled Sand Products",
+    "total": 2,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
       "Health Canada": 0,
-      "NZ Product Safety": 1,
+      "NZ Product Safety": 2,
       "OPSS": 0,
       "RappelConso": 0
     }
   },
   {
-    "product_category": "Archived 08 May 2016May 8, 2014Plug Adapters For Phonak Wireless Accessories",
-    "total": 1,
+    "product_category": "Dental - General Hospital And Personal Use",
+    "total": 2,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 0,
-      "NZ Product Safety": 1,
+      "Health Canada": 2,
+      "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
     }
   },
   {
-    "product_category": "Archived 08 October 2017October 8, 2015Kmart, Girls Licenced Nighties - \"Barbie Princess\" And \"Monster High Ghouls\" Designs",
-    "total": 1,
+    "product_category": "Other - Special Cleaning Agent For Domestic Use",
+    "total": 2,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 2,
+      "FDA": 0,
+      "Health Canada": 0,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Eggs",
+    "total": 2,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 0,
-      "NZ Product Safety": 1,
+      "Health Canada": 2,
+      "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
     }
   },
   {
-    "product_category": "Archived 09 June 2016June 9, 2014Kikki.K - Wooden Candle Holder",
-    "total": 1,
+    "product_category": "Dental - General And Plastic Surgery",
+    "total": 2,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 0,
-      "NZ Product Safety": 1,
+      "Health Canada": 2,
+      "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
     }
   },
   {
-    "product_category": "Archived 23 February 2017February 23, 2015Smiggle, Colour O’Clock Cube Clock",
-    "total": 1,
+    "product_category": "Light Truck & Van - Chassis Cab - Truck - Med. & H.D.",
+    "total": 2,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 0,
-      "NZ Product Safety": 1,
+      "Health Canada": 2,
+      "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
     }
   },
   {
-    "product_category": "October 30, 2019Kmart - 4 Pack Flashing Rings",
-    "total": 1,
+    "product_category": "Other - Pet Accessories",
+    "total": 2,
     "by_source": {
       "CPSC": 0,
-      "EU Safety Gate": 0,
+      "EU Safety Gate": 2,
       "FDA": 0,
       "Health Canada": 0,
-      "NZ Product Safety": 1,
+      "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
     }
   },
   {
-    "product_category": "May 31, 2021Farmers - Teeny Weeny Sleepsuits",
-    "total": 1,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 0,
-      "NZ Product Safety": 1,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "Archived 09 June 2016June 9, 2014Yellowstone Folio Case With Notepad And Stylus (For Ipad Air)",
-    "total": 1,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 0,
-      "NZ Product Safety": 1,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "March 4, 2020Honda Eu22I Portable Generator",
-    "total": 1,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 0,
-      "NZ Product Safety": 1,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "Archived 10 April 2016April 10, 2014Steelcraft Agile, Agile Plus, Agile Twin And Bob Motion Strollers",
+    "product_category": "October 14, 20192019-2020 Can-Am Ryker",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -2626,46 +2496,7 @@
     }
   },
   {
-    "product_category": "Light Truck & Van - Suv - Minivan",
-    "total": 1,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 1,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "March 26, 2018Avengers Dyno Torch Gift Pack With Chocolate Eggs",
-    "total": 1,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 0,
-      "NZ Product Safety": 1,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "Minivan - Light Truck & Van - Car",
-    "total": 1,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 1,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "October 3, 2025“Wobbly Head Dino” Greeting Card",
+    "product_category": "Archived 10 April 2016April 10, 2014Steelcraft Agile, Agile Plus, Agile Twin And Bob Motion Strollers",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -2691,7 +2522,7 @@
     }
   },
   {
-    "product_category": "October 14, 20192019-2020 Can-Am Ryker",
+    "product_category": "Archived 09 June 2016June 9, 2014Yellowstone Folio Case With Notepad And Stylus (For Ipad Air)",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -2704,7 +2535,85 @@
     }
   },
   {
-    "product_category": "Minivan - Light Truck & Van - Suv - Car",
+    "product_category": "Archived 09 June 2016June 9, 2014Kikki.K - Wooden Candle Holder",
+    "total": 1,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 0,
+      "NZ Product Safety": 1,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Archived 08 October 2017October 8, 2015Kmart, Girls Licenced Nighties - \"Barbie Princess\" And \"Monster High Ghouls\" Designs",
+    "total": 1,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 0,
+      "NZ Product Safety": 1,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Archived 08 May 2016May 8, 2014Plug Adapters For Phonak Wireless Accessories",
+    "total": 1,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 0,
+      "NZ Product Safety": 1,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "October 3, 2025“Wobbly Head Dino” Greeting Card",
+    "total": 1,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 0,
+      "NZ Product Safety": 1,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "October 30, 2019Kmart - 4 Pack Flashing Rings",
+    "total": 1,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 0,
+      "NZ Product Safety": 1,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Archived 23 February 2017February 23, 2015Smiggle, Colour O’Clock Cube Clock",
+    "total": 1,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 0,
+      "NZ Product Safety": 1,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Minivan - Light Truck & Van - Car",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -2718,6 +2627,19 @@
   },
   {
     "product_category": "Light Truck & Van - Suv - Truck - Med. & H.D. - Car",
+    "total": 1,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 1,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Minivan - Light Truck & Van - Suv - Car",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -2782,7 +2704,7 @@
     }
   },
   {
-    "product_category": "Light Truck & Van - Truck - Med. & H.D. - Suv",
+    "product_category": "Light Truck & Van - Suv - Minivan",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -2795,7 +2717,7 @@
     }
   },
   {
-    "product_category": "Light Truck & Van - Suv - Truck - Med. & H.D.",
+    "product_category": "Light Truck & Van - Truck - Med. & H.D. - Suv",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -2821,7 +2743,7 @@
     }
   },
   {
-    "product_category": "Archived 15 December 2014Koruaugust 27, 2014Grabone - Freestanding Flame Encounter Fireplaces",
+    "product_category": "March 26, 2018Avengers Dyno Torch Gift Pack With Chocolate Eggs",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -2829,6 +2751,58 @@
       "FDA": 0,
       "Health Canada": 0,
       "NZ Product Safety": 1,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "March 4, 2020Honda Eu22I Portable Generator",
+    "total": 1,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 0,
+      "NZ Product Safety": 1,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "March 6, 2014Nhp Kda-432 And Kdm-432 Isolator Switchs  For Photovoltaic (Pv) Installations",
+    "total": 1,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 0,
+      "NZ Product Safety": 1,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "May 31, 2021Farmers - Teeny Weeny Sleepsuits",
+    "total": 1,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 0,
+      "NZ Product Safety": 1,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Light Truck & Van - Suv - Truck - Med. & H.D.",
+    "total": 1,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 1,
+      "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
     }
@@ -2951,7 +2925,7 @@
     }
   },
   {
-    "product_category": "October 4, 2019'Tutto Piccolo’ Pyjamas, Bodysuits And Dressing Gownssold On Nzsale And Buyinvite",
+    "product_category": "Korus&N Birmingham Hip Modular Head, 36Mm To 62Mm",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -2964,7 +2938,7 @@
     }
   },
   {
-    "product_category": "Korumathys Selexys Th+ And Tps Acetabular Shells",
+    "product_category": "Archived 10 November 2018November 10, 2016Carbatec Rt-660 Router Table",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -3094,7 +3068,33 @@
     }
   },
   {
-    "product_category": "Korus&N Birmingham Hip Modular Head, 36Mm To 62Mm",
+    "product_category": "Light Truck & Van - Minivan - Suv",
+    "total": 1,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 1,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Korumathys Selexys Th+ And Tps Acetabular Shells",
+    "total": 1,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 0,
+      "NZ Product Safety": 1,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Archived 07 May 2017May 7, 2015Ryobi Tri Arc® Brush Cutter Blade",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -3172,19 +3172,6 @@
     }
   },
   {
-    "product_category": "Archived 10 November 2018November 10, 2016Carbatec Rt-660 Router Table",
-    "total": 1,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 0,
-      "NZ Product Safety": 1,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
     "product_category": "Archived 10 November 2018November 10, 2016Aeg 58V Chainsaw",
     "total": 1,
     "by_source": {
@@ -3237,7 +3224,7 @@
     }
   },
   {
-    "product_category": "Archived 15 June 2016June 15, 2014Honda, Arx1200 Aquatrax (Model Year 2002-2007) Personal Watercraft",
+    "product_category": "Archived 15 December 2014Koruaugust 27, 2014Grabone - Freestanding Flame Encounter Fireplaces",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -3380,6 +3367,19 @@
     }
   },
   {
+    "product_category": "Archived 15 June 2016June 15, 2014Honda, Arx1200 Aquatrax (Model Year 2002-2007) Personal Watercraft",
+    "total": 1,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 0,
+      "NZ Product Safety": 1,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
     "product_category": "Archived 14 March 2016March 14, 2014Ox Multipurpose Ladders",
     "total": 1,
     "by_source": {
@@ -3445,7 +3445,7 @@
     }
   },
   {
-    "product_category": "A.T.V. - Motorcycle",
+    "product_category": "Safety, Security And Surveillance",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -3458,14 +3458,14 @@
     }
   },
   {
-    "product_category": "Truck - Med. & H.D. - Chassis Cab - Light Truck & Van",
+    "product_category": "Archived 03 June 2016June 3, 2014Smiggle – Whirlpool Superball",
     "total": 1,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 1,
-      "NZ Product Safety": 0,
+      "Health Canada": 0,
+      "NZ Product Safety": 1,
       "OPSS": 0,
       "RappelConso": 0
     }
@@ -3653,13 +3653,13 @@
     }
   },
   {
-    "product_category": "Other - Books",
+    "product_category": "A.T.V. - Motorcycle",
     "total": 1,
     "by_source": {
       "CPSC": 0,
-      "EU Safety Gate": 1,
+      "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 0,
+      "Health Canada": 1,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -3887,7 +3887,7 @@
     }
   },
   {
-    "product_category": "A.T.V. - Motor Tricycle",
+    "product_category": "Anaesthesiology - Gastroenterology And Urology - General Hospital And Personal Use",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -4056,19 +4056,6 @@
     }
   },
   {
-    "product_category": "Neurology - General Hospital And Personal Use",
-    "total": 1,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 1,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
     "product_category": "Neurology - Cardiovascular - General And Plastic Surgery",
     "total": 1,
     "by_source": {
@@ -4173,7 +4160,20 @@
     }
   },
   {
-    "product_category": "Light Truck & Van - Minivan - Suv",
+    "product_category": "October 4, 2019'Tutto Piccolo’ Pyjamas, Bodysuits And Dressing Gownssold On Nzsale And Buyinvite",
+    "total": 1,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 0,
+      "NZ Product Safety": 1,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Neurology - General Hospital And Personal Use",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -4264,14 +4264,14 @@
     }
   },
   {
-    "product_category": "Anaesthesiology - Gastroenterology And Urology - General Hospital And Personal Use",
+    "product_category": "Archived 07 July 2017July 7, 2015Cotton On, Women’S Elly Skinny Jeans In Dark Blue",
     "total": 1,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 1,
-      "NZ Product Safety": 0,
+      "Health Canada": 0,
+      "NZ Product Safety": 1,
       "OPSS": 0,
       "RappelConso": 0
     }
@@ -4342,7 +4342,7 @@
     }
   },
   {
-    "product_category": "Safety, Security And Surveillance",
+    "product_category": "A.T.V. - Truck - Med. & H.D.",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -4576,13 +4576,13 @@
     }
   },
   {
-    "product_category": "Health Products - Cardiovascular - General Hospital And Personal Use - Orthopaedics",
+    "product_category": "Other - Books",
     "total": 1,
     "by_source": {
       "CPSC": 0,
-      "EU Safety Gate": 0,
+      "EU Safety Gate": 1,
       "FDA": 0,
-      "Health Canada": 1,
+      "Health Canada": 0,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
@@ -5005,6 +5005,19 @@
     }
   },
   {
+    "product_category": "Archived 03 May 2019May 4, 2017S.R. Smith Helix Pool Slide",
+    "total": 1,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 0,
+      "NZ Product Safety": 1,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
     "product_category": "Archived 03 June 2017June 3, 2015Insinkerator Waste Disposers",
     "total": 1,
     "by_source": {
@@ -5109,7 +5122,7 @@
     }
   },
   {
-    "product_category": "Archived 04 October 2019Koruoctober 4, 2017Wireless Automation Systems — Tow Secure",
+    "product_category": "Archived 06 June 2017June 6, 20152015 Gt Fury Elite & Expert Mountain Bike",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -5122,14 +5135,14 @@
     }
   },
   {
-    "product_category": "Archived 06 June 2017June 6, 20152015 Gt Fury Elite & Expert Mountain Bike",
+    "product_category": "A.T.V. - Motor Tricycle",
     "total": 1,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 0,
-      "NZ Product Safety": 1,
+      "Health Canada": 1,
+      "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
     }
@@ -5226,20 +5239,33 @@
     }
   },
   {
-    "product_category": "Other - Car Floor Mat",
+    "product_category": "Truck - Med. & H.D. - Chassis Cab - Light Truck & Van",
     "total": 1,
     "by_source": {
       "CPSC": 0,
-      "EU Safety Gate": 1,
+      "EU Safety Gate": 0,
       "FDA": 0,
-      "Health Canada": 0,
+      "Health Canada": 1,
       "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
     }
   },
   {
-    "product_category": "Archived 07 July 2017July 7, 2015Cotton On, Women’S Elly Skinny Jeans In Dark Blue",
+    "product_category": "Radiology - General Hospital And Personal Use - General And Plastic Surgery",
+    "total": 1,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 0,
+      "FDA": 0,
+      "Health Canada": 1,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Archived 04 October 2019Koruoctober 4, 2017Wireless Automation Systems — Tow Secure",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -5247,32 +5273,6 @@
       "FDA": 0,
       "Health Canada": 0,
       "NZ Product Safety": 1,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "Truck - Med. & H.D. - Chassis Cab - Suv - Light Truck & Van",
-    "total": 1,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 1,
-      "NZ Product Safety": 0,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "A.T.V. - Truck - Med. & H.D.",
-    "total": 1,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 1,
-      "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
     }
@@ -5356,14 +5356,27 @@
     }
   },
   {
-    "product_category": "Archived 03 June 2016June 3, 2014Smiggle – Whirlpool Superball",
+    "product_category": "Truck - Med. & H.D. - Chassis Cab - Suv - Light Truck & Van",
     "total": 1,
     "by_source": {
       "CPSC": 0,
       "EU Safety Gate": 0,
       "FDA": 0,
+      "Health Canada": 1,
+      "NZ Product Safety": 0,
+      "OPSS": 0,
+      "RappelConso": 0
+    }
+  },
+  {
+    "product_category": "Other - Car Floor Mat",
+    "total": 1,
+    "by_source": {
+      "CPSC": 0,
+      "EU Safety Gate": 1,
+      "FDA": 0,
       "Health Canada": 0,
-      "NZ Product Safety": 1,
+      "NZ Product Safety": 0,
       "OPSS": 0,
       "RappelConso": 0
     }
@@ -5382,7 +5395,7 @@
     }
   },
   {
-    "product_category": "Archived 02 September 2018September 2, 2016123 Mart - Pushing Butterfly",
+    "product_category": "Archived 03 September 2017September 3, 2015Savage Arms, B.Mag 17Wsm",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -5395,7 +5408,7 @@
     }
   },
   {
-    "product_category": "Archived 03 May 2019May 4, 2017S.R. Smith Helix Pool Slide",
+    "product_category": "Archived 02 September 2018September 2, 2016123 Mart - Fairy Dolls",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -5525,20 +5538,7 @@
     }
   },
   {
-    "product_category": "Archived 03 September 2017September 3, 2015Savage Arms, B.Mag 17Wsm",
-    "total": 1,
-    "by_source": {
-      "CPSC": 0,
-      "EU Safety Gate": 0,
-      "FDA": 0,
-      "Health Canada": 0,
-      "NZ Product Safety": 1,
-      "OPSS": 0,
-      "RappelConso": 0
-    }
-  },
-  {
-    "product_category": "Archived 02 September 2018September 2, 2016123 Mart - Fairy Dolls",
+    "product_category": "Archived 02 September 2018September 2, 2016123 Mart - Pushing Butterfly",
     "total": 1,
     "by_source": {
       "CPSC": 0,
@@ -5915,7 +5915,7 @@
     }
   },
   {
-    "product_category": "Radiology - General Hospital And Personal Use - General And Plastic Surgery",
+    "product_category": "Health Products - Cardiovascular - General Hospital And Personal Use - Orthopaedics",
     "total": 1,
     "by_source": {
       "CPSC": 0,

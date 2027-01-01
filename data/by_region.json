@@ -1,7 +1,7 @@
 [
   {
     "region": "Canada",
-    "total": 34616,
+    "total": 34626,
     "by_category": {
       "A.T.V.": 140,
       "A.T.V. - Motor Tricycle": 1,
@@ -176,7 +176,7 @@
       "Bus - Truck - Med. & H.D. - School Bus": 1,
       "Candy, Confectionary, Snacks And Sweeteners": 197,
       "Candy, Confectionary, Snacks And Sweeteners - Nuts, Grains, And Seeds": 5,
-      "Cannabis": 100,
+      "Cannabis": 101,
       "Canned": 6,
       "Car": 1571,
       "Car - A.T.V. - Suv": 1,
@@ -196,7 +196,7 @@
       "Car - Suv - Light Truck & Van": 6,
       "Car - Suv - Light Truck & Van - Minivan": 1,
       "Car - Suv - Minivan": 2,
-      "Cardiovascular": 275,
+      "Cardiovascular": 276,
       "Cardiovascular - Anaesthesiology": 1,
       "Cardiovascular - Chemistry": 1,
       "Cardiovascular - Gastroenterology And Urology": 2,
@@ -216,7 +216,7 @@
       "Chassis Cab - Suv - Light Truck & Van - Truck - Med. & H.D.": 1,
       "Chassis Cab - Truck - Med. & H.D.": 19,
       "Chassis Cab - Truck - Med. & H.D. - Light Truck & Van": 2,
-      "Chemicals": 380,
+      "Chemicals": 381,
       "Chemistry": 157,
       "Chemistry - Gastroenterology And Urology": 2,
       "Chemistry - General Hospital And Personal Use": 3,
@@ -226,9 +226,9 @@
       "Clinical Toxicology": 2,
       "Clothing & Textiles": 566,
       "Communications": 1,
-      "Condiments": 50,
+      "Condiments": 51,
       "Construction Products": 0,
-      "Consumer Products": 31,
+      "Consumer Products": 32,
       "Consumer Products - Drugs": 7,
       "Consumer Products - Natural Health Products": 1,
       "Cosmetics & Personal Care": 201,
@@ -286,7 +286,7 @@
       "General And Plastic Surgery - General Hospital And Personal Use": 12,
       "General And Plastic Surgery - Obstetrics And Gynaecology": 1,
       "General And Plastic Surgery - Orthopaedics": 1,
-      "General Hospital And Personal Use": 425,
+      "General Hospital And Personal Use": 427,
       "General Hospital And Personal Use - Cardiovascular": 6,
       "General Hospital And Personal Use - Cardiovascular - General And Plastic Surgery": 1,
       "General Hospital And Personal Use - Chemistry - Microbiology - Ophthalmology - Haematology": 1,
@@ -420,7 +420,7 @@
       "Office Supplies And Stationeryrecalled Sand Products": 0,
       "Ophthalmology": 31,
       "Ophthalmology - General Hospital And Personal Use": 1,
-      "Orthopaedics": 102,
+      "Orthopaedics": 103,
       "Other": 559,
       "Other -  Herbal Product For Smoking": 0,
       "Other - Back Patch, Recovery Tape": 0,
@@ -454,7 +454,7 @@
       "Processed - Fruits And Vegetables - Egg Products": 1,
       "Pyrotechnic Articles": 0,
       "Radiology": 265,
-      "Radiology - Anaesthesiology": 2,
+      "Radiology - Anaesthesiology": 3,
       "Radiology - Cardiovascular": 1,
       "Radiology - General Hospital And Personal Use": 1,
       "Radiology - General Hospital And Personal Use - General And Plastic Surgery": 1,
@@ -496,7 +496,7 @@
       "Suv - Truck - Med. & H.D.": 1,
       "Suv - Truck - Med. & H.D. - Car - Chassis Cab - Light Truck & Van - Minivan": 1,
       "Tools & Machinery": 510,
-      "Toys & Childcare": 761,
+      "Toys & Childcare": 762,
       "Truck - Med. & H.D.": 1007,
       "Truck - Med. & H.D. - A.T.V.": 1,
       "Truck - Med. & H.D. - Bus": 5,
@@ -518,8 +518,8 @@
     "by_severity": {
       "Fatal": 0,
       "Minor": 4364,
-      "Moderate": 8838,
-      "Not Reported": 18465,
+      "Moderate": 8844,
+      "Not Reported": 18469,
       "Serious": 2949
     }
   },
@@ -2097,7 +2097,7 @@
   },
   {
     "region": "USA",
-    "total": 6393,
+    "total": 6401,
     "by_category": {
       "A.T.V.": 0,
       "A.T.V. - Motor Tricycle": 0,
@@ -2517,7 +2517,7 @@
       "Ophthalmology": 0,
       "Ophthalmology - General Hospital And Personal Use": 0,
       "Orthopaedics": 0,
-      "Other": 2393,
+      "Other": 2401,
       "Other -  Herbal Product For Smoking": 0,
       "Other - Back Patch, Recovery Tape": 0,
       "Other - Books": 0,
@@ -2612,9 +2612,9 @@
       "Veterinary Drugs": 0
     },
     "by_severity": {
-      "Fatal": 763,
+      "Fatal": 769,
       "Minor": 902,
-      "Moderate": 648,
+      "Moderate": 650,
       "Not Reported": 2,
       "Serious": 4078
     }
